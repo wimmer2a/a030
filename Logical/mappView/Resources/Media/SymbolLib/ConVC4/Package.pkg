@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">agt_action_fail1.png</Object>
+    <Object Type="File">agt_action_success.png</Object>
+    <Object Type="File">AmpelRot.png</Object>
+    <Object Type="File">AmpelGelb.png</Object>
+    <Object Type="File">AmpelGruen.png</Object>
+    <Object Type="File">AmpelDisabled.png</Object>
+    <Object Type="File">AmpelNoConnection.png</Object>
+    <Object Type="File">AmpelVersionError.png</Object>
+    <Object Type="File">checkbox.png</Object>
+    <Object Type="File">checkbox_checked.png</Object>
+    <Object Type="File">checkboxDisabled.png</Object>
+    <Object Type="File">install2.png</Object>
+    <Object Type="File">IO_DI.png</Object>
+    <Object Type="File">IO_Off.png</Object>
+    <Object Type="File">IO_Off_DI.png</Object>
+    <Object Type="File">IO_On.png</Object>
+    <Object Type="File">IO_On_DI.png</Object>
+    <Object Type="File">IO_Disabled.png</Object>
+    <Object Type="File">StateRun.png</Object>
+    <Object Type="File">StateRunError.png</Object>
+    <Object Type="File">StateRunOk.png</Object>
+    <Object Type="File">StateWait.png</Object>
+    <Object Type="File">StateDisabled.png</Object>
+    <Object Type="File">StateFinishError.png</Object>
+    <Object Type="File">StateFinishOk.png</Object>
+    <Object Type="File">switch.svg</Object>
+    <Object Type="File">Mode_ParallelEndless.png</Object>
+    <Object Type="File">Mode_ParallelWithoutRepeats.png</Object>
+    <Object Type="File">Mode_ParallelWithRepeats.png</Object>
+    <Object Type="File">Mode_SerialEndless.png</Object>
+    <Object Type="File">Mode_SerialEndlessSingleRepeats.png</Object>
+    <Object Type="File">Mode_SerialRepeatsSingleRepeats.png</Object>
+    <Object Type="File">Mode_SerialSingleRepeats.png</Object>
+    <Object Type="File">Mode_SerialWithoutRepeats.png</Object>
+    <Object Type="File">Mode_SerialWithRepeats.png</Object>
+    <Object Type="File">Slide15.JPG</Object>
+  </Objects>
+</Package>

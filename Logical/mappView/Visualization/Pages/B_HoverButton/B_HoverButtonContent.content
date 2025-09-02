@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_HoverButtonContent" guid="473754c1-e5f6-4f21-b417-3f1813f9150d" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton1" top="63" left="98" zIndex="101" text="HoverButton1" />
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox1" top="7" left="7" width="287" height="196" zIndex="102" visible="false">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton2" top="13" left="13" zIndex="0" text="HoverButton2" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton3" top="97" left="13" zIndex="1" text="HoverButton3" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton4" top="139" left="13" zIndex="2" text="HoverButton4" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton5" top="13" left="153" zIndex="3" text="HoverButton5" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton6" top="97" left="153" zIndex="4" text="HoverButton6" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton7" top="139" left="153" zIndex="5" text="HoverButton7" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Image" id="Image1" top="7" left="301" zIndex="103" />
+    <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton8" top="266" left="98" zIndex="104" text="HoverButton8" />
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox2" top="210" left="7" width="287" height="189" zIndex="105" visible="false">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton9" top="13" left="13" zIndex="0" text="HoverButton9" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton10" top="97" left="13" zIndex="1" text="HoverButton10" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton11" top="139" left="13" zIndex="2" text="HoverButton11" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton12" top="13" left="153" zIndex="3" text="HoverButton12" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton13" top="97" left="153" zIndex="4" text="HoverButton13" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton14" top="139" left="153" zIndex="5" text="HoverButton14" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Image" id="Image2" top="210" left="301" zIndex="106" />
+    <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton15" top="462" left="98" zIndex="107" text="HoverButton15" />
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox3" top="406" left="7" width="287" height="140" zIndex="108" visible="false">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton16" top="13" left="13" zIndex="0" text="HoverButton16" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton17" top="97" left="13" zIndex="1" text="HoverButton17" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton19" top="13" left="153" zIndex="2" text="HoverButton19" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton20" top="97" left="153" zIndex="3" text="HoverButton20" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Image" id="Image3" top="406" left="301" zIndex="109" />
+    <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton18" top="70" left="553" zIndex="110" text="HoverButton18" />
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox4" top="14" left="462" width="287" height="196" zIndex="111" visible="false">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton21" top="13" left="13" zIndex="0" text="HoverButton21" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton22" top="97" left="13" zIndex="1" text="HoverButton22" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton23" top="139" left="13" zIndex="2" text="HoverButton23" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton24" top="13" left="153" zIndex="3" text="HoverButton24" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton25" top="97" left="153" zIndex="4" text="HoverButton25" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton26" top="139" left="153" zIndex="5" text="HoverButton26" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Image" id="Image4" top="14" left="756" zIndex="112" />
+    <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton27" top="280" left="553" zIndex="113" text="HoverButton27" />
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox5" top="224" left="462" width="287" height="140" zIndex="114" visible="false">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton28" top="13" left="13" zIndex="0" text="HoverButton28" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton29" top="97" left="13" zIndex="1" text="HoverButton29" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton30" top="13" left="153" zIndex="2" text="HoverButton30" />
+        <Widget xsi:type="widgets.brease.HoverButton" id="HoverButton31" top="97" left="153" zIndex="3" text="HoverButton31" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Image" id="Image5" top="224" left="756" zIndex="115" />
+  </Widgets>
+</Content>

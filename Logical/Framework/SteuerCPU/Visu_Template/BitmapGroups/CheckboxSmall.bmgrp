@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?AutomationStudio Version="4.2.8.54 SP"?>
+<BitmapGroup xmlns="http://br-automation.co.at/AS/VC/Project" Name="CheckboxSmall">
+  <Property Name="Description" Value=""/>
+  <Property Name="Index" Value="2"/>
+  <Property Name="Translate" Value="False"/>
+  <BitmapLayer LanguageId="neutral">
+    <BitmapRef ID="978" Value="Source[local].Bitmap[checkbox_small]"/>
+    <BitmapRef ID="979" Value="Source[local].Bitmap[checkbox_small_checked]"/>
+    <BitmapRef ID="1060" Value="Source[local].Bitmap[checkbox_small_disabled]"/>
+    <BitmapRef ID="1061" Value="Source[local].Bitmap[checkbox_small_checked_disabled]"/>
+  </BitmapLayer>
+  <IndexMap>
+    <Index ID="978" Value="0"/>
+    <Index ID="979" Value="1"/>
+    <Index ID="1060" Value="2"/>
+    <Index ID="1061" Value="3"/>
+  </IndexMap>
+</BitmapGroup>

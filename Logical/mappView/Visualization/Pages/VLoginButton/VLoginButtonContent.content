@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VLoginButtonContent" guid="1aabd7a8-a3c2-4dab-a3df-fd2adb8140e1" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton1" top="20" left="40" width="120" height="30" zIndex="0" text="LoginButton1" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton2" top="60" left="40" width="120" height="30" zIndex="1" text="LoginButton2" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton3" top="100" left="40" width="120" height="30" zIndex="2" text="LoginButton3" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton4" top="140" left="40" width="120" height="30" zIndex="3" text="LoginButton4" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton5" top="180" left="40" width="120" height="30" zIndex="4" text="LoginButton5" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton6" top="220" left="40" width="120" height="30" zIndex="5" text="LoginButton6" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton7" top="260" left="40" width="120" height="30" zIndex="6" text="LoginButton7" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton8" top="300" left="40" width="120" height="30" zIndex="7" text="LoginButton8" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton9" top="340" left="40" width="120" height="30" zIndex="8" text="LoginButton9" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton11" top="420" left="40" width="120" height="30" zIndex="9" text="LoginButton11" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton12" top="460" left="40" width="120" height="30" zIndex="10" text="LoginButton12" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton13" top="500" left="40" width="120" height="30" zIndex="11" text="LoginButton13" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton14" top="20" left="180" width="120" height="30" zIndex="12" text="LoginButton14" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton15" top="60" left="180" width="120" height="30" zIndex="13" text="LoginButton15" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton16" top="100" left="180" width="120" height="30" zIndex="14" text="LoginButton16" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton17" top="140" left="180" width="120" height="30" zIndex="15" text="LoginButton17" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton18" top="180" left="180" width="120" height="30" zIndex="16" text="LoginButton18" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton19" top="220" left="180" width="120" height="30" zIndex="17" text="LoginButton19" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton21" top="300" left="180" width="120" height="30" zIndex="18" text="LoginButton21" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton22" top="340" left="180" width="120" height="30" zIndex="19" text="LoginButton22" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton23" top="380" left="180" width="120" height="30" zIndex="20" text="LoginButton23" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton24" top="420" left="180" width="120" height="30" zIndex="21" text="LoginButton24" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton25" top="460" left="180" width="120" height="30" zIndex="22" text="LoginButton25" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton26" top="500" left="180" width="120" height="30" zIndex="23" text="LoginButton26" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton27" top="20" left="340" width="120" height="30" zIndex="24" text="LoginButton27" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton28" top="60" left="340" width="120" height="30" zIndex="25" text="LoginButton28" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton29" top="100" left="340" width="120" height="30" zIndex="26" text="LoginButton29" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton31" top="180" left="340" width="120" height="30" zIndex="27" text="LoginButton31" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton32" top="220" left="340" width="120" height="30" zIndex="28" text="LoginButton32" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton33" top="260" left="340" width="120" height="30" zIndex="29" text="LoginButton33" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton34" top="300" left="340" width="120" height="30" zIndex="30" text="LoginButton34" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton35" top="340" left="340" width="120" height="30" zIndex="31" text="LoginButton35" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton36" top="380" left="340" width="120" height="30" zIndex="32" text="LoginButton36" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton37" top="420" left="340" width="120" height="30" zIndex="33" text="LoginButton37" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton38" top="460" left="340" width="120" height="30" zIndex="34" text="LoginButton38" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton39" top="500" left="340" width="120" height="30" zIndex="35" text="LoginButton39" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton41" top="60" left="480" width="120" height="30" zIndex="36" text="LoginButton41" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton42" top="100" left="480" width="120" height="30" zIndex="37" text="LoginButton42" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton43" top="140" left="480" width="120" height="30" zIndex="38" text="LoginButton43" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton44" top="180" left="480" width="120" height="30" zIndex="39" text="LoginButton44" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton45" top="220" left="480" width="120" height="30" zIndex="40" text="LoginButton45" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton46" top="260" left="480" width="120" height="30" zIndex="41" text="LoginButton46" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton49" top="380" left="480" width="120" height="30" zIndex="42" text="LoginButton49" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton50" top="420" left="480" width="120" height="30" zIndex="43" text="LoginButton50" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton51" top="460" left="480" width="120" height="30" zIndex="44" text="LoginButton51" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton52" top="500" left="480" width="120" height="30" zIndex="45" text="LoginButton52" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton53" top="20" left="640" width="120" height="30" zIndex="46" text="LoginButton53" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton54" top="60" left="640" width="120" height="30" zIndex="47" text="LoginButton54" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="96" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton10" top="380" left="40" width="120" height="30" zIndex="97" text="LoginButton10" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton20" top="260" left="180" width="120" height="30" zIndex="98" text="LoginButton20" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton30" top="140" left="340" width="120" height="30" zIndex="99" text="LoginButton30" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton40" top="20" left="480" width="120" height="30" zIndex="100" text="LoginButton40" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton47" top="300" left="480" width="120" height="30" zIndex="101" text="LoginButton47" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton48" top="340" left="480" width="120" height="30" zIndex="102" text="LoginButton48" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton55" top="100" left="640" width="120" height="30" zIndex="103" text="LoginButton55" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton56" top="140" left="640" width="120" height="30" zIndex="104" text="LoginButton56" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton57" top="180" left="640" width="120" height="30" zIndex="105" text="LoginButton57" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton58" top="220" left="640" width="120" height="30" zIndex="106" text="LoginButton58" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton59" top="260" left="640" width="120" height="30" zIndex="107" text="LoginButton59" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton60" top="300" left="640" width="120" height="30" zIndex="108" text="LoginButton60" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton61" top="340" left="640" width="120" height="30" zIndex="109" text="LoginButton61" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton62" top="20" left="780" width="120" height="30" zIndex="110" text="LoginButton62" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton63" top="60" left="780" width="120" height="30" zIndex="111" text="LoginButton63" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton64" top="100" left="780" width="120" height="30" zIndex="112" text="LoginButton64" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton65" top="140" left="780" width="120" height="30" zIndex="113" text="LoginButton65" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton66" top="180" left="780" width="120" height="30" zIndex="114" text="LoginButton66" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton67" top="220" left="780" width="120" height="30" zIndex="115" text="LoginButton67" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton68" top="260" left="780" width="120" height="30" zIndex="116" text="LoginButton68" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton69" top="300" left="780" width="120" height="30" zIndex="117" text="LoginButton69" />
+    <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton70" top="340" left="780" width="120" height="30" zIndex="118" text="LoginButton70" />
+  </Widgets>
+</Content>

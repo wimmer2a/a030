@@ -1,0 +1,17 @@
+(**********************************************************************************
+ * Copyright: Bernecker + Rainer
+ * Author:    pertlw
+ * Created:   March 31, 2016/3:05 PM 
+ **********************************************************************************)
+(*****************************************
+Main Variable
+*****************************************)
+VAR
+	StressMain : StressMainType; (*MAin Variable for teh stress task*)
+END_VAR
+(*****************************************
+Constants
+*****************************************)
+VAR CONSTANT
+	MAXBINDING : USINT := 80; (*constatn for creating bindings*)
+END_VAR

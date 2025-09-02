@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="C_JoystickContent_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::PageChange:visibleRec" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Rectangle0" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick1" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick1" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick3" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick4" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick5" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick6" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick7" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick8" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick9" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick10" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick11" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick12" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick13" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick14" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick15" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick16" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick17" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick18" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick19" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick20" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick21" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick22" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:y" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick23" attribute="yValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick3" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick4" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick5" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick6" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick7" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick8" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick9" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick10" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick11" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick12" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick13" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick14" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick15" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick16" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick17" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick18" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick19" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick20" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick21" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick22" attribute="xValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::WidgetsCon:x" attribute="value" />
+<Target xsi:type="brease" contentRefId="C_JoystickContent" widgetRefId="Joystick23" attribute="xValue" />
+</Binding>
+</Bindings>
+</BindingsSet>

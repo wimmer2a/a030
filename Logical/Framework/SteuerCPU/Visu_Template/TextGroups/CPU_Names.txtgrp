@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?AutomationStudio Version="4.2.8.54 SP"?>
+<TextGroup xmlns="http://br-automation.co.at/AS/VC/Project" Name="CPU_Names">
+  <Property Name="Description" Value=""/>
+  <Property Name="Index" Value="18"/>
+  <TextSnippets>
+    <TextSnippet ClassId="0x00002002" Name="CPU1">
+      <Property Name="Datapoint" Value="Source[global].Variable[DataSourceFramework.Framework.gMasterConfig.Cpu[0].CpuName]"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+    </TextSnippet>
+    <TextSnippet ClassId="0x00002002" Name="CPU2">
+      <Property Name="Datapoint" Value="Source[global].Variable[DataSourceFramework.Framework.gMasterConfig.Cpu[1].CpuName]"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+    </TextSnippet>
+    <TextSnippet ClassId="0x00002002" Name="CPU3">
+      <Property Name="Datapoint" Value="None"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+    </TextSnippet>
+    <TextSnippet ClassId="0x00002002" Name="CPU4">
+      <Property Name="Datapoint" Value="None"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+    </TextSnippet>
+    <TextSnippet ClassId="0x00002002" Name="CPU5">
+      <Property Name="Datapoint" Value="None"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+    </TextSnippet>
+    <TextSnippet ClassId="0x00002002" Name="CPU6">
+      <Property Name="Datapoint" Value="None"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+    </TextSnippet>
+    <TextSnippet ClassId="0x00002002" Name="CPU7">
+      <Property Name="Datapoint" Value="None"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+    </TextSnippet>
+    <TextSnippet ClassId="0x00002002" Name="CPU8">
+      <Property Name="Datapoint" Value="None"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+    </TextSnippet>
+    <TextSnippet ClassId="0x00002002" Name="CPU9">
+      <Property Name="Datapoint" Value="None"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+    </TextSnippet>
+    <TextSnippet ClassId="0x00002002" Name="CPU10">
+      <Property Name="Datapoint" Value="None"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+    </TextSnippet>
+    <TextSnippet ClassId="0x00002002" Name="CPU11">
+      <Property Name="Datapoint" Value="None"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+    </TextSnippet>
+    <TextSnippet ClassId="0x00002002" Name="CPU12">
+      <Property Name="Datapoint" Value="None"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+    </TextSnippet>
+  </TextSnippets>
+  <TextLayer LanguageId="en">
+    <Text ID="96654" Value="{CPU1}"/>
+    <Text ID="96655" Value="{CPU2}"/>
+    <Text ID="96656" Value="{CPU3}"/>
+    <Text ID="96657" Value="{CPU4}"/>
+    <Text ID="97028" Value="{CPU5}"/>
+    <Text ID="97029" Value="{CPU6}"/>
+    <Text ID="97030" Value="{CPU7}"/>
+    <Text ID="97031" Value="{CPU8}"/>
+    <Text ID="97032" Value="{CPU9}"/>
+    <Text ID="97033" Value="{CPU10}"/>
+    <Text ID="97034" Value="{CPU11}"/>
+    <Text ID="97035" Value="{CPU12}"/>
+  </TextLayer>
+  <TextLayer LanguageId="de">
+    <Text ID="96654" Value="{CPU1}"/>
+    <Text ID="96655" Value="{CPU2}"/>
+    <Text ID="96656" Value="{CPU3}"/>
+    <Text ID="96657" Value="{CPU4}"/>
+    <Text ID="97028" Value="{CPU5}"/>
+    <Text ID="97029" Value="{CPU6}"/>
+    <Text ID="97030" Value="{CPU7}"/>
+    <Text ID="97031" Value="{CPU8}"/>
+    <Text ID="97032" Value="{CPU9}"/>
+    <Text ID="97033" Value="{CPU10}"/>
+    <Text ID="97034" Value="{CPU11}"/>
+    <Text ID="97035" Value="{CPU12}"/>
+  </TextLayer>
+  <IndexMap>
+    <Index ID="96654" Value="0"/>
+    <Index ID="96655" Value="1"/>
+    <Index ID="96656" Value="2"/>
+    <Index ID="96657" Value="3"/>
+    <Index ID="97028" Value="4"/>
+    <Index ID="97029" Value="5"/>
+    <Index ID="97030" Value="6"/>
+    <Index ID="97031" Value="7"/>
+    <Index ID="97032" Value="8"/>
+    <Index ID="97033" Value="9"/>
+    <Index ID="97034" Value="10"/>
+    <Index ID="97035" Value="11"/>
+  </IndexMap>
+</TextGroup>

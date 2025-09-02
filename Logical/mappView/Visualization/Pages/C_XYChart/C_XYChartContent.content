@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_XYChartContent" guid="b766b560-2953-48b7-9aa7-3a14ec834bf5" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.XYChart" id="XYChart1" top="20" left="20" width="660" height="500" zIndex="101">
+      <Properties>
+        <yAxis>
+          <Element id="yAxis1" />
+        </yAxis>
+        <xAxis>
+          <Element id="xAxis1" />
+        </xAxis>
+        <graph>
+          <Element id="graph1" xAxisReference="xAxis1" yAxisReference="yAxis1" />
+        </graph>
+        <cursor>
+          <Element id="cursor1" />
+        </cursor>
+      </Properties>
+    </Widget>
+  </Widgets>
+</Content>

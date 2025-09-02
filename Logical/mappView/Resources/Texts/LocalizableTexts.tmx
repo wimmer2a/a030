@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<tmx version="1.4">
+  <header creationtool="B&amp;R Automation Studio" creationtoolversion="4.2" datatype="unknown" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX">
+    <note>Change the namespace to define where this text module should be located within the logical structure of your texts</note>
+    <prop type="x-BR-TS:Namespace">IAT</prop>
+  </header>
+  <body>
+    <tu tuid="Samples.HELLO_WORLD">
+      <tuv xml:lang="en">
+        <seg>Hello world!</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Servus Welt!</seg>
+      </tuv>
+      <tuv xml:lang="fr">
+        <seg>Bonjour tout le monde!</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Axis1">
+      <tuv xml:lang="en">
+        <seg>Axis 1 </seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Achse 1</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Axis2">
+      <tuv xml:lang="en">
+        <seg>Axis 2</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Achse 2</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Axis3">
+      <tuv xml:lang="en">
+        <seg>Axis 3</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Achse 3</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Axis4">
+      <tuv xml:lang="en">
+        <seg>Axis 4</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Achse 4</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Axis5">
+      <tuv xml:lang="en">
+        <seg>Axis 5</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Achse 5</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Acc">
+      <tuv xml:lang="en">
+        <seg>Acceleration</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Beschleunigung</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Velo">
+      <tuv xml:lang="en">
+        <seg>Velocity</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Geschwindigkeit</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Dec">
+      <tuv xml:lang="en">
+        <seg>Deceleration</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Verzögerung</seg>
+      </tuv>
+    </tu>
+    <tu tuid="AxPos">
+      <tuv xml:lang="en">
+        <seg>actual Position</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>aktuelle Position</seg>
+      </tuv>
+    </tu>
+    <tu tuid="MoveAll">
+      <tuv xml:lang="en">
+        <seg>move all</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>alle Starten</seg>
+      </tuv>
+    </tu>
+    <tu tuid="StopAll">
+      <tuv xml:lang="en">
+        <seg>stop all</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>alle stoppen</seg>
+      </tuv>
+    </tu>
+    <tu tuid="genCmd">
+      <tuv xml:lang="en">
+        <seg>general comands</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>allgemein Optionen</seg>
+      </tuv>
+    </tu>
+    <tu tuid="CpuUse">
+      <tuv xml:lang="en">
+        <seg>test Cpu usage</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Test Cpu Belastung</seg>
+      </tuv>
+    </tu>
+    <tu tuid="zone1">
+      <tuv xml:lang="en">
+        <seg>Zone 1</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Zone 1</seg>
+      </tuv>
+    </tu>
+    <tu tuid="zone2">
+      <tuv xml:lang="en">
+        <seg>Zone 2</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Zone 2</seg>
+      </tuv>
+    </tu>
+    <tu tuid="zone3">
+      <tuv xml:lang="en">
+        <seg>Zone 3</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Zone 3</seg>
+      </tuv>
+    </tu>
+    <tu tuid="zone4">
+      <tuv xml:lang="en">
+        <seg>Zone 4</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Zone 4</seg>
+      </tuv>
+    </tu>
+    <tu tuid="zone5">
+      <tuv xml:lang="en">
+        <seg>Zone 5</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Zone 5</seg>
+      </tuv>
+    </tu>
+  </body>
+</tmx>

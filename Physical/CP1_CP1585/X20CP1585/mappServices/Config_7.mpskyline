@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <Element ID="gSkyline" Type="mpskyline">
+    <Group ID="MpSkyline">
+      <Group ID="ModuleStateCollections">
+        <Group ID="[0]">
+          <Property ID="Name" Value="PrintingProductionState" />
+          <Group ID="States">
+            <Group ID="[0]" />
+            <Group ID="[1]">
+              <Property ID="Name" Value="Powered" />
+            </Group>
+            <Group ID="[2]">
+              <Property ID="Name" Value="Running" />
+            </Group>
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="NotificationCollections">
+        <Group ID="[0]">
+          <Property ID="Name" Value="PrintingProductionNotifications" />
+          <Group ID="Notifications">
+            <Group ID="[0]">
+              <Property ID="Name" Value="Information" />
+            </Group>
+            <Group ID="[1]">
+              <Property ID="Name" Value="Service" />
+            </Group>
+            <Group ID="[2]" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ModuleTypes">
+        <Group ID="[0]">
+          <Property ID="Name" Value="PrintingUnit" />
+          <Property ID="Size" Value="L" />
+          <Property ID="StateCollection" Value="PrintingProductionState" />
+          <Property ID="NotificationCollection" Value="PrintingProductionNotifications" />
+        </Group>
+        <Group ID="[1]">
+          <Property ID="Name" Value="StackerUnit" />
+          <Property ID="Size" Value="M" />
+          <Property ID="StateCollection" Value="PrintingProductionState" />
+          <Property ID="NotificationCollection" Value="PrintingProductionNotifications" />
+        </Group>
+      </Group>
+      <Group ID="Modules">
+        <Group ID="[0]">
+          <Property ID="Name" Value="Printer_Black" />
+          <Property ID="Type" Value="PrintingUnit" />
+        </Group>
+        <Group ID="[1]">
+          <Property ID="Name" Value="Stacker" />
+          <Property ID="Type" Value="StackerUnit" />
+        </Group>
+      </Group>
+    </Group>
+  </Element>
+</Configuration>

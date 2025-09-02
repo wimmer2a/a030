@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VImageListContent" guid="839faebe-7862-4459-8e4e-963b9aa13de8" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList1" top="10" left="20" width="80" height="80" zIndex="0" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList2" top="10" left="650" width="80" height="80" zIndex="1" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList3" top="100" left="380" width="80" height="80" zIndex="2" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList5" top="190" left="110" width="80" height="80" zIndex="3" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList6" top="10" left="110" width="80" height="80" zIndex="4" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList4" top="10" left="740" width="80" height="80" zIndex="5" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList7" top="100" left="470" width="80" height="80" zIndex="6" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList8" top="190" left="200" width="80" height="80" zIndex="7" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList9" top="10" left="200" width="80" height="80" zIndex="8" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList10" top="10" left="830" width="80" height="80" zIndex="9" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList11" top="100" left="560" width="80" height="80" zIndex="10" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList12" top="190" left="290" width="80" height="80" zIndex="11" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList13" top="10" left="290" width="80" height="80" zIndex="12" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList14" top="100" left="20" width="80" height="80" zIndex="13" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList15" top="100" left="650" width="80" height="80" zIndex="14" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList16" top="190" left="380" width="80" height="80" zIndex="15" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList17" top="10" left="380" width="80" height="80" zIndex="16" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList18" top="100" left="110" width="80" height="80" zIndex="17" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList19" top="100" left="740" width="80" height="80" zIndex="18" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList20" top="190" left="470" width="80" height="80" zIndex="19" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList21" top="10" left="470" width="80" height="80" zIndex="20" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList22" top="100" left="200" width="80" height="80" zIndex="21" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList23" top="100" left="830" width="80" height="80" zIndex="22" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList25" top="10" left="560" width="80" height="80" zIndex="23" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList26" top="100" left="290" width="80" height="80" zIndex="24" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList27" top="190" left="20" width="80" height="80" zIndex="25" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList24" top="190" left="560" width="80" height="80" zIndex="26" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList28" top="190" left="650" width="80" height="80" zIndex="27" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList29" top="190" left="740" width="80" height="80" zIndex="28" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList30" top="190" left="830" width="80" height="80" zIndex="29" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList39" top="280" left="740" width="80" height="80" zIndex="30" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList40" top="280" left="830" width="80" height="80" zIndex="31" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList31" top="280" left="110" width="80" height="80" zIndex="32" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList32" top="280" left="200" width="80" height="80" zIndex="33" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList33" top="280" left="290" width="80" height="80" zIndex="34" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList34" top="280" left="380" width="80" height="80" zIndex="35" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList35" top="280" left="470" width="80" height="80" zIndex="36" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList36" top="280" left="20" width="80" height="80" zIndex="37" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList37" top="280" left="560" width="80" height="80" zIndex="38" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList38" top="280" left="650" width="80" height="80" zIndex="39" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList41" top="370" left="110" width="80" height="80" zIndex="40" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList42" top="370" left="200" width="80" height="80" zIndex="41" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList43" top="370" left="290" width="80" height="80" zIndex="42" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList44" top="370" left="380" width="80" height="80" zIndex="43" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList45" top="370" left="470" width="80" height="80" zIndex="44" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList46" top="370" left="20" width="80" height="80" zIndex="45" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList47" top="370" left="560" width="80" height="80" zIndex="46" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList49" top="460" left="110" width="80" height="80" zIndex="47" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList50" top="460" left="200" width="80" height="80" zIndex="48" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList51" top="460" left="290" width="80" height="80" zIndex="49" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList52" top="460" left="380" width="80" height="80" zIndex="50" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList53" top="460" left="470" width="80" height="80" zIndex="51" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" selectedIndex="1" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList54" top="460" left="20" width="80" height="80" zIndex="52" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList55" top="460" left="560" width="80" height="80" zIndex="53" imageList="['Media/dyr_1024.png', 'Media/gruene_mamba.png']" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="98" backColor="rgba(0, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>

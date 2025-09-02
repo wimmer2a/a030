@@ -1,0 +1,4 @@
+VAR
+	Output : BOOL;
+	Input : BOOL;
+END_VAR

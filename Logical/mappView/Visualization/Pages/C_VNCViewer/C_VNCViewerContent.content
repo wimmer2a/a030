@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_VNCViewerContent" guid="996e3991-0cdd-42ea-8814-c5ce32d322d7" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.VncViewer" id="VncViewer1" top="7" left="7" width="686" height="532" zIndex="101" host="172.18.8.161" password="A30gpi" />
+  </Widgets>
+</Content>

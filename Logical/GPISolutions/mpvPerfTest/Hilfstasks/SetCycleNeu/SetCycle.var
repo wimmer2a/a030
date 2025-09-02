@@ -1,0 +1,19 @@
+(********************************************************************
+ * COPYRIGHT -- Bernecker + Rainer
+ ********************************************************************
+ * Program: setCycle
+ * File: setCycle.var
+ * Author: schlagerr
+ * Created: July 27, 2009
+ ********************************************************************
+ * Local variables of program setCycle
+ ********************************************************************)
+VAR
+	clcVar : LREAL;
+	Diff : DINT; (*Differenz von gesetzter (SetCycle) zu tatsächlicher CPU Auslastung*)
+	Diff_old : DINT;
+	IdleRate : UDINT;
+	LogIdleShow_0 : LogIdleShow;
+	loopCnt : UDINT; (*Zählvariable für for loop*)
+	ModuleID : UINT;
+END_VAR

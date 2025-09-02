@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_RadialButtonBarContent" guid="537b1706-49e3-4f5d-962a-0252978a9ab6" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar1" top="14" left="14" width="119" height="119" zIndex="101" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton1" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton2" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton3" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton4" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton5" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton6" top="73" left="70" width="24" height="18" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton7" top="84" left="42" width="27" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton8" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton9" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar2" top="147" left="14" width="119" height="119" zIndex="102" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton10" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton11" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton12" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton13" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton14" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton15" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton16" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton17" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton18" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar3" top="280" left="14" width="119" height="119" zIndex="103" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton19" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton20" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton21" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton22" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton23" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton24" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton25" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton26" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton27" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar4" top="413" left="14" width="119" height="119" zIndex="104" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton28" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton29" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton30" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton31" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton32" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton33" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton34" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton35" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton36" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar5" top="14" left="147" width="119" height="119" zIndex="105" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton37" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton38" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton39" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton40" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton41" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton42" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton43" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton44" top="0" left="0" width="24" height="17" zIndex="7" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton45" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar6" top="147" left="147" width="119" height="119" zIndex="106" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton46" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton47" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton48" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton49" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton50" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton51" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton52" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton53" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton54" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar7" top="280" left="147" width="119" height="119" zIndex="107" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton55" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton56" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton57" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton58" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton59" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton60" top="73" left="70" width="24" height="18" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton61" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton62" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton63" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar8" top="413" left="147" width="119" height="119" zIndex="108" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton64" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton65" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton66" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton67" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton68" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton69" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton70" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton71" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton72" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar9" top="14" left="280" width="119" height="119" zIndex="109" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton73" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton74" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton75" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton76" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton77" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton78" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton79" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton80" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton81" top="49" left="10" width="25" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar10" top="147" left="280" width="119" height="119" zIndex="110" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton82" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton83" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton84" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton85" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton86" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton87" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton88" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton89" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton90" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar11" top="280" left="280" width="119" height="119" zIndex="111" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton91" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton92" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton93" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton94" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton95" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton96" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton97" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton98" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton99" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar12" top="413" left="280" width="119" height="119" zIndex="112" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton100" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton101" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton102" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton103" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton104" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton105" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton106" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton107" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton108" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar13" top="14" left="413" width="119" height="119" zIndex="113" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton109" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton110" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton111" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton112" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton113" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton114" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton115" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton116" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton117" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar14" top="147" left="413" width="119" height="119" zIndex="114" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton118" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton119" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton120" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton121" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton122" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton123" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton124" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton125" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton126" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar15" top="280" left="413" width="119" height="119" zIndex="115" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton127" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton128" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton129" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton130" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton131" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton132" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton133" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton134" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton135" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar16" top="413" left="413" width="119" height="119" zIndex="116" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton136" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton137" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton138" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton139" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton140" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton141" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton142" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton143" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton144" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar17" top="14" left="546" width="119" height="119" zIndex="117" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton145" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton146" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton147" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton148" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton149" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton150" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton151" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton152" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton153" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar18" top="147" left="546" width="119" height="119" zIndex="118" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton154" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton155" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton156" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton157" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton158" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton159" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton160" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton161" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton162" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar19" top="280" left="546" width="119" height="119" zIndex="119" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton163" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton164" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton165" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton166" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton167" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton168" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton169" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton170" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton171" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar20" top="413" left="546" width="119" height="119" zIndex="120" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton172" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton173" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton174" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton175" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton176" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton177" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton178" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton179" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton180" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar21" top="14" left="672" width="119" height="119" zIndex="121" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton181" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton182" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton183" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton184" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton185" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton186" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton187" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton188" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton189" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar22" top="147" left="672" width="119" height="119" zIndex="122" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton190" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton191" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton192" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton193" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton194" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton195" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton196" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton197" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton198" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar23" top="14" left="798" width="119" height="119" zIndex="123" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton199" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton200" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton201" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton202" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton203" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton204" top="0" left="0" width="24" height="17" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton205" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton206" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton207" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadialButtonBar" id="RadialButtonBar24" top="147" left="798" width="119" height="119" zIndex="124" radius="50px" range="360">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton208" top="131" left="159" width="24" height="17" zIndex="0" text="T1" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton209" top="0" left="0" width="24" height="17" zIndex="1" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton210" top="0" left="0" width="24" height="17" zIndex="2" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton211" top="0" left="0" width="24" height="17" zIndex="3" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton212" top="0" left="0" width="24" height="17" zIndex="4" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton213" top="73" left="70" width="24" height="18" zIndex="5" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton214" top="0" left="0" width="24" height="17" zIndex="6" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton215" top="0" left="0" width="24" height="17" zIndex="7" text="T1" visible="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton216" top="0" left="0" width="24" height="17" zIndex="8" text="T1" visible="false" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

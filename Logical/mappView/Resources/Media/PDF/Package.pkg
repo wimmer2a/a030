@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.2.7.54 SP?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">PDF_Big.pdf</Object>
+    <Object Type="File">mappView.pdf</Object>
+    <Object Type="File">PDF_Small.pdf</Object>
+  </Objects>
+</Package>

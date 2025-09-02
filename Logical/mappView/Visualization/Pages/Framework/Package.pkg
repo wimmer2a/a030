@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package SubType="EmptyMappViewPackage" PackageType="EmptyMappViewPackage" xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="Package" TransferedForTargetSourceCompare="true">Frw_Page_OverView</Object>
+    <Object Type="Package" TransferedForTargetSourceCompare="true">Frw_Page_IOs</Object>
+    <Object Type="Package" TransferedForTargetSourceCompare="true">Frw_Page_TestConfig</Object>
+    <Object Type="Package" TransferedForTargetSourceCompare="true">Frw_Page_Settings</Object>
+    <Object Type="Package" TransferedForTargetSourceCompare="true">Frw_Page_Diagnose</Object>
+    <Object Type="Package" TransferedForTargetSourceCompare="true">Frw_Page_NeworkOverview</Object>
+    <Object Type="Package" TransferedForTargetSourceCompare="true">Frw_Page_SdmView</Object>
+  </Objects>
+</Package>

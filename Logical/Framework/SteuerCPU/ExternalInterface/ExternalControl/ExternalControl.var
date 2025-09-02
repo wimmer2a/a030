@@ -1,0 +1,28 @@
+VAR
+	AdrParameterList : UDINT;
+	bActivateExternControlOld : BOOL;
+	bEnabled : BOOL;
+	bOldStartCmd : BOOL;
+	Description : STRING[80];
+	ExternalControl : ExternControl_typ;
+	GPI_ArLogCreate_0 : GPI_ArLogCreate;
+	httpService_0 : httpService;
+	HttpStep : Step_typ;
+	i : USINT;
+	j : USINT;
+	LastParStartIdx : UINT;
+	LastParValueStartIdx : UINT;
+	OldResponseCnt : UDINT;
+	ParameterList : STRING[240];
+	ParName : STRING[80];
+	ParValue : STRING[80];
+	pCpuData : REFERENCE TO Cpu_typ;
+	ResponseData : STRING[260];
+	pUsint : REFERENCE TO USINT;
+	ReceivedData : ReceiveData_typ;
+	RequestedUri : STRING[240];
+	RequestHeader : httpRequestHeader_t;
+	RequestHeaderData : STRING[120];
+	ResponseHeader : httpResponseHeader_t;
+	Statistics : httpStatistics_t;
+END_VAR

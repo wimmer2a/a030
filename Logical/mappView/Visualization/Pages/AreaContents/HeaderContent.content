@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="HeaderContent" guid="5ca92dfa-a6f2-4311-8698-6202756e9c01" width="650" height="50" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo1" height="30" width="150" left="250" top="10" zIndex="0" />
+  </Widgets>
+</Content>

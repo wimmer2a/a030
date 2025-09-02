@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_GroupBoxContent" guid="5a8d8c73-bf8d-481c-baaf-84a77d9dc6a4" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox1" top="20" left="30" width="210" height="160" zIndex="101" text="GroupBox1">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.Button" id="Button1" top="7" left="19" width="71" height="30" zIndex="0" text="Button1" enable="false" />
+        <Widget xsi:type="widgets.brease.Button" id="Button2" top="47" left="19" width="71" height="30" zIndex="1" text="Button2" enable="false" />
+        <Widget xsi:type="widgets.brease.Button" id="Button3" top="87" left="19" width="71" height="30" zIndex="2" text="Button3" enable="false" />
+        <Widget xsi:type="widgets.brease.Button" id="Button4" top="7" left="109" width="71" height="30" zIndex="3" text="Button4" enable="false" />
+        <Widget xsi:type="widgets.brease.Button" id="Button5" top="47" left="109" width="71" height="30" zIndex="4" text="Button5" enable="false" />
+        <Widget xsi:type="widgets.brease.Button" id="Button6" top="87" left="109" width="71" height="30" zIndex="5" text="Button6" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox2" top="200" left="30" width="210" height="160" zIndex="102" text="GroupBox2">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.Image" id="Image1" top="17" left="19" width="71" height="43" zIndex="0" image="Media/dyr_1024.png" />
+        <Widget xsi:type="widgets.brease.Image" id="Image2" top="67" left="19" width="71" height="43" zIndex="1" image="Media/dyr_1024.png" />
+        <Widget xsi:type="widgets.brease.Image" id="Image3" top="17" left="109" width="71" height="43" zIndex="2" image="Media/dyr_1024.png" />
+        <Widget xsi:type="widgets.brease.Image" id="Image4" top="67" left="109" width="71" height="43" zIndex="3" image="Media/dyr_1024.png" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox3" top="380" left="30" width="210" height="160" zIndex="103" text="GroupBox3">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput1" top="7" left="10" width="80" height="30" zIndex="0" />
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput2" top="47" left="10" width="80" height="30" zIndex="1" />
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput3" top="87" left="10" width="80" height="30" zIndex="2" />
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput4" top="7" left="100" width="80" height="30" zIndex="3" />
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput5" top="47" left="100" width="80" height="30" zIndex="4" />
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput6" top="87" left="100" width="80" height="30" zIndex="5" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox4" top="20" left="260" width="200" height="160" zIndex="104" text="GroupBox4">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector1" top="7" left="9" width="81" height="30" zIndex="0" enable="false" />
+        <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector2" top="47" left="9" width="81" height="30" zIndex="1" enable="false" />
+        <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector3" top="87" left="9" width="81" height="30" zIndex="2" enable="false" />
+        <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector4" top="7" left="99" width="81" height="30" zIndex="3" enable="false" />
+        <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector5" top="47" left="99" width="81" height="30" zIndex="4" enable="false" />
+        <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector6" top="87" left="99" width="81" height="30" zIndex="5" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox5" top="200" left="260" width="200" height="160" zIndex="105" text="GroupBox5">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox1" top="7" left="9" width="71" height="30" zIndex="0" text="CB1" />
+        <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox2" top="47" left="9" width="71" height="30" zIndex="1" text="CB2" />
+        <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox3" top="87" left="9" width="71" height="30" zIndex="2" text="CB3" />
+        <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox4" top="7" left="109" width="71" height="30" zIndex="3" text="CB4" />
+        <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox5" top="47" left="109" width="71" height="30" zIndex="4" text="CB5" />
+        <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox6" top="87" left="109" width="71" height="30" zIndex="5" text="CB6" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox6" top="380" left="260" width="200" height="160" zIndex="106" text="GroupBox6">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DateTimeOutput" id="DateTimeOutput1" top="7" left="-1" width="191" height="30" zIndex="0" fontSize="10px" />
+        <Widget xsi:type="widgets.brease.DateTimeOutput" id="DateTimeOutput2" top="37" left="-1" width="191" height="30" zIndex="1" fontSize="10px" />
+        <Widget xsi:type="widgets.brease.DateTimeOutput" id="DateTimeOutput3" top="67" left="-1" width="191" height="30" zIndex="2" fontSize="10px" />
+        <Widget xsi:type="widgets.brease.DateTimeOutput" id="DateTimeOutput4" top="97" left="-1" width="191" height="30" zIndex="3" fontSize="10px" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox9" top="380" left="480" width="200" height="160" zIndex="107" text="GroupBox9">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.Password" id="Password1" top="7" left="9" width="81" height="30" zIndex="0" />
+        <Widget xsi:type="widgets.brease.Password" id="Password2" top="47" left="9" width="81" height="30" zIndex="1" />
+        <Widget xsi:type="widgets.brease.Password" id="Password3" top="87" left="9" width="81" height="30" zIndex="2" />
+        <Widget xsi:type="widgets.brease.Password" id="Password4" top="7" left="99" width="81" height="30" zIndex="3" />
+        <Widget xsi:type="widgets.brease.Password" id="Password5" top="47" left="99" width="81" height="30" zIndex="4" />
+        <Widget xsi:type="widgets.brease.Password" id="Password6" top="87" left="99" width="81" height="30" zIndex="5" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox8" top="200" left="480" width="200" height="160" zIndex="108" text="GroupBox8">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton1" top="7" left="9" width="71" height="30" zIndex="0" text="LB1" />
+        <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton2" top="47" left="9" width="71" height="30" zIndex="1" text="LB2" />
+        <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton3" top="87" left="9" width="71" height="30" zIndex="2" text="LB3" />
+        <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton10" top="7" left="109" width="71" height="30" zIndex="3" text="LB4" />
+        <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton11" top="47" left="109" width="71" height="30" zIndex="4" text="LB5" />
+        <Widget xsi:type="widgets.brease.LoginButton" id="LoginButton12" top="87" left="109" width="71" height="30" zIndex="5" text="LB6" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox7" top="20" left="480" width="200" height="160" zIndex="109" text="GroupBox7">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.Label" id="Label1" top="7" left="9" width="81" height="33" zIndex="0" text="Label1" backColor="rgba(255, 128, 0, 1)" bold="true" italic="true" />
+        <Widget xsi:type="widgets.brease.Label" id="Label2" top="47" left="9" width="81" height="33" zIndex="1" text="Label2" borderWidth="5px" backColor="rgba(255, 255, 255, 1)" borderColor="rgba(192, 0, 192, 1)" borderStyle="dashed" fontName="Arial Unicode" fontSize="13px" underline="true" />
+        <Widget xsi:type="widgets.brease.Label" id="Label3" top="87" left="9" width="81" height="33" zIndex="2" text="Label3" borderWidth="3px" borderColor="rgba(0, 192, 0, 1)" borderStyle="dotted" fontName="Times New Roman" bold="true" />
+        <Widget xsi:type="widgets.brease.Label" id="Label4" top="7" left="109" width="81" height="33" zIndex="3" text="Label4" borderWidth="5px" borderColor="rgba(255, 128, 0, 1)" borderStyle="groove" fontName="Courier New" fontSize="12px" underline="true" />
+        <Widget xsi:type="widgets.brease.Label" id="Label5" top="47" left="109" width="81" height="33" zIndex="4" text="Label5" borderWidth="2px" borderColor="rgba(192, 0, 192, 1)" borderStyle="solid" bold="true" />
+        <Widget xsi:type="widgets.brease.Label" id="Label6" top="87" left="109" width="81" height="33" zIndex="5" text="Label6" borderWidth="5px" borderColor="rgba(0, 192, 0, 1)" borderStyle="double" fontName="Arial Unicode" fontSize="13px" italic="true" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox10" top="20" left="700" width="200" height="160" zIndex="110" text="GroupBox10">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton1" top="7" left="9" width="71" height="30" zIndex="0" text="RB1" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton2" top="47" left="9" width="71" height="30" zIndex="1" text="RB2" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton3" top="87" left="9" width="71" height="30" zIndex="2" text="RB3" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton4" top="7" left="109" width="71" height="30" zIndex="3" text="RB4" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton5" top="47" left="109" width="71" height="30" zIndex="4" text="RB5" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton6" top="87" left="109" width="71" height="30" zIndex="5" text="RB6" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox11" top="200" left="700" width="200" height="160" zIndex="111" text="GroupBox11">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar1" top="7" left="19" width="161" height="25" zIndex="0" />
+        <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar2" top="37" left="19" width="161" height="25" zIndex="1" barColor="rgba(128, 0, 128, 1)" />
+        <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar3" top="67" left="19" width="161" height="25" zIndex="2" barColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar4" top="97" left="19" width="161" height="25" zIndex="3" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

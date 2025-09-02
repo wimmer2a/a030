@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <Element ID="CodeBoxCfg" Type="mpcodebox">
+    <Group ID="gen">
+      <Property ID="progLoc" Value="CF" />
+      <Selector ID="signProg" Value="true">
+        <Property ID="pwd" Value="123" />
+      </Selector>
+      <Selector ID="signMacro" Value="true">
+        <Property ID="pwd" Value="123" />
+      </Selector>
+    </Group>
+    <Group ID="arg">
+      <Group ID="0">
+        <Property ID="id" Value="IndexARG" />
+        <Property ID="text" Value="IndexARG" />
+        <Selector ID="dat" Value="2">
+          <Property ID="min" Value="0" />
+          <Property ID="max" Value="9" />
+        </Selector>
+      </Group>
+    </Group>
+    <Group ID="macro">
+      <Group ID="act">
+        <Group ID="0">
+          <Property ID="id" Value="Action_Output" />
+          <Property ID="text" Value="Action_Output" />
+          <Group ID="cd">
+            <Property ID="0" Value="$Data:Output:=#IN;" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="cond">
+        <Group ID="0">
+          <Property ID="id" Value="Condition_Input" />
+          <Property ID="text" Value="Condition_Input" />
+          <Group ID="cd">
+            <Property ID="0" Value="#R:=$Data:Input$;" />
+          </Group>
+        </Group>
+      </Group>
+    </Group>
+  </Element>
+</Configuration>

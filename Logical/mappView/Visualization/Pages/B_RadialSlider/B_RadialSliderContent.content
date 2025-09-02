@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_RadialSliderContent" guid="bffefed0-3e08-4e77-a282-43dc97b891be" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider1" top="7" left="14" width="77" height="77" zIndex="101" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider2" top="98" left="14" width="77" height="77" zIndex="102" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider3" top="189" left="14" width="77" height="77" zIndex="103" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider4" top="280" left="14" width="77" height="77" zIndex="104" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider5" top="371" left="14" width="77" height="77" zIndex="105" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider6" top="462" left="14" width="77" height="77" zIndex="106" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider7" top="7" left="105" width="77" height="77" zIndex="107" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider8" top="98" left="105" width="77" height="77" zIndex="108" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider9" top="189" left="105" width="77" height="77" zIndex="109" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider10" top="280" left="105" width="77" height="77" zIndex="110" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider11" top="371" left="105" width="77" height="77" zIndex="111" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider12" top="462" left="105" width="77" height="77" zIndex="112" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider13" top="7" left="196" width="77" height="77" zIndex="113" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider14" top="98" left="196" width="77" height="77" zIndex="114" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider15" top="189" left="196" width="77" height="77" zIndex="115" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider16" top="280" left="196" width="77" height="77" zIndex="116" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider17" top="371" left="196" width="77" height="77" zIndex="117" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider18" top="462" left="196" width="77" height="77" zIndex="118" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider19" top="7" left="287" width="77" height="77" zIndex="119" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider20" top="98" left="287" width="77" height="77" zIndex="120" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider21" top="189" left="287" width="77" height="77" zIndex="121" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider22" top="280" left="287" width="77" height="77" zIndex="122" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider23" top="371" left="287" width="77" height="77" zIndex="123" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider24" top="462" left="287" width="77" height="77" zIndex="124" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider25" top="7" left="378" width="77" height="77" zIndex="125" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider26" top="98" left="378" width="77" height="77" zIndex="126" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider27" top="189" left="378" width="77" height="77" zIndex="127" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider28" top="280" left="378" width="77" height="77" zIndex="128" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider29" top="371" left="378" width="77" height="77" zIndex="129" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider30" top="462" left="378" width="77" height="77" zIndex="130" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider31" top="7" left="469" width="77" height="77" zIndex="131" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider32" top="98" left="469" width="77" height="77" zIndex="132" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider33" top="189" left="469" width="77" height="77" zIndex="133" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider34" top="280" left="469" width="77" height="77" zIndex="134" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider35" top="371" left="469" width="77" height="77" zIndex="135" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider36" top="462" left="469" width="77" height="77" zIndex="136" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider37" top="7" left="560" width="77" height="77" zIndex="137" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider38" top="98" left="560" width="77" height="77" zIndex="138" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider39" top="189" left="560" width="77" height="77" zIndex="139" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider40" top="280" left="560" width="77" height="77" zIndex="140" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider41" top="371" left="560" width="77" height="77" zIndex="141" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider42" top="462" left="560" width="77" height="77" zIndex="142" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider43" top="7" left="651" width="77" height="77" zIndex="143" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider44" top="98" left="651" width="77" height="77" zIndex="144" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider45" top="189" left="651" width="77" height="77" zIndex="145" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider46" top="280" left="651" width="77" height="77" zIndex="146" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider47" top="7" left="742" width="77" height="77" zIndex="147" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider48" top="98" left="742" width="77" height="77" zIndex="148" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider49" top="189" left="742" width="77" height="77" zIndex="149" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider50" top="280" left="742" width="77" height="77" zIndex="150" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider51" top="7" left="833" width="77" height="77" zIndex="151" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider52" top="98" left="833" width="77" height="77" zIndex="152" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider53" top="189" left="833" width="77" height="77" zIndex="153" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+    <Widget xsi:type="widgets.brease.RadialSlider" id="RadialSlider54" top="280" left="833" width="77" height="77" zIndex="154" radius="30px" thumbSize="20px" trackSize="5px" fontSize="20px" />
+  </Widgets>
+</Content>

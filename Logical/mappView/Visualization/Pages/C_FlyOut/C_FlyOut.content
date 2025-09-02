@@ -1,0 +1,196 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_FlyOutContent" guid="b919b87a-4192-4510-9644-2c4a1c6946b6" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut1" top="0" left="10" width="100" height="200" zIndex="101" docking="top" text="FlyOut1">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput1" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut2" top="0" left="70" width="100" height="200" zIndex="139" docking="top" text="FlyOut2">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput2" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut3" top="0" left="130" width="100" height="200" zIndex="140" docking="top" text="FlyOut3">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput3" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut4" top="0" left="190" width="100" height="200" zIndex="141" docking="top" text="FlyOut4">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput4" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut5" top="0" left="250" width="100" height="200" zIndex="142" docking="top" text="FlyOut5">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput5" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut6" top="0" left="310" width="100" height="200" zIndex="143" docking="top" text="FlyOut6">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput6" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut7" top="0" left="370" width="100" height="200" zIndex="144" docking="top" text="FlyOut7">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput7" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut8" top="0" left="430" width="100" height="200" zIndex="145" docking="top" text="FlyOut8">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput8" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut9" top="0" left="490" width="100" height="200" zIndex="109" docking="top" text="FlyOut9">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput9" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut10" top="0" left="550" width="100" height="200" zIndex="110" docking="top" text="FlyOut10">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput10" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut11" top="0" left="610" width="100" height="200" zIndex="111" docking="top" text="FlyOut11">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput11" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut12" top="0" left="670" width="100" height="200" zIndex="112" docking="top" text="FlyOut12">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput12" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut13" top="0" left="730" width="100" height="200" zIndex="113" docking="top" text="FlyOut13">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput13" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut14" top="0" left="790" width="100" height="200" zIndex="114" docking="top" text="FlyOut14">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput14" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut15" top="0" left="850" width="100" height="200" zIndex="115" docking="top" text="FlyOut15">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput15" top="100" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut16" top="60" left="0" width="100" height="200" zIndex="116" docking="right" text="FlyOut16">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextInput" id="TextInput1" top="20" left="-4" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut17" top="120" left="0" width="100" height="200" zIndex="117" docking="right" text="FlyOut17">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextInput" id="TextInput2" top="20" left="-4" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut18" top="180" left="0" width="100" height="200" zIndex="118" docking="right" text="FlyOut18">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextInput" id="TextInput3" top="20" left="-4" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut19" top="240" left="0" width="100" height="200" zIndex="119" docking="right" text="FlyOut19">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextInput" id="TextInput4" top="20" left="-4" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut20" top="300" left="0" width="100" height="200" zIndex="120" docking="right" text="FlyOut20">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextInput" id="TextInput5" top="30" left="-4" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut21" top="0" left="180" width="100" height="200" zIndex="146" docking="bottom" text="FlyOut21">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton3" top="20" left="10" width="80" height="30" zIndex="0" text="RadioButton3" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut22" top="500" left="0" width="100" height="200" zIndex="147" text="FlyOut22">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput8" top="30" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut23" top="70" left="0" width="100" height="200" zIndex="148" text="FlyOut23">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput1" top="20" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut24" top="130" left="0" width="100" height="200" zIndex="149" text="FlyOut24">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput2" top="20" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut25" top="190" left="0" width="100" height="200" zIndex="150" text="FlyOut25">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput3" top="20" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut26" top="250" left="0" width="100" height="200" zIndex="151" text="FlyOut26">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput4" top="20" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut27" top="310" left="0" width="100" height="200" zIndex="152" text="FlyOut27">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput5" top="20" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut28" top="370" left="0" width="100" height="200" zIndex="153" text="FlyOut28">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput6" top="20" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut29" top="0" left="60" width="100" height="200" zIndex="129" docking="bottom" text="FlyOut29">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton1" top="20" left="10" width="80" height="30" zIndex="0" text="RadioButton1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut30" top="0" left="120" width="100" height="200" zIndex="130" docking="bottom" text="FlyOut30">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton2" top="20" left="10" width="80" height="30" zIndex="0" text="RadioButton2" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut31" top="430" left="0" width="100" height="200" zIndex="154" text="FlyOut31">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput7" top="20" left="0" width="100" height="30" zIndex="0" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut32" top="0" left="240" width="100" height="200" zIndex="132" docking="bottom" text="FlyOut32">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton4" top="20" left="10" width="80" height="30" zIndex="0" text="RadioButton4" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut33" top="0" left="300" width="100" height="200" zIndex="133" docking="bottom" text="FlyOut33">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton5" top="20" left="10" width="80" height="30" zIndex="0" text="RadioButton5" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut34" top="0" left="360" width="100" height="200" zIndex="134" docking="bottom" text="FlyOut34">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton6" top="20" left="10" width="80" height="30" zIndex="0" text="RadioButton6" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut35" top="0" left="420" width="100" height="200" zIndex="135" docking="bottom" text="FlyOut35">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton7" top="20" left="10" width="80" height="30" zIndex="0" text="RadioButton7" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut36" top="0" left="480" width="100" height="200" zIndex="136" docking="bottom" text="FlyOut36">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton8" top="20" left="10" width="80" height="30" zIndex="0" text="RadioButton8" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut37" top="0" left="540" width="100" height="200" zIndex="137" docking="bottom" text="FlyOut37">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton9" top="20" left="10" width="80" height="30" zIndex="0" text="RadioButton9" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlyOut" id="FlyOut38" top="0" left="600" width="100" height="200" zIndex="138" docking="bottom" text="FlyOut38">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton10" top="20" left="10" width="80" height="30" zIndex="0" text="RadioButton10" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

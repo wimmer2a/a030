@@ -1,0 +1,24 @@
+(********************************************************************
+ * COPYRIGHT -- B&R Industrial Automation GmbH
+ ********************************************************************
+ * Library: GPI_ARLog
+ * File: GPI_ARLog.var
+ * Author: GPI
+ * Created: June 20, 2013
+ ********************************************************************
+ * Constants of library GPI_ARLog
+ ********************************************************************)
+VAR CONSTANT
+	OPTION_FILE_OW : UDINT := 1;
+	errGPI_ARLOG_PARAM_INVALID : UINT := 56000;
+	errGPI_ARLOG_INDEX_INVALID : UINT := 56001;
+	errGPI_ARLOG_NO_FILE_SELECTED : UINT := 56002;
+	errGPI_ARLOG_NAME_INVALID : UINT := 56003;
+	errGPI_ARLOG_TEXT_INVALID : UINT := 56004;
+	errGPI_ARLOG_IDENT_INVALID : UINT := 56005;
+	errGPI_ARLOG_TASKCLASS_INVALID : UINT := 56006;
+	errGPI_ARLOG_LOGLEVEL_INVALID : UINT := 56007;
+	errGPI_ARLOG_BUFFERSIZE_INVALID : UINT := 56008;
+	errGPI_ARLOG_BUFFER_FULL : UINT := 56009;
+	errGPI_ARLOG_ENTERED_BY_TO_LONG : UINT := 56010;
+END_VAR

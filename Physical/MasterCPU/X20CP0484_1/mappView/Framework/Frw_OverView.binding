@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="Frw_OverView" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.OnlineState" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TableItemImageList1" attribute="selectedIndex" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.Enable" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TableItemImageList_Enable" attribute="selectedIndex" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.Do" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TableItemImageList_CpuOnOff" attribute="selectedIndex" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.ActTestCase" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TableItem4" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.TableConfig" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="Table1" attribute="tableConfiguration" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.ControlStep" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TableItem5" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.ActState" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TableItemImageList4" attribute="selectedIndex" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.SelectedRow" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="Table1" attribute="selectedRow" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.SelectedColumn" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="Table1" attribute="selectedColumn" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.VariousInfo" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TableItem_VariousInfo" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.CpuNames" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TableItem1" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.VariousInfoHeader" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TableItem_VariousInfo" attribute="text" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.TestModeText" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TextOutput1" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.TestCounter" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TableItem_TestCounter" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.Recount" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TableItem_Recount" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.HideUnselected" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="CheckBox1" attribute="value" />
+    </Binding>
+  </Bindings>
+</BindingsSet>

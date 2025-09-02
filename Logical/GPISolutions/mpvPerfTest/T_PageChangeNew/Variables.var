@@ -1,0 +1,79 @@
+VAR
+	arduinoIp : STRING[80];
+	bTestReboot : BOOL;
+	checkCounter : USINT;
+	clientIndex : UDINT;
+END_VAR
+VAR CONSTANT
+	CLIENTS_MAX : USINT := 8;
+END_VAR
+VAR
+	csvDir : STRING[160];
+	CSV_Entry : GPI_ValueLogEntry;
+	CSV_File : GPI_ValueLogFile;
+	CSV_Init : GPI_ValueLogInit;
+	CSV_Vallog_Data : ARRAY[0..19] OF ValueLogData_typ;
+	Description : {REDUND_UNREPLICABLE} STRING[160];
+	DTGetTime_0 : DTGetTime;
+	errorCounter : USINT;
+	errorNumber : DINT;
+	errorStepNo : USINT;
+	failedPages : USINT;
+	goToMain : USINT;
+	GPI_SeqRegTestCase_0 : {REDUND_UNREPLICABLE} GPI_SeqRegTestCase;
+	i : USINT;
+	itoaString : STRING[80];
+	itoaString2 : STRING[80];
+	j : USINT;
+	k : USINT;
+	lastStepNo : USINT;
+	lastStepText : STRING[160];
+	measureString : STRING[500];
+	mpvClient : ARRAY[0..CLIENTS_MAX] OF mpvClient_typ;
+	pageCycle : USINT;
+	pageIndex : UDINT;
+END_VAR
+VAR CONSTANT
+	PAGES_MAX : UDINT := 87;
+END_VAR
+VAR
+	PAGE_CYCLES : USINT;
+END_VAR
+VAR CONSTANT
+	PAGE_CYCLES_MAX : USINT := 20;
+END_VAR
+VAR
+	plkIosOk : BOOL;
+	retryStepNo : USINT;
+	startTime : DINT;
+	Status : UINT;
+	Step : {REDUND_UNREPLICABLE} Step_typ;
+	stepText : STRING[80];
+	stressLevel : ARRAY[0..STRESS_LEVELS_MAX] OF stressLevel_typ;
+	stressLevelindex : USINT;
+END_VAR
+VAR CONSTANT
+	STRESS_LEVELS_MAX : USINT := 2;
+END_VAR
+VAR
+	systemTime : DINT;
+	systemTime1000 : DINT;
+	TestControl : {REDUND_UNREPLICABLE} TestSeqTestCase_typ;
+	testInfo : testInfo_typ;
+	TmpValue : STRING[15];
+	TON_0 : TON;
+	UdpClose_0 : UdpClose;
+	udpIdent : UDINT;
+	UdpOpen_0 : UdpOpen;
+	UdpRecv_0 : UdpRecv;
+	UdpSend_0 : UdpSend;
+	udpString : STRING[80];
+END_VAR
+VAR CONSTANT
+	UDP_PORT : UDINT := 8888;
+END_VAR
+VAR
+	valString : STRING[10];
+	visibleRec : BOOL;
+	CSVisOpen : BOOL;
+END_VAR

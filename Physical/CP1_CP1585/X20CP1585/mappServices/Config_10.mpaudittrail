@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <Element ID="gAuditTrail" Type="mpaudittrail">
+    <Group ID="Audit">
+      <Selector ID="Memory" Value="0">
+        <Property ID="Type" Value="0" />
+      </Selector>
+      <Group ID="Events">
+        <Property ID="[0]" Value="100" />
+        <Property ID="[1]" Value="101" />
+        <Property ID="[2]" Value="102" />
+        <Property ID="[3]" Value="103" />
+        <Property ID="[4]" Value="104" />
+        <Property ID="[5]" Value="106" />
+        <Property ID="[6]" Value="150" />
+        <Property ID="[7]" Value="154" />
+        <Property ID="[8]" Value="156" />
+        <Property ID="[9]" Value="157" />
+        <Property ID="[10]" Value="166" />
+        <Property ID="[11]" Value="168" />
+        <Property ID="[12]" Value="400" />
+        <Property ID="[13]" Value="402" />
+      </Group>
+      <Group ID="TextSource">
+        <Property ID="DisplayFormat" Value="[%[TIME=%c]] [%msg]" />
+        <Property ID="ExportFormat" Value="Same" />
+      </Group>
+      <Group ID="Export">
+        <Property ID="Encrypt" Value="FALSE" />
+      </Group>
+    </Group>
+  </Element>
+</Configuration>

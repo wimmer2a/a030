@@ -1,0 +1,12 @@
+VAR
+	task_duration_real : UDINT;
+	i : UDINT;
+	dummyvar1 : DINT;
+	start_msec : DINT;
+	end_msec : UDINT;
+	set_load : DINT;
+	RTInfo_0 : RTInfo;
+	start_tick : DINT;
+	end_tick : UDINT;
+	set_load_old : USINT;
+END_VAR

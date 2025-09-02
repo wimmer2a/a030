@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=6.0.2.177 FileVersion="4.9"?>
+<Hardware xmlns="http://br-automation.co.at/AS/Hardware">
+  <Module Name="X20EM1612" Type="X20EM1612" Version="1.1.1.0">
+    <Connector Name="IF2">
+      <Parameter ID="ActivateDevice" Value="1" />
+      <Parameter ID="HostName" Value="c03-control-cpu" />
+      <Group ID="Vnc1" />
+      <Parameter ID="VncVcObjectName1" Value="Visu_T" />
+      <Parameter ID="VncKeyMappingFile1" Value="VC\PS2-Keyboard.dis" />
+      <Parameter ID="VncMaxConnections1" Value="10" />
+      <Parameter ID="VncTitle1" Value="GPI Framework Development" />
+      <Parameter ID="ActivateSnmp" Value="2" />
+    </Connector>
+    <Connector Name="IF3">
+      <Parameter ID="Operation" Value="EthOnly" />
+      <Parameter ID="Baudrate" Value="100" />
+      <Parameter ID="HostName" Value="c03-control-cpu" />
+      <Parameter ID="EthernetMode" Value="DHCPServer" />
+      <Parameter ID="InternetAddress" Value="10.99.0.1" />
+      <Parameter ID="SubnetMask" Value="255.255.255.0" />
+      <Group ID="Lease1" />
+      <Parameter ID="LeaseName1" Value="1" />
+      <Parameter ID="LeaseStartAddress1" Value="10.99.0.100" />
+      <Parameter ID="LeaseStopAddress1" Value="10.99.0.150" />
+      <Parameter ID="LeaseSubnetMask1" Value="255.255.255.0" />
+      <Parameter ID="LeaseDefaultGateway1" Value="10.99.0.1" />
+    </Connector>
+    <Parameter ID="ConfigurationID" Value="GPI_Framework_Development_SteuerCPU" />
+    <Parameter ID="UserPartitionSize" Value="500" />
+    <Parameter ID="VolatileGlobalPvSize" Value="110000" />
+    <Parameter ID="TimerDeviceType" Value="EPLX2X" />
+    <Parameter ID="TimerDevice" Value="X20EM1612.IF6" />
+    <Parameter ID="TaskClassIdleTime" Value="2000" />
+    <Parameter ID="Cyclic1Stack" Value="32000" />
+    <Parameter ID="Cyclic8Stack" Value="32000" />
+    <Group ID="FileDevice1" />
+    <Parameter ID="FileDeviceName1" Value="USER" />
+    <Parameter ID="FileDevicePath1" Value="USER_PATH" />
+    <Parameter ID="EthernetHostName" Value="c03-control-cpu" />
+    <Parameter ID="ActivateDns" Value="1" />
+    <Parameter ID="DnsDefaultDomain" Value="brdev.net" />
+    <Parameter ID="GetDnsFromDhcp" Value="2" />
+    <Parameter ID="ActivateFtpServer" Value="1" />
+    <Parameter ID="FTPProtocol" Value="1" />
+    <Group ID="FtpUser1" />
+    <Parameter ID="FtpUsername1" Value="Results" />
+    <Parameter ID="FtpUserPassword1" Value="0N9YMEeU7pZNvENszh8KpMEIUbh04ccN2tEdUHg3Cwg=" />
+    <Parameter ID="FtpUserSalt1" Value="6wiRC7/z" />
+    <Parameter ID="FTPAccessRight1" Value="0" />
+    <Parameter ID="FTPMSpath1" Value="Results" />
+    <Parameter ID="ActivateWebServer" Value="1" />
+    <Parameter ID="WebServerProtocol" Value="1" />
+    <Parameter ID="ActivateSdm" Value="1" />
+  </Module>
+</Hardware>

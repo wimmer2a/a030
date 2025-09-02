@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="MainPageContent" guid="42295f08-4951-4c69-9daf-23730a8b26f1" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton1" top="180" left="10" width="120" zIndex="0" pageId="VButton" text="Button" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton2" top="220" left="10" width="120" zIndex="1" pageId="VCheckBox" text="CheckBox" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton3" top="260" left="10" width="120" zIndex="2" pageId="VDateTimeInput" text="DateTimeInput" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton4" top="300" left="10" width="120" zIndex="3" pageId="VDateTimeOutput" text="DateTimeOutput" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton5" top="340" left="10" width="120" zIndex="4" pageId="VEllipse" text="Ellipse" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton6" top="380" left="10" width="120" zIndex="5" pageId="VImage" text="Image" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton7" top="420" left="10" width="120" zIndex="6" pageId="VImageList" text="ImageList" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton8" top="460" left="10" width="120" zIndex="7" pageId="VLabel" text="Label" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton9" top="500" left="10" width="120" zIndex="8" pageId="VLanguageSelector" text="LanguageSelector" fontSize="11px" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton10" top="20" left="140" width="120" zIndex="9" pageId="VLine" text="Line" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton11" top="60" left="140" width="120" zIndex="10" pageId="VLogin" text="Login" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton12" top="100" left="140" width="120" zIndex="11" pageId="VLoginButton" text="LoginButton" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton13" top="140" left="140" width="120" zIndex="12" pageId="VLoginInfo" text="LoginInfo" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton15" top="180" left="140" width="120" zIndex="13" pageId="VLogoutButton" text="LogoutButton" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton16" top="220" left="140" width="120" zIndex="14" pageId="VMeasurementSystem" text="MeasurementSystem" fontSize="9px" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton17" top="260" left="140" width="120" zIndex="15" pageId="VMomentaryPushButton" text="MomentaryPushButton" fontSize="9px" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton18" top="300" left="140" width="120" zIndex="16" pageId="VNavigation" text="Navigation" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton19" top="340" left="140" width="120" zIndex="17" pageId="VNavigationBar" text="NavigationBar" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton20" top="380" left="140" width="120" zIndex="18" pageId="VNumericInput" text="NumericInput" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton21" top="420" left="140" width="120" zIndex="19" pageId="VNumericOutput" text="NumericOutput" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton22" top="100" left="10" width="120" zIndex="20" pageId="PdfPageSmall" text="Pdf-Page small" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton23" top="140" left="10" width="120" zIndex="21" pageId="PdfPageBig" text="Pdf-Page big" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton24" top="460" left="140" width="120" zIndex="22" pageId="VProgressBar" text="ProgressBar" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton25" top="500" left="140" width="120" zIndex="23" pageId="VPushButton" text="PushButton" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton26" top="20" left="270" width="120" zIndex="24" pageId="VRectangle" text="Rectangle" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton27" top="20" left="10" width="120" zIndex="25" pageId="StressPage" text="StressPage" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton29" top="60" left="270" width="120" zIndex="26" pageId="VTextInput" text="TextInput" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton30" top="100" left="270" width="120" zIndex="27" pageId="VTextOutput" text="TextOutput" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton31" top="140" left="270" width="120" zIndex="28" pageId="VToggleButton" text="ToggleButton" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton28" top="60" left="10" width="120" zIndex="101" pageId="PdfPageSmallNative" text="Pdf-Page small native" fontSize="9px" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton32" top="180" left="270" width="120" zIndex="102" pageId="B_BarChart" text="BarChart" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton33" top="220" left="270" width="120" zIndex="103" pageId="B_BarChartItem" text="BarChartItem" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton34" top="260" left="270" width="120" zIndex="104" pageId="B_BasicSlider" text="BasicSlider" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton35" top="300" left="270" width="120" zIndex="105" pageId="B_ButtonBar" text="ButtonBar" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton36" top="340" left="270" width="120" zIndex="106" pageId="B_DropDownBox" text="DropDownBox" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton37" top="380" left="270" width="120" zIndex="107" pageId="B_GroupBox" text="GroupBox" italic="false" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton38" top="420" left="270" width="120" zIndex="108" pageId="B_LinearGauge" text="LinearGauge" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton39" top="460" left="270" width="120" zIndex="109" pageId="B_ListBox" text="ListBox" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton40" top="500" left="270" width="120" zIndex="110" pageId="B_Password" text="Password" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton41" top="20" left="400" width="120" zIndex="111" pageId="B_RadialGauge" text="RadialGauge" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton42" top="60" left="400" width="120" zIndex="112" pageId="B_RadioButton" text="RadioButton" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton43" top="100" left="400" width="120" zIndex="113" pageId="B_RadioButtonGroup" text="RadioButtonGroup" fontSize="11px" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton44" top="140" left="400" width="120" zIndex="114" pageId="B_TabControl" text="TabControl" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton45" top="180" left="400" width="120" zIndex="115" pageId="B_TabItem" text="TabItem" fontSize="12px" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton46" top="220" left="400" width="120" zIndex="116" pageId="B_Table" text="Table" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton47" top="260" left="400" width="120" zIndex="117" pageId="B_TableItem" text="TableItem" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton48" top="300" left="400" width="120" zIndex="118" pageId="B_ToggleSwitch" text="ToggleSwitch" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton49" top="340" left="400" width="120" zIndex="119" pageId="C_FavoriteWatch" text="FavoriteWatch" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton50" top="140" left="530" width="120" zIndex="120" pageId="B_AlarmList" text="AlarmList" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton51" top="180" left="530" width="120" zIndex="121" pageId="B_FlexBox" text="FlexBox" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton52" top="380" left="400" width="120" zIndex="122" pageId="C_FlyOut" text="FlyOut" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton53" top="420" left="400" width="120" zIndex="123" pageId="C_LineChart" text="LineChart" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton54" top="460" left="400" width="120" zIndex="124" pageId="C_OnlineChart" text="OnlineChart" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton55" top="500" left="400" width="120" zIndex="125" pageId="C_Timeline" text="Timeline" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton56" top="20" left="530" width="120" zIndex="126" pageId="C_VideoPlayer" text="VideoPlayer" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton57" top="60" left="530" width="120" zIndex="127" pageId="C_WebViewer" text="WebViewer" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton58" top="100" left="530" width="120" zIndex="128" pageId="PerfNumOut" text="PerfNumOut" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton59" top="220" left="530" width="120" zIndex="129" pageId="C_LadderEditor" text="LadderEditor" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton60" top="260" left="530" width="120" zIndex="130" pageId="C_Paper" text="Paper" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton61" top="300" left="530" width="120" zIndex="131" pageId="B_PieChart" text="PieChart" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton62" top="340" left="530" width="120" zIndex="132" pageId="C_ProfileGenerator" text="ProfileGenerator" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton63" top="380" left="530" width="120" zIndex="133" pageId="B_RadialSlider" text="RadialSlider" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton64" top="420" left="530" width="120" zIndex="134" pageId="C_Sequencer" text="Sequencer" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton65" top="460" left="530" width="120" zIndex="135" pageId="B_TableItemImageList" text="TableItemImageList" fontSize="11px" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton66" top="500" left="530" width="120" zIndex="136" pageId="C_VNCViewer" text="VNCViewer" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton67" top="20" left="660" width="120" zIndex="137" pageId="B_AlarmHistory" text="AlarmHistory" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton68" top="60" left="660" width="120" zIndex="138" pageId="B_AuditList" text="AuditList" bold="false" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton69" top="100" left="660" width="120" zIndex="139" pageId="B_TextPicker" text="TextPicker" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton70" top="140" left="660" width="120" zIndex="140" pageId="B_RadialButtonBar" text="RadialButtonBar" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton71" top="180" left="660" width="120" zIndex="141" pageId="C_BarChartThreshold" text="BarChartThreshold" fontSize="11px" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton72" top="220" left="660" width="120" zIndex="142" pageId="C_StackedBarChart" text="StackedBarChart" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton73" top="260" left="660" width="120" zIndex="143" pageId="C_ContentControl" text="ContentControl" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton74" top="300" left="660" width="120" zIndex="144" pageId="C_ContentCarousel" text="ContentCarousel" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton75" top="340" left="660" width="120" zIndex="145" pageId="B_HoverButton" text="HoverButton" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton76" top="20" left="790" width="120" zIndex="146" pageId="C_MotionPad" text="MotionPad" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton77" top="60" left="790" width="120" zIndex="147" pageId="C_XYJoystick" text="XYJoystick" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton78" top="100" left="790" width="120" zIndex="148" pageId="B_DonutChart" text="DonutChart" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton79" top="140" left="790" width="120" zIndex="149" pageId="B_RangeSlider" text="RangeSlider" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton80" top="180" left="790" width="120" zIndex="150" pageId="C_TextPad" text="TextPad" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton81" top="220" left="790" width="120" zIndex="151" pageId="C_GridLine" text="GridLine" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton82" top="260" left="790" width="120" zIndex="152" pageId="B_AlarmLine" text="AlarmLine" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton83" top="300" left="790" width="120" zIndex="153" pageId="C_InfoBanner" text="InfoBanner" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationButton84" top="340" left="790" width="120" zIndex="154" pageId="MainPage2" text="MainPage2" />
+  </Widgets>
+</Content>

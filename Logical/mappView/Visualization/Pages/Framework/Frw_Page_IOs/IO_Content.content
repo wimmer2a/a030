@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="IO_Content" guid="2eca5dd8-88e7-45d8-bdf3-7dc331649096" height="700" width="1180" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.TabControl" id="TabControl1" top="3" left="6" width="1170" height="746" zIndex="0">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem1" left="0" zIndex="0" text="IO">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.Button" id="ButtonAllCPUsOff" top="30" left="9" width="138" height="58" zIndex="1" text="$IAT/IO_ButtonAllCPUsOff" />
+            <Widget xsi:type="widgets.brease.Button" id="ButtonAllCPUsOn" top="30" left="159" width="138" height="58" zIndex="2" text="$IAT/IO_ButtonAllCPUsOn" />
+            <Widget xsi:type="widgets.brease.Button" id="ButtonAllIOsOff" top="100" left="9" width="138" height="58" zIndex="3" text="$IAT/IO_ButtonAllIOsOff" />
+            <Widget xsi:type="widgets.brease.Button" id="ButtonAllIOsOn" top="100" left="159" width="138" height="58" zIndex="4" text="$IAT/IO_ButtonAllIOsOn" />
+            <Widget xsi:type="widgets.brease.Button" id="ButtonGroupIOsOff" top="170" left="9" width="138" height="58" zIndex="5" text="$IAT/IO_ButtonIOGrpOff" />
+            <Widget xsi:type="widgets.brease.Button" id="ButtonGroupIOsOn" top="170" left="159" width="138" height="58" zIndex="6" text="$IAT/IO_ButtonIOGrpOn" />
+            <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="163" left="0" width="309" height="193" zIndex="0" borderStyle="dashed" borderWidth="2px" cornerRadius="5px" backColor="rgba(220, 220, 220, 1)" opacity="1" shadow="4px 4px 14px rgba(62, 79, 92, 0.75)" />
+            <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput1" top="302" left="160" width="75" zIndex="7" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" maxValue="255" value="255" />
+            <Widget xsi:type="widgets.brease.Label" id="Label1" top="302" left="21" width="137" zIndex="8" text="$IAT/IO_LabelGrpNo" textAlign="right" bold="true" />
+            <Widget xsi:type="widgets.brease.Table" id="Table1" top="0" left="318" width="854" height="660" zIndex="9" activeBackGroundGradient="linear-gradient(to top, #FFFFFF 20%,#FF8800 100%)" activeTextColor="rgba(0, 0, 0, 1)">
+              <Widgets>
+                <Widget xsi:type="widgets.brease.TableItemImageList" id="TableItemImageList_OnOff" zIndex="0" columnWidth="61" imageList="['IO_Off.png', 'IO_On.png', 'IO_Off_DI.png', 'IO_On_DI.png']" imagePrefix="Media/SymbolLib/ConVC4/" rowHeight="30" text="DO" />
+                <Widget xsi:type="widgets.brease.TableItem" id="TableItem_IO_Name" zIndex="1" columnWidth="350" rowHeight="30" text="IO Name" cellAlign="left center" />
+                <Widget xsi:type="widgets.brease.TableItem" id="TableItem_IO_Type" zIndex="2" columnWidth="350" rowHeight="30" text="global or exclusive" cellAlign="left center" />
+                <Widget xsi:type="widgets.brease.TableItem" id="TableItem1" zIndex="3" columnWidth="95" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" rowHeight="30" text="GroupNo" />
+              </Widgets>
+            </Widget>
+            <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox1" top="256" left="9" width="291" zIndex="10" dataProvider="[{'value':'0','text':'global'}]" listWidth="250" selectedValue="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem2" left="0" zIndex="1" text="CPU">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.Button" id="ButtonAllCPUsOff1" top="30" left="9" width="138" height="58" zIndex="0" text="$IAT/IO_ButtonAllCPUsOff" />
+            <Widget xsi:type="widgets.brease.Button" id="ButtonAllCPUsOn1" top="30" left="159" width="138" height="58" zIndex="1" text="$IAT/IO_ButtonAllCPUsOn" />
+            <Widget xsi:type="widgets.brease.Table" id="Table2" top="0" left="318" width="850" height="715" zIndex="2" activeBackGroundGradient="linear-gradient(to top, #FFFFFF 20%,#FF8800 100%)" activeTextColor="rgba(0, 0, 0, 1)">
+              <Widgets>
+                <Widget xsi:type="widgets.brease.TableItemImageList" id="TableItemImageList_OnOffCPU" zIndex="0" columnWidth="61" imageList="['IO_Off.png', 'IO_On.png', 'IO_Off_DI.png', 'IO_On_DI.png']" imagePrefix="Media/SymbolLib/ConVC4/" rowHeight="30" text="DO" />
+                <Widget xsi:type="widgets.brease.TableItem" id="TableItem_CPU_Name" zIndex="1" columnWidth="350" rowHeight="30" text="CPU Name" cellAlign="left center" />
+                <Widget xsi:type="widgets.brease.TableItemImageList" id="TableItemImageList1" zIndex="2" columnWidth="60" imageList="['AmpelRot.png', 'AmpelGelb.png', 'AmpelGruen.png', 'AmpelVersionError.png', 'AmpelNoConnection.png', 'install2.png', 'AmpelDisabled.png']" imagePrefix="Media/SymbolLib/ConVC4/" rowHeight="30" text="Online" />
+                <Widget xsi:type="widgets.brease.TableItem" id="TableItem_VariousInfo" zIndex="3" columnWidth="111" rowHeight="40" text="AS / AR" />
+              </Widgets>
+            </Widget>
+          </Widgets>
+        </Widget>
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?AutomationStudio Version="4.2.8.54 SP"?>
+<BitmapGroup xmlns="http://br-automation.co.at/AS/VC/Project" Name="TestMode">
+  <Property Name="Description" Value=""/>
+  <Property Name="Index" Value="8"/>
+  <Property Name="Translate" Value="False"/>
+  <BitmapLayer LanguageId="neutral">
+    <BitmapRef ID="1054" Value="Source[local].Bitmap[Mode_ParallelWithoutRepeats]"/>
+    <BitmapRef ID="1055" Value="Source[local].Bitmap[Mode_SerialWithoutRepeats]"/>
+    <BitmapRef ID="1056" Value="Source[local].Bitmap[Mode_ParallelWithRepeats]"/>
+    <BitmapRef ID="1057" Value="Source[local].Bitmap[Mode_SerialWithRepeats]"/>
+    <BitmapRef ID="1058" Value="Source[local].Bitmap[Mode_ParallelEndless]"/>
+    <BitmapRef ID="1059" Value="Source[local].Bitmap[Mode_SerialEndless]"/>
+    <BitmapRef ID="1090" Value="Source[local].Bitmap[Mode_SerialSingleRepeats]"/>
+    <BitmapRef ID="1091" Value="Source[local].Bitmap[Mode_SerialRepeatsSingleRepeats]"/>
+    <BitmapRef ID="1092" Value="Source[local].Bitmap[Mode_SerialEndlessSingleRepeats]"/>
+  </BitmapLayer>
+  <IndexMap>
+    <Index ID="1054" Value="10"/>
+    <Index ID="1055" Value="0"/>
+    <Index ID="1056" Value="12"/>
+    <Index ID="1057" Value="2"/>
+    <Index ID="1058" Value="14"/>
+    <Index ID="1059" Value="4"/>
+    <Index ID="1090" Value="1"/>
+    <Index ID="1091" Value="3"/>
+    <Index ID="1092" Value="5"/>
+  </IndexMap>
+</BitmapGroup>

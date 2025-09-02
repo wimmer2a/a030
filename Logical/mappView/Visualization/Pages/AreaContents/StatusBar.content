@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="StatusBar" guid="842b03ed-5505-4e5d-843b-9357eb0a9cbe" height="100" width="1280" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput1" top="1" left="-1" width="497" height="100" zIndex="0" breakWord="true" multiLine="true" fontSize="24px" />
+    <Widget xsi:type="widgets.brease.Button" id="LoginButton1" top="45" left="1134" width="140" height="49" zIndex="2" image="Media/SymbolLib/User/Login.svg" text="$IAT/LoginButton" cornerRadius="15px" permissionOperate="['Everyone']" permissionView="['Everyone']" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo1" top="22" left="1134" width="140" height="16" zIndex="3" textAlign="center" fontSize="14px" />
+    <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput2" top="3" left="1134" width="140" height="16" zIndex="4" value="$IAT/ActUser" textAlign="center" fontSize="14px" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton1" top="45" left="1134" width="140" height="49" zIndex="1" image="Media/SymbolLib/User/Logout.svg" text="$IAT/LogoutButton" cornerRadius="15px" permissionOperate="['FrwAdmin', 'FrwTester']" permissionView="['FrwAdmin', 'FrwTester']" />
+    <Widget xsi:type="widgets.brease.DateTimeOutput" id="DateTimeOutput1" top="1" left="4" width="1280" height="28" zIndex="5" backColor="rgba(255, 255, 255, 0)" textAlign="center" />
+    <Widget xsi:type="widgets.brease.Button" id="CancelButton" top="30" left="660" width="150" height="65" zIndex="6" text="Abbruch" permissionOperate="['FrwTester']" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavStartButton" top="30" left="500" width="150" height="65" zIndex="7" pageId="Frw_Page_TestConfig" text="Start" backGroundGradient="linear-gradient(to bottom,#F7F7F7 0%,#C6C6C6 100%)" permissionOperate="['FrwAdmin', 'FrwTester']" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="PauseButton" top="30" left="820" width="150" height="65" zIndex="8" mouseDownText="Pause active..." text="Pause" />
+    <Widget xsi:type="widgets.brease.Label" id="SecretLogout" top="0" left="1260" width="20" height="20" zIndex="10" text="" />
+    <Widget xsi:type="widgets.brease.Label" id="Label1" top="0" left="440" width="560" height="100" zIndex="9" breakWord="true" multiLine="true" text="External Control" wordWrap="true" textColor="rgba(255, 0, 0, 1)" textAlign="center" fontSize="70px" bold="true" visible="false" />
+    <Widget xsi:type="widgets.brease.Line" id="Line1" zIndex="11" x1="0" x2="1280" y1="99" y2="99" lineColor="rgba(255, 128, 0, 1)" lineWidth="3px" />
+    <Widget xsi:type="widgets.brease.Image" id="Image1" top="20" left="1040" width="60" height="60" zIndex="12" image="Media/SymbolLib/Alarm/Alarm.svg" imageColor="rgba(255, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>

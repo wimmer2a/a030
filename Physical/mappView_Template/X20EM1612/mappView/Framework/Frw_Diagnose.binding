@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="Frw_Diagnose_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::TestContro:Step.Text" attribute="value" />
+      <Target xsi:type="brease" contentRefId="FrameworkDiagnosticContent" widgetRefId="TextOutput1" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::TestContro:FinishStep.Text" attribute="value" />
+      <Target xsi:type="brease" contentRefId="FrameworkDiagnosticContent" widgetRefId="TextOutput2" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::TestContro:Step.No" attribute="value" />
+      <Target xsi:type="brease" contentRefId="FrameworkDiagnosticContent" widgetRefId="NumericInput1" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::CpuState:Step.Text" attribute="value" />
+      <Target xsi:type="brease" contentRefId="FrameworkDiagnosticContent" widgetRefId="TextOutput3" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::CpuState:ReceiveIp" attribute="value" />
+      <Target xsi:type="brease" contentRefId="FrameworkDiagnosticContent" widgetRefId="TextOutput4" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::TestContro:FinishStep.No" attribute="value" />
+      <Target xsi:type="brease" contentRefId="FrameworkDiagnosticContent" widgetRefId="NumericInput2" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::CpuState:Step.No" attribute="value" />
+      <Target xsi:type="brease" contentRefId="FrameworkDiagnosticContent" widgetRefId="NumericInput3" attribute="value" />
+    </Binding>
+  </Bindings>
+</BindingsSet>

@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="LogoContent" guid="5b516153-7942-4fb6-bb13-0105ef1ed0e5" width="50" height="50" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Image" id="Image1" height="50" width="50" left="0" top="0" image="Media/br_logo.png" zIndex="0" />
+  </Widgets>
+</Content>

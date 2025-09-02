@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_TableItemContent" guid="1a07f5f0-f5ab-43f4-8ada-8854ffcb0c92" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.Table" id="Table1" top="10" left="10" width="900" height="360" zIndex="101">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem1" zIndex="0" text="DropDown" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem2" zIndex="1" text="BarChart" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem3" zIndex="2" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem4" zIndex="3" text="Slider" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem5" zIndex="4" text="Password" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem6" zIndex="5" text="LinGauge" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem7" zIndex="6" text="Username" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem8" zIndex="7" text="NumInput" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem9" zIndex="8" text="NumOutput" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem10" zIndex="9" text="ProgressBar" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem11" zIndex="10" text="PushButton" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem12" zIndex="11" text="RadGauge" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

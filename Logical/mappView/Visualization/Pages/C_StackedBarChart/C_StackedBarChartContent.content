@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_StackedBarChartContent" guid="30edf510-ed43-4a95-9bd3-2bbaf25f7062" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart1" top="7" left="7" width="133" height="168" zIndex="101" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem1" zIndex="0" text="StackedBarChartItem1" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart2" top="182" left="7" width="133" height="168" zIndex="102" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem2" zIndex="0" text="StackedBarChartItem2" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart3" top="357" left="7" width="133" height="182" zIndex="103" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem3" zIndex="0" text="StackedBarChartItem3" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart4" top="7" left="147" width="133" height="168" zIndex="104" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem4" zIndex="0" text="StackedBarChartItem4" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart5" top="182" left="147" width="133" height="168" zIndex="105" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem5" zIndex="0" text="StackedBarChartItem5" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart6" top="357" left="147" width="133" height="182" zIndex="106" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem6" zIndex="0" text="StackedBarChartItem6" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart7" top="7" left="287" width="133" height="168" zIndex="107" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem7" zIndex="0" text="StackedBarChartItem7" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart8" top="182" left="287" width="133" height="168" zIndex="108" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem8" zIndex="0" text="StackedBarChartItem8" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart9" top="357" left="287" width="133" height="182" zIndex="109" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem9" zIndex="0" text="StackedBarChartItem9" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart10" top="7" left="427" width="133" height="168" zIndex="110" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem10" zIndex="0" text="StackedBarChartItem10" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart11" top="182" left="427" width="133" height="168" zIndex="111" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem11" zIndex="0" text="StackedBarChartItem11" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart12" top="357" left="427" width="133" height="182" zIndex="112" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem12" zIndex="0" text="StackedBarChartItem12" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart13" top="7" left="567" width="119" height="168" zIndex="113" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem13" zIndex="0" text="StackedBarChartItem13" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart14" top="182" left="567" width="119" height="168" zIndex="114" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem14" zIndex="0" text="StackedBarChartItem14" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart15" top="357" left="567" width="126" height="182" zIndex="115" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem15" zIndex="0" text="StackedBarChartItem15" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart16" top="7" left="693" width="112" height="168" zIndex="116" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem16" zIndex="0" text="StackedBarChartItem16" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart17" top="182" left="693" width="112" height="168" zIndex="117" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem17" zIndex="0" text="StackedBarChartItem17" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart18" top="7" left="812" width="105" height="168" zIndex="118" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem18" zIndex="0" text="StackedBarChartItem18" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.StackedBarChart" id="StackedBarChart19" top="182" left="812" width="105" height="168" zIndex="119" fontSize="10px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.StackedBarChartItem" id="StackedBarChartItem19" zIndex="0" text="StackedBarChartItem19" fontSize="10px" backColor="#FF8800, #FFDBB3, #C9FFB3, #79CDCD, #CAFF70, #CD5555" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<EventBindingSet id="event1" xmlns="http://www.br-automation.com/iat2014/eventbinding/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+		<EventBinding>
+			<Source xsi:type="widgets.brease.Image.Event" contentRefId="LogoContent" widgetRefId="Image1" event="Click" />
+			<EventHandler>
+				<Action>
+					<Target xsi:type="clientSystem.Action">
+						<Method xsi:type="clientSystem.Action.Navigate" pageId="MainPage" />
+					</Target>
+				</Action>
+			</EventHandler>
+		</EventBinding>
+		
+		<EventBinding>        
+			<Source xsi:type="widgets.brease.Button.Event" contentRefId="C_UserListContent" widgetRefId="Button_deleteUser" event="Click" />                        
+			<EventHandler>          
+				<Action>              
+					<Target xsi:type="widgets.brease.UserList.Action" contentRefId="C_UserListContent" widgetRefId="UserList1" >                                  
+						<Method xsi:type="widgets.brease.UserList.Action.DeleteUser" />              
+					</Target>          
+				</Action>        
+			</EventHandler>      
+		</EventBinding>
+		
+		<EventBinding>        
+			<Source xsi:type="widgets.brease.Button.Event" contentRefId="C_UserListContent" widgetRefId="Button_addUser" event="Click" />                        
+			<EventHandler>          
+				<Action>              
+					<Target xsi:type="widgets.brease.UserList.Action" contentRefId="C_UserListContent" widgetRefId="UserList1" >                                  
+						<Method xsi:type="widgets.brease.UserList.Action.OpenAddUserDialog" />              
+					</Target>          
+				</Action>        
+			</EventHandler>      
+		</EventBinding>
+		
+		<EventBinding>              
+			<Source xsi:type="widgets.brease.Button.Event" contentRefId="C_UserListContent" widgetRefId="Button_modifyUser" event="Click" />              
+			<EventHandler>                  
+				<Action>                      
+					<Target xsi:type="widgets.brease.UserList.Action" contentRefId="C_UserListContent" widgetRefId="UserList1" >                          
+						<Method xsi:type="widgets.brease.UserList.Action.OpenModifyUserDialog" />                      
+					</Target>                  
+				</Action>              
+			</EventHandler>          
+		</EventBinding>
+		
+		<EventBinding>        
+			<Source xsi:type="widgets.brease.Button.Event" contentRefId="C_UserListContent" widgetRefId="Button_deleteUser1" event="Click" />                        
+			<EventHandler>          
+				<Action>              
+					<Target xsi:type="widgets.brease.UserList.Action" contentRefId="C_UserListContent" widgetRefId="UserList2" >                                  
+						<Method xsi:type="widgets.brease.UserList.Action.DeleteUser" />              
+					</Target>          
+				</Action>        
+			</EventHandler>      
+		</EventBinding>
+		
+		<EventBinding>        
+			<Source xsi:type="widgets.brease.Button.Event" contentRefId="C_UserListContent" widgetRefId="Button_addUser1" event="Click" />                        
+			<EventHandler>          
+				<Action>              
+					<Target xsi:type="widgets.brease.UserList.Action" contentRefId="C_UserListContent" widgetRefId="UserList2" >                                  
+						<Method xsi:type="widgets.brease.UserList.Action.OpenAddUserDialog" />              
+					</Target>          
+				</Action>        
+			</EventHandler>      
+		</EventBinding>
+		
+		<EventBinding>              
+			<Source xsi:type="widgets.brease.Button.Event" contentRefId="C_UserListContent" widgetRefId="Button_modifyUser1" event="Click" />              
+			<EventHandler>                  
+				<Action>                      
+					<Target xsi:type="widgets.brease.UserList.Action" contentRefId="C_UserListContent" widgetRefId="UserList2" >                          
+						<Method xsi:type="widgets.brease.UserList.Action.OpenModifyUserDialog" />                      
+					</Target>                  
+				</Action>              
+			</EventHandler>          
+		</EventBinding>
+		
+		<!--<EventBinding>              
+			<Source xsi:type="widgets.brease.HoverButton.Event" contentRefId="ManTestContent" widgetRefId="HoverButton0" event="MouseDown"/>              
+			<EventHandler>                  
+				<Action>                  
+					<Target xsi:type="widgets.brease.GroupBox.Action" contentRefId="ManTestContent" widgetRefId="GroupBox_Main">  
+						<Method xsi:type="widgets.brease.GroupBox.Action.SetVisible"value="true"/>                      
+					</Target>                  
+				</Action>              
+			</EventHandler>          
+		</EventBinding>      
+      
+		<EventBinding>          
+			<Source xsi:type="widgets.brease.HoverButton.Event" contentRefId="ManTestContent" widgetRefId="HoverButton0" event="MouseUp"/>          
+			<EventHandler>          
+				<Action>      
+					<Target xsi:type="widgets.brease.GroupBox.Action" contentRefId="ManTestContent" widgetRefId="GroupBox_Main">      
+						<Method xsi:type="widgets.brease.GroupBox.Action.SetVisible"value="false"/>                                  
+					</Target>              
+				</Action>          
+			</EventHandler>          
+		</EventBinding>                
+    
+		<EventBinding>          
+			<Source xsi:type="widgets.brease.GroupBox.Event" contentRefId="ManTestContent" widgetRefId="GroupBox_Main" event="MouseUp"/>          
+			<EventHandler>              
+				<Action>                      
+					<Target xsi:type="widgets.brease.GroupBox.Action" contentRefId="ManTestContent" widgetRefId="GroupBox_Main">  
+						<Method xsi:type="widgets.brease.GroupBox.Action.SetVisible"value="false"/>      
+					</Target>              
+				</Action>          
+			</EventHandler>      
+		</EventBinding>          
+-->		
+		
+  </Bindings>
+</EventBindingSet>

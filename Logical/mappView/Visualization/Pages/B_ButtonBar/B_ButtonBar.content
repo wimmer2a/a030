@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_ButtonBarContent" guid="6eeeff03-0993-4ffe-a832-a1d4e9ce4171" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar1" top="20" left="20" width="140" height="130" zIndex="0">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton1" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton1" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton2" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton2" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton3" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton3" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar2" top="160" left="20" width="140" height="130" zIndex="1">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton4" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton4" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton5" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton5" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton6" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton6" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar3" top="300" left="20" width="140" height="130" zIndex="2">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton7" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton7" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton8" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton8" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton9" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton9" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar4" top="440" left="20" width="140" height="90" zIndex="3">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton10" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton10" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton11" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton11" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar5" top="20" left="180" width="140" height="130" zIndex="4">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton12" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton12" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton13" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton13" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton14" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton14" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar6" top="160" left="180" width="140" height="130" zIndex="5">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton15" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton15" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton16" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton16" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton17" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton17" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar7" top="300" left="180" width="140" height="130" zIndex="6">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton18" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton18" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton19" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton19" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton20" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton20" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar8" top="440" left="180" width="140" height="90" zIndex="7">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton21" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton21" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton22" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton22" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar9" top="20" left="340" width="140" height="130" zIndex="8">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton23" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton23" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton24" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton24" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton25" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton25" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar10" top="160" left="340" width="140" height="130" zIndex="9">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton26" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton26" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton27" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton27" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton28" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton28" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar11" top="300" left="340" width="140" height="130" zIndex="10">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton29" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton29" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton30" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton30" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton31" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton31" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar12" top="440" left="340" width="140" height="90" zIndex="11">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton32" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton32" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton33" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton33" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar13" top="20" left="500" width="140" height="130" zIndex="12">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton34" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton34" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton35" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton35" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton36" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton36" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar14" top="160" left="500" width="140" height="130" zIndex="13">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton37" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton37" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton38" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton38" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton39" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton39" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar15" top="300" left="500" width="140" height="130" zIndex="14">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton40" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton40" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton41" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton41" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton42" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton42" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar16" top="440" left="500" width="140" height="90" zIndex="15">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton43" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton43" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton44" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton44" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar17" top="20" left="660" width="140" height="130" zIndex="16">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton45" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton45" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton46" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton46" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton47" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton47" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar18" top="160" left="660" width="140" height="130" zIndex="17">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton48" top="10" left="10" width="120" height="30" zIndex="0" text="ToggleButton48" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton49" top="50" left="10" width="120" height="30" zIndex="1" text="ToggleButton49" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton50" top="90" left="10" width="120" height="30" zIndex="2" text="ToggleButton50" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar19" top="20" left="820" width="80" height="270" zIndex="101">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton51" top="10" left="10" width="60" height="50" zIndex="0" multiLine="true" text="ToggleButton51" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton52" top="80" left="10" width="60" height="50" zIndex="1" multiLine="true" text="ToggleButton52" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton53" top="210" left="10" width="60" height="50" zIndex="2" multiLine="true" text="ToggleButton53" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton54" top="140" left="10" width="60" height="50" zIndex="3" multiLine="true" text="ToggleButton54" enable="false" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ButtonBar20" top="300" left="660" width="240" height="70" zIndex="102">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton55" top="10" left="10" width="100" height="50" zIndex="0" multiLine="true" text="ToggleButton55" enable="false" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton56" top="10" left="130" width="100" height="50" zIndex="1" multiLine="true" text="ToggleButton56" enable="false" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

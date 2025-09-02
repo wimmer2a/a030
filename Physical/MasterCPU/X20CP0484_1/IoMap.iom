@@ -1,0 +1,24 @@
+VAR_CONFIG
+	::gMasterConfig.Cpu[0].bDo AT %QX."X20DO8332".DigitalOutput01; (*CP1585*)
+	::gMasterConfig.Cpu[1].bDo AT %QX."X20DO8332".DigitalOutput03; (*CP1381*)
+	::gMasterConfig.Cpu[2].bDo AT %QX."X20DO8332".DigitalOutput04; (*APC910*)
+	::gMasterConfig.Cpu[3].bDo AT %QX."X20DO8332".DigitalOutput05; (*APC2100*)
+	::gMasterConfig.IO[0].bDo AT %QX."X20DO8332a".DigitalOutput01; (*T30*)
+	::gMasterConfig.IO[1].bDo AT %QX."X20DO8332a".DigitalOutput02; (*PPC2100*)
+	::gMasterConfig.IO[28].bDo AT %QX."X20DO8332a".DigitalOutput03; (*PLK-Hub*)
+	::gMasterConfig.IO[2].bDo AT %QX."X20DO8332a".DigitalOutput04; (*T50*)
+	::gMasterConfig.IO[29].bDo AT %QX."X20DO8332".DigitalOutput06; (*Buskoppler mit Sensoren*)
+	::gMasterConfig.IO[3].bDo AT %QX."X20DO8332a".DigitalOutput05; (*MP_Linux*)
+	::gMasterConfig.IO[4].bDo AT %QX."X20DO8332a".DigitalOutput06; (*MP_Win*)
+	::gMasterConfig.Cpu[4].bDo AT %QX."X20DO8332".DigitalOutput07; (*CP0484*)
+	::gMasterConfig.Cpu[7].bDo AT %QX."X20DO8332a".DigitalOutput07; (*PPC2100 ARwin*)
+	::gMasterConfig.Cpu[8].bDo AT %QX."X20DO8332a".DigitalOutput08; (*APC910 ARwin*)
+	::gMasterConfig.IO[30].bDi AT %IX."X20DI9371".DigitalInput01;
+	::gMasterConfig.IO[31].bDi AT %IX."X20DI9371".DigitalInput02;
+	::gMasterConfig.IO[30].bDo AT %QX."X20DO9322".DigitalOutput01;
+	::gMasterConfig.IO[31].bDo AT %QX."X20DO9322".DigitalOutput02;
+	::gMasterConfig.IO[30].bDoStatus AT %IX."X20DO9322".StatusDigitalOutput01;
+	::gMasterConfig.IO[31].bDoStatus AT %IX."X20DO9322".StatusDigitalOutput02;
+	::gMasterConfig.Cpu[5].bDo AT %QX."X20DO8332".DigitalOutput08; (*CP0484*)
+	::gMasterConfig.Cpu[6].bDo  AT %QX."X20DO9322".DigitalOutput03;
+END_VAR

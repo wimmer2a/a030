@@ -1,0 +1,1097 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?AutomationStudio Version="4.12.3.127 SP"?>
+<Layer xmlns="http://br-automation.co.at/AS/VC/Project" Name="DetailsDialog_neu">
+  <Property Name="BackColor" Value="9"/>
+  <Property Name="Description" Value=""/>
+  <Property Name="Height" Value="480"/>
+  <Property Name="Left" Value="0"/>
+  <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.StatusDatapoint]"/>
+  <Property Name="Top" Value="0"/>
+  <Property Name="Width" Value="800"/>
+  <TextGroup>
+    <TextLayer LanguageId="en">
+      <Text ID="103142" Value="General Information about the TestCPU on the MasterCPU"/>
+      <Text ID="103143" Value="back"/>
+      <Text ID="103145" Value="CPU Name"/>
+      <Text ID="103146" Value="AR Version"/>
+      <Text ID="103147" Value="AS Version"/>
+      <Text ID="103148" Value="IP"/>
+      <Text ID="103149" Value="Control Step"/>
+      <Text ID="103150" Value="act.Testcase"/>
+      <Text ID="103151" Value="Actual Step in Test"/>
+      <Text ID="103153" Value="CPU Type"/>
+      <Text ID="103154" Value="Online State"/>
+      <Text ID="103155" Value="show SDM"/>
+      <Text ID="103156" Value="hide SDM"/>
+      <Text ID="103440" Value="&lt; previous"/>
+      <Text ID="103442" Value="next &gt;"/>
+      <Text ID="103724" Value="Testcounter"/>
+      <Text ID="103725" Value="/"/>
+      <Text ID="103728" Value="Framework State"/>
+      <Text ID="104011" Value="Description"/>
+      <Text ID="104244" Value="copy logs to master"/>
+      <Text ID="104245" Value="copy logs active"/>
+      <Text ID="104505" Value="Framework Version"/>
+      <Text ID="108364" Value="Information about Testcontrol from the TestCPU"/>
+      <Text ID="108365" Value="Send Cmd Step"/>
+      <Text ID="108366" Value="Init Install Step"/>
+      <Text ID="109944" Value="start Installation"/>
+      <Text ID="109945" Value="cancel Installation"/>
+      <Text ID="109949" Value="Initial Installation "/>
+      <Text ID="109950" Value="Selected Setup/Config"/>
+    </TextLayer>
+    <TextLayer LanguageId="de">
+      <Text ID="103142" Value="General Information about the TestCPU on the MasterCPU"/>
+      <Text ID="103143" Value="zurück"/>
+      <Text ID="103145" Value="CPU Name"/>
+      <Text ID="103146" Value="AR Version"/>
+      <Text ID="103147" Value="AS Version"/>
+      <Text ID="103148" Value="IP"/>
+      <Text ID="103149" Value="Control Step"/>
+      <Text ID="103150" Value="act.Testcase"/>
+      <Text ID="103151" Value="Actual Step in Test"/>
+      <Text ID="103153" Value="CPU Type"/>
+      <Text ID="103154" Value="Online State"/>
+      <Text ID="103155" Value="zeige SDM"/>
+      <Text ID="103156" Value="SDM ausblenden"/>
+      <Text ID="103440" Value="&lt; previous"/>
+      <Text ID="103442" Value="next &gt;"/>
+      <Text ID="103724" Value="act. Testcase run"/>
+      <Text ID="103725" Value="/"/>
+      <Text ID="103728" Value="Framework State"/>
+      <Text ID="104011" Value="Description"/>
+      <Text ID="104244" Value="copy logs to master"/>
+      <Text ID="104245" Value="copy logs active"/>
+      <Text ID="104505" Value="Framework Version"/>
+      <Text ID="108364" Value="Information about Testcontrol on the TestCPU"/>
+      <Text ID="108365" Value="Send Cmd Step"/>
+      <Text ID="108366" Value="Init Install Step"/>
+      <Text ID="109944" Value="start Installation"/>
+      <Text ID="109945" Value="cancel Installation"/>
+      <Text ID="109949" Value="Initial Installation "/>
+      <Text ID="109950" Value="Selected Setup/Config"/>
+    </TextLayer>
+    <IndexMap>
+      <Index ID="103142" Value="15"/>
+      <Index ID="103143" Value="16"/>
+      <Index ID="103145" Value="18"/>
+      <Index ID="103146" Value="19"/>
+      <Index ID="103147" Value="20"/>
+      <Index ID="103148" Value="21"/>
+      <Index ID="103149" Value="22"/>
+      <Index ID="103150" Value="23"/>
+      <Index ID="103151" Value="24"/>
+      <Index ID="103153" Value="26"/>
+      <Index ID="103154" Value="27"/>
+      <Index ID="103155" Value="28"/>
+      <Index ID="103156" Value="29"/>
+      <Index ID="103440" Value="5"/>
+      <Index ID="103442" Value="7"/>
+      <Index ID="103724" Value="3"/>
+      <Index ID="103725" Value="4"/>
+      <Index ID="103728" Value="9"/>
+      <Index ID="104011" Value="10"/>
+      <Index ID="104244" Value="11"/>
+      <Index ID="104245" Value="12"/>
+      <Index ID="104505" Value="8"/>
+      <Index ID="108364" Value="13"/>
+      <Index ID="108365" Value="14"/>
+      <Index ID="108366" Value="17"/>
+      <Index ID="109944" Value="25"/>
+      <Index ID="109945" Value="30"/>
+      <Index ID="109949" Value="34"/>
+      <Index ID="109950" Value="35"/>
+    </IndexMap>
+  </TextGroup>
+  <Controls>
+    <Control ClassId="0x00001001" Name="BedienSchutz">
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="FillStyle" Value="Transparent"/>
+      <Property Name="Height" Value="484"/>
+      <Property Name="Left" Value="0"/>
+      <Property Name="LineWidth" Value="0"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="116"/>
+      <Property Name="Width" Value="1024"/>
+    </Control>
+    <Control ClassId="0x00001014" Name="HTMLView_SDM">
+      <Property Name="AllowAutoRefresh" Value="Yes"/>
+      <Property Name="BackColor" Value="16"/>
+      <Property Name="ChangeURLDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.Sdm.Change_URL]"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="CurrentTitleDatapoint" Value="None"/>
+      <Property Name="CurrentURLDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.Sdm.Current_URL]"/>
+      <Property Name="DefaultURLs" Value="None"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="HTMLStream" Value="None"/>
+      <Property Name="Height" Value="339"/>
+      <Property Name="Left" Value="77"/>
+      <Property Name="RenderEngine" Value="Automatic"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.Sdm.StatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[HTML_SDM]"/>
+      <Property Name="Top" Value="103"/>
+      <Property Name="Width" Value="620"/>
+    </Control>
+    <Control ClassId="0x00001001" Name="frmTypeDetail">
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="7"/>
+      <Property Name="Height" Value="394"/>
+      <Property Name="Left" Value="0"/>
+      <Property Name="LineWidth" Value="2"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="Top" Value="86"/>
+      <Property Name="Width" Value="800"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="txtTypeAutoMode">
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="22"/>
+      <Property Name="Left" Value="0"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value="0"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[FrameHeader]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="15"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="81"/>
+      <Property Name="Width" Value="800"/>
+    </Control>
+    <Control ClassId="0x00001002" Name="Button_Back">
+      <Property Name="BitmapIndexDatapoint" Value="None"/>
+      <Property Name="BitmapSource" Value="None"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="EmbVirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_24]"/>
+      <Property Name="Height" Value="30"/>
+      <Property Name="KeyMatrixOffset" Value="None"/>
+      <Property Name="Left" Value="363"/>
+      <Property Name="PressedBitmapSource" Value="Source[embedded].Property[BitmapSource]"/>
+      <Property Name="PressedTextSource" Value="Source[embedded].Property[TextSource]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndex" Value="16"/>
+      <Property Name="TextIndexDatapoint" Value="None"/>
+      <Property Name="TextSimulationValue" Value="0"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="448"/>
+      <Property Name="VirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_24]"/>
+      <Property Name="Width" Value="90"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_1">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="92"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="18"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="120"/>
+      <Property Name="Width" Value="66"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_1">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Input" Value="False"/>
+      <Property Name="Left" Value="164"/>
+      <Property Name="SimulationValue" Value="D04.24"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="170"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Status.ArVersion]"/>
+      <Property Name="Width" Value="70"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_2">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="92"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="19"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="170"/>
+      <Property Name="Width" Value="66"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_2">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Input" Value="False"/>
+      <Property Name="Left" Value="315"/>
+      <Property Name="SimulationValue" Value="4.2.4.108"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="170"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Status.AsVersion]"/>
+      <Property Name="Width" Value="70"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_3">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="243"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="20"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="170"/>
+      <Property Name="Width" Value="66"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_3">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Input" Value="False"/>
+      <Property Name="Left" Value="164"/>
+      <Property Name="SimulationValue" Value="abcdefghijklmnopqrstuvwxyz"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="120"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pMasterConfigDetail.CpuName]"/>
+      <Property Name="Width" Value="150"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_4">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="560"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="21"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="145"/>
+      <Property Name="Width" Value="21"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_4">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Input" Value="False"/>
+      <Property Name="Left" Value="582"/>
+      <Property Name="SimulationValue" Value="255.255.255.255"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="145"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.IpAddr]"/>
+      <Property Name="Width" Value="100"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_5">
+      <Property Name="AlignmentHorizontal" Value="Left"/>
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Input" Value="False"/>
+      <Property Name="Left" Value="110"/>
+      <Property Name="SimulationValue" Value="Control_Step_Text"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="344"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Status.Test.ControlStep]"/>
+      <Property Name="Width" Value="305"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_5">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="4"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="22"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="344"/>
+      <Property Name="Width" Value="70"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_6">
+      <Property Name="AlignmentHorizontal" Value="Left"/>
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Input" Value="False"/>
+      <Property Name="Left" Value="110"/>
+      <Property Name="SimulationValue" Value="Actual Test"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="394"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Status.Test.Setup[0].ActTestCase]"/>
+      <Property Name="Width" Value="305"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_6">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="4"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="23"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="394"/>
+      <Property Name="Width" Value="70"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_7">
+      <Property Name="AlignmentHorizontal" Value="Left"/>
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Input" Value="False"/>
+      <Property Name="Left" Value="110"/>
+      <Property Name="SimulationValue" Value="STEP_TEST_123_ABC"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="419"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Status.Test.ActTestCaseStep]"/>
+      <Property Name="Width" Value="588"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_7">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="4"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="24"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="419"/>
+      <Property Name="Width" Value="112"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_11">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="317"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="26"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="120"/>
+      <Property Name="Width" Value="62"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_8">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Input" Value="False"/>
+      <Property Name="Left" Value="376"/>
+      <Property Name="SimulationValue" Value="X20CP1386-2"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="120"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Status.CpuType]"/>
+      <Property Name="Width" Value="164"/>
+    </Control>
+    <Control ClassId="0x00001005" Name="OnlineStateCpu">
+      <Property Name="BitmapGroup" Value="Source[local].BitmapGroup[Online]"/>
+      <Property Name="BitmapIndex" Value="0"/>
+      <Property Name="BitmapSource" Value="MultipleBitmaps"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="FillStyle" Value="Transparent"/>
+      <Property Name="Height" Value="18"/>
+      <Property Name="IndexDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Status.OnlineState]"/>
+      <Property Name="Left" Value="632"/>
+      <Property Name="SimulationValue" Value="0"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="Top" Value="124"/>
+      <Property Name="Width" Value="40"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_12">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Font" Value="Source[local].Font[Default]"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="560"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="27"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="120"/>
+      <Property Name="Width" Value="71"/>
+    </Control>
+    <Control ClassId="0x00001002" Name="Button_SDM">
+      <Property Name="BitmapIndexDatapoint" Value="None"/>
+      <Property Name="BitmapSource" Value="None"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="EmbVirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_25]"/>
+      <Property Name="Height" Value="41"/>
+      <Property Name="KeyMatrixOffset" Value="None"/>
+      <Property Name="Left" Value="697"/>
+      <Property Name="Multiline" Value="Automatic"/>
+      <Property Name="PressedBitmapSource" Value="Source[embedded].Property[BitmapSource]"/>
+      <Property Name="PressedTextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="PressedTextIndex" Value="29"/>
+      <Property Name="PressedTextSource" Value="SingleText"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.Sdm.ButtonStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndex" Value="28"/>
+      <Property Name="TextIndexDatapoint" Value="None"/>
+      <Property Name="TextSimulationValue" Value="0"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="115"/>
+      <Property Name="VirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_25]"/>
+      <Property Name="Width" Value="103"/>
+    </Control>
+    <Control ClassId="0x00001005" Name="DoCPU_Bitmap">
+      <Property Name="BitmapGroup" Value="Source[local].BitmapGroup[DetailFrame_OnOff]"/>
+      <Property Name="BitmapIndex" Value="0"/>
+      <Property Name="BitmapSource" Value="MultipleBitmaps"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="FillStyle" Value="Transparent"/>
+      <Property Name="Height" Value="76"/>
+      <Property Name="IndexDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pMasterConfigDetail.bDo]"/>
+      <Property Name="Left" Value="0"/>
+      <Property Name="SimulationValue" Value="0"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="118"/>
+      <Property Name="Width" Value="76"/>
+    </Control>
+    <Control ClassId="0x00001002" Name="Button_Previous">
+      <Property Name="BitmapIndexDatapoint" Value="None"/>
+      <Property Name="BitmapSource" Value="None"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="EmbVirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_26]"/>
+      <Property Name="Height" Value="30"/>
+      <Property Name="KeyMatrixOffset" Value="None"/>
+      <Property Name="Left" Value="242"/>
+      <Property Name="PressedBitmapSource" Value="Source[embedded].Property[BitmapSource]"/>
+      <Property Name="PressedTextSource" Value="Source[embedded].Property[TextSource]"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.PreviousButtonStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndex" Value="5"/>
+      <Property Name="TextIndexDatapoint" Value="None"/>
+      <Property Name="TextSimulationValue" Value="0"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="448"/>
+      <Property Name="VirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_26]"/>
+      <Property Name="Width" Value="115"/>
+    </Control>
+    <Control ClassId="0x00001002" Name="Button_Next">
+      <Property Name="BitmapIndexDatapoint" Value="None"/>
+      <Property Name="BitmapSource" Value="None"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="EmbVirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_27]"/>
+      <Property Name="Height" Value="30"/>
+      <Property Name="KeyMatrixOffset" Value="None"/>
+      <Property Name="Left" Value="459"/>
+      <Property Name="PressedBitmapSource" Value="Source[embedded].Property[BitmapSource]"/>
+      <Property Name="PressedTextSource" Value="Source[embedded].Property[TextSource]"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.NextButtonStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndex" Value="7"/>
+      <Property Name="TextIndexDatapoint" Value="None"/>
+      <Property Name="TextSimulationValue" Value="0"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="448"/>
+      <Property Name="VirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_27]"/>
+      <Property Name="Width" Value="115"/>
+    </Control>
+    <Control ClassId="0x00001003" Name="Toggle_DoCPU">
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="EmbVirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_22]"/>
+      <Property Name="Height" Value="76"/>
+      <Property Name="KeyMatrixOffset" Value="None"/>
+      <Property Name="Left" Value="0"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="118"/>
+      <Property Name="VirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_22]"/>
+      <Property Name="Width" Value="76"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_13">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="428"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="3"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="394"/>
+      <Property Name="Width" Value="96"/>
+    </Control>
+    <Control ClassId="0x00001007" Name="Numeric_2">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="538"/>
+      <Property Name="MaxDatapoint" Value="None"/>
+      <Property Name="MaxValue" Value="None"/>
+      <Property Name="MinDatapoint" Value="None"/>
+      <Property Name="MinValue" Value="None"/>
+      <Property Name="SimulationValue" Value="99999"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="TeachDatapoint" Value="None"/>
+      <Property Name="Top" Value="394"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Status.Test.Setup[0].ActTestCaseCnt]"/>
+      <Property Name="ValueMode" Value="Standard"/>
+      <Property Name="Width" Value="37"/>
+    </Control>
+    <Control ClassId="0x00001007" Name="Numeric_3">
+      <Property Name="AlignmentHorizontal" Value="Left"/>
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="580"/>
+      <Property Name="MaxDatapoint" Value="None"/>
+      <Property Name="MaxValue" Value="None"/>
+      <Property Name="MinDatapoint" Value="None"/>
+      <Property Name="MinValue" Value="None"/>
+      <Property Name="SimulationValue" Value="99999"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="TeachDatapoint" Value="None"/>
+      <Property Name="Top" Value="394"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Status.Test.Setup[0].SetTestCaseCnt]"/>
+      <Property Name="ValueMode" Value="Standard"/>
+      <Property Name="Width" Value="37"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_14">
+      <Property Name="AlignmentHorizontal" Value="Center"/>
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="252"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="FillStyle" Value="Opaque"/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="575"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="4"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="394"/>
+      <Property Name="Width" Value="5"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="TestStatus">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="FillStyle" Value="Opaque"/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="IndexDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Status.Test.TestState]"/>
+      <Property Name="Left" Value="110"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value="WarmRestartCpu"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[local].TextGroup[StatusText]"/>
+      <Property Name="TextIndexOffset" Value="0"/>
+      <Property Name="TextSource" Value="MultipleTexts"/>
+      <Property Name="Top" Value="369"/>
+      <Property Name="Width" Value="305"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_8">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="4"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="9"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="369"/>
+      <Property Name="Width" Value="104"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_9">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="92"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="10"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="145"/>
+      <Property Name="Width" Value="66"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_9">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Input" Value="False"/>
+      <Property Name="Left" Value="164"/>
+      <Property Name="SimulationValue" Value="abcdefghijklmnopqrstuvwxyz"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="145"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pMasterConfigDetail.Description]"/>
+      <Property Name="Width" Value="376"/>
+    </Control>
+    <Control ClassId="0x00001002" Name="Button_SDM1">
+      <Property Name="BitmapIndexDatapoint" Value="None"/>
+      <Property Name="BitmapSource" Value="None"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="EmbVirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_28]"/>
+      <Property Name="Height" Value="41"/>
+      <Property Name="KeyMatrixOffset" Value="None"/>
+      <Property Name="Left" Value="697"/>
+      <Property Name="Multiline" Value="Automatic"/>
+      <Property Name="PressedBitmapSource" Value="Source[embedded].Property[BitmapSource]"/>
+      <Property Name="PressedTextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="PressedTextIndex" Value="12"/>
+      <Property Name="PressedTextSource" Value="SingleText"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.CopyResults.ButtonStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndex" Value="11"/>
+      <Property Name="TextIndexDatapoint" Value="None"/>
+      <Property Name="TextSimulationValue" Value="0"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="165"/>
+      <Property Name="VirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_28]"/>
+      <Property Name="Width" Value="103"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_10">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Input" Value="False"/>
+      <Property Name="Left" Value="532"/>
+      <Property Name="SimulationValue" Value="Beta 1.11.1"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="170"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Status.FrameworkVersion]"/>
+      <Property Name="Width" Value="81"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_10">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="420"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="8"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="169"/>
+      <Property Name="Width" Value="113"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_11">
+      <Property Name="AlignmentHorizontal" Value="Left"/>
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Input" Value="False"/>
+      <Property Name="Left" Value="108"/>
+      <Property Name="SimulationValue" Value="Send_Cmd_Step"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="195"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Intern.CmdStep.Text]"/>
+      <Property Name="Width" Value="305"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_15">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="4"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="14"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="195"/>
+      <Property Name="Width" Value="89"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_12">
+      <Property Name="AlignmentHorizontal" Value="Left"/>
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Input" Value="False"/>
+      <Property Name="Left" Value="108"/>
+      <Property Name="SimulationValue" Value="InitInstall_Step"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.InitInstall.InitInstallStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="286"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Intern.InitInstall.Step.Text]"/>
+      <Property Name="Width" Value="305"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_16">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="4"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.InitInstall.InitInstallStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="17"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="286"/>
+      <Property Name="Width" Value="89"/>
+    </Control>
+    <Control ClassId="0x00001007" Name="Numeric_1">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="488"/>
+      <Property Name="MaxDatapoint" Value="None"/>
+      <Property Name="MaxValue" Value="None"/>
+      <Property Name="MinDatapoint" Value="None"/>
+      <Property Name="MinValue" Value="None"/>
+      <Property Name="SimulationValue" Value="0"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.InitInstall.InitInstallStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="TeachDatapoint" Value="None"/>
+      <Property Name="Top" Value="287"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Intern.InitInstall.Ton_0.PT]"/>
+      <Property Name="ValueMode" Value="Standard"/>
+      <Property Name="Width" Value="60"/>
+    </Control>
+    <Control ClassId="0x00001007" Name="Numeric_4">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="421"/>
+      <Property Name="MaxDatapoint" Value="None"/>
+      <Property Name="MaxValue" Value="None"/>
+      <Property Name="MinDatapoint" Value="None"/>
+      <Property Name="MinValue" Value="None"/>
+      <Property Name="SimulationValue" Value="0"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.InitInstall.InitInstallStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="TeachDatapoint" Value="None"/>
+      <Property Name="Top" Value="287"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.Intern.InitInstall.Ton_0.ET]"/>
+      <Property Name="ValueMode" Value="Standard"/>
+      <Property Name="Width" Value="60"/>
+    </Control>
+    <Control ClassId="0x00001001" Name="frmTypeDetail1">
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="FillStyle" Value="Transparent"/>
+      <Property Name="ForeColor" Value="7"/>
+      <Property Name="Height" Value="110"/>
+      <Property Name="Left" Value="0"/>
+      <Property Name="LineWidth" Value="2"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="Top" Value="338"/>
+      <Property Name="Width" Value="730"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="txtTypeAutoMode1">
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="22"/>
+      <Property Name="Left" Value="0"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value="0"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[FrameHeader]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="13"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="319"/>
+      <Property Name="Width" Value="729"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="txtTypeAutoMode2">
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="22"/>
+      <Property Name="Left" Value="0"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value="0"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.InitInstall.InitInstallStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[FrameHeader]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="34"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="226"/>
+      <Property Name="Width" Value="729"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_17">
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="Left" Value="4"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.InitInstall.InitInstallStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="35"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="254"/>
+      <Property Name="Width" Value="122"/>
+    </Control>
+    <Control ClassId="0x00001001" Name="frmTypeDetail2">
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="FillStyle" Value="Transparent"/>
+      <Property Name="ForeColor" Value="7"/>
+      <Property Name="Height" Value="73"/>
+      <Property Name="Left" Value="0"/>
+      <Property Name="LineWidth" Value="2"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.InitInstall.InitInstallStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="Top" Value="247"/>
+      <Property Name="Width" Value="730"/>
+    </Control>
+    <Control ClassId="0x00001002" Name="Button_SDM2">
+      <Property Name="BitmapIndexDatapoint" Value="None"/>
+      <Property Name="BitmapSource" Value="None"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="EmbVirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_29]"/>
+      <Property Name="Height" Value="41"/>
+      <Property Name="KeyMatrixOffset" Value="None"/>
+      <Property Name="Left" Value="594"/>
+      <Property Name="Multiline" Value="Automatic"/>
+      <Property Name="PressedBitmapSource" Value="Source[embedded].Property[BitmapSource]"/>
+      <Property Name="PressedTextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="PressedTextIndex" Value="30"/>
+      <Property Name="PressedTextSource" Value="SingleText"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.InitInstall.InstallButtonStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Default]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndex" Value="25"/>
+      <Property Name="TextIndexDatapoint" Value="None"/>
+      <Property Name="TextSimulationValue" Value="0"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="261"/>
+      <Property Name="VirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_29]"/>
+      <Property Name="Width" Value="103"/>
+    </Control>
+    <Control ClassId="0x00001018" Name="Dropdown_1">
+      <Property Name="AlignmentHorizontal" Value="Left"/>
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="ButtonsBackColor" Value="252"/>
+      <Property Name="ButtonsBitmapGroup" Value="None"/>
+      <Property Name="ButtonsBorder" Value="Source[local].Border[Button]"/>
+      <Property Name="ButtonsPressedBitmapGroup" Value="None"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="DropdownBackColor" Value="252"/>
+      <Property Name="DropdownBorder" Value="Source[local].Border[Button]"/>
+      <Property Name="DropdownForeColor" Value="253"/>
+      <Property Name="ForeColor" Value="253"/>
+      <Property Name="Height" Value="24"/>
+      <Property Name="IndexDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.ManualMode.InitInstall.SelectedSetup]"/>
+      <Property Name="Left" Value="130"/>
+      <Property Name="LeftBitmap" Value="None"/>
+      <Property Name="LeftTextGroup" Value="None"/>
+      <Property Name="MaxDatapoint" Value="None"/>
+      <Property Name="MaxIndex" Value="None"/>
+      <Property Name="MinDatapoint" Value="None"/>
+      <Property Name="MinIndex" Value="None"/>
+      <Property Name="OptionDatapoint" Value="None"/>
+      <Property Name="RightBitmap" Value="None"/>
+      <Property Name="RightTextGroup" Value="None"/>
+      <Property Name="SimulationValue" Value="0"/>
+      <Property Name="SingleTouchSelection" Value="True"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.SetupDropDown.SetupStatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="TextDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.SetupDropDown.SetupNameList]"/>
+      <Property Name="TextIndexOffset" Value="0"/>
+      <Property Name="TextSource" Value="MultipleStrings"/>
+      <Property Name="Top" Value="252"/>
+      <Property Name="Width" Value="210"/>
+    </Control>
+  </Controls>
+  <KeyMapping>
+    <VirtualKey Name="%embVirtualKey_24">
+      <Property Name="Description" Value=""/>
+      <Property Name="VirtualKey_LED" Value="False"/>
+      <KeyActions>
+        <KeyAction ClassId="0x00000161">
+          <Property Name="CompletionDatapoint" Value="None"/>
+          <Property Name="CompletionValue" Value="0"/>
+          <Property Name="Description" Value=""/>
+          <Property Name="Locking" Value="Never"/>
+          <Property Name="Name" Value="Action_0"/>
+          <Property Name="SetValue" Value="1"/>
+          <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.bBack]"/>
+        </KeyAction>
+      </KeyActions>
+    </VirtualKey>
+    <VirtualKey Name="%embVirtualKey_25">
+      <Property Name="Description" Value=""/>
+      <Property Name="VirtualKey_LED" Value="False"/>
+      <KeyActions>
+        <KeyAction ClassId="0x0000016A">
+          <Property Name="CompletionDatapoint" Value="None"/>
+          <Property Name="CompletionValue" Value="0"/>
+          <Property Name="Description" Value=""/>
+          <Property Name="Locking" Value="Never"/>
+          <Property Name="Name" Value="Action_0"/>
+          <Property Name="ResetValue" Value="0"/>
+          <Property Name="SetValue" Value="1"/>
+          <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.Sdm.bShow]"/>
+        </KeyAction>
+      </KeyActions>
+    </VirtualKey>
+    <VirtualKey Name="%embVirtualKey_26">
+      <Property Name="Description" Value=""/>
+      <Property Name="VirtualKey_LED" Value="False"/>
+      <KeyActions>
+        <KeyAction ClassId="0x00000161">
+          <Property Name="CompletionDatapoint" Value="None"/>
+          <Property Name="CompletionValue" Value="0"/>
+          <Property Name="Description" Value=""/>
+          <Property Name="Locking" Value="Never"/>
+          <Property Name="Name" Value="Action_0"/>
+          <Property Name="SetValue" Value="1"/>
+          <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.bPrevious]"/>
+        </KeyAction>
+      </KeyActions>
+    </VirtualKey>
+    <VirtualKey Name="%embVirtualKey_27">
+      <Property Name="Description" Value=""/>
+      <Property Name="VirtualKey_LED" Value="False"/>
+      <KeyActions>
+        <KeyAction ClassId="0x00000161">
+          <Property Name="CompletionDatapoint" Value="None"/>
+          <Property Name="CompletionValue" Value="0"/>
+          <Property Name="Description" Value=""/>
+          <Property Name="Locking" Value="Never"/>
+          <Property Name="Name" Value="Action_0"/>
+          <Property Name="SetValue" Value="1"/>
+          <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.MainPage.DetailFrame.bNext]"/>
+        </KeyAction>
+      </KeyActions>
+    </VirtualKey>
+    <VirtualKey Name="%embVirtualKey_22">
+      <Property Name="Description" Value=""/>
+      <Property Name="VirtualKey_LED" Value="False"/>
+      <KeyActions>
+        <KeyAction ClassId="0x0000016A">
+          <Property Name="CompletionDatapoint" Value="None"/>
+          <Property Name="CompletionValue" Value="0"/>
+          <Property Name="Description" Value=""/>
+          <Property Name="Locking" Value="Never"/>
+          <Property Name="Name" Value="Action_0"/>
+          <Property Name="ResetValue" Value="0"/>
+          <Property Name="SetValue" Value="1"/>
+          <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pMasterConfigDetail.bDo]"/>
+        </KeyAction>
+      </KeyActions>
+    </VirtualKey>
+    <VirtualKey Name="%embVirtualKey_28">
+      <Property Name="Description" Value=""/>
+      <Property Name="VirtualKey_LED" Value="False"/>
+      <KeyActions>
+        <KeyAction ClassId="0x0000016A">
+          <Property Name="CompletionDatapoint" Value="None"/>
+          <Property Name="CompletionValue" Value="0"/>
+          <Property Name="Description" Value=""/>
+          <Property Name="Locking" Value="Never"/>
+          <Property Name="Name" Value="Action_0"/>
+          <Property Name="ResetValue" Value="0"/>
+          <Property Name="SetValue" Value="1"/>
+          <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.ManualMode.ResultLogs.bCopyActResults]"/>
+        </KeyAction>
+      </KeyActions>
+    </VirtualKey>
+    <VirtualKey Name="%embVirtualKey_29">
+      <Property Name="Description" Value=""/>
+      <Property Name="VirtualKey_LED" Value="False"/>
+      <KeyActions>
+        <KeyAction ClassId="0x0000016A">
+          <Property Name="CompletionDatapoint" Value="None"/>
+          <Property Name="CompletionValue" Value="0"/>
+          <Property Name="Description" Value=""/>
+          <Property Name="Locking" Value="Never"/>
+          <Property Name="Name" Value="Action_0"/>
+          <Property Name="ResetValue" Value="0"/>
+          <Property Name="SetValue" Value="1"/>
+          <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.pCpuDetail.ManualMode.InitInstall.bStart]"/>
+        </KeyAction>
+      </KeyActions>
+    </VirtualKey>
+  </KeyMapping>
+</Layer>

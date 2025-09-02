@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_ContentControlContent" guid="f039b234-f019-48dc-81a0-c8ab329606fd" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox1" top="14" left="14" width="294" height="259" zIndex="101" text="GroupBox1">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ContentControl" id="ContentControl1" top="-12" left="-8" width="292" height="201" zIndex="0" contentId="B_BarChartContent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox2" top="280" left="14" width="294" height="259" zIndex="102" text="GroupBox2">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ContentControl" id="ContentControl2" top="-12" left="-8" width="100%" height="100%" zIndex="0" contentId="B_LinearGaugeContent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox3" top="14" left="315" width="294" height="259" zIndex="103" text="GroupBox3">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ContentControl" id="ContentControl3" top="-12" left="-8" width="100%" height="100%" zIndex="0" contentId="B_PieChartContent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox4" top="280" left="315" width="294" height="259" zIndex="104" text="GroupBox4">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ContentControl" id="ContentControl4" top="-12" left="-8" width="100%" height="100%" zIndex="0" contentId="C_BarChartThresholdContent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox5" top="14" left="623" width="294" height="336" zIndex="105" text="GroupBox5">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ContentControl" id="ContentControl5" top="9" left="27" width="242" height="255" zIndex="0" contentId="B_BasicSliderContent" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

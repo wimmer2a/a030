@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VEllipseContent" guid="a6e126d1-76f6-478f-997c-6ee01f855a3f" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse1" top="20" left="40" width="120" height="40" zIndex="0" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse2" top="90" left="40" width="120" height="40" zIndex="1" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse3" top="150" left="40" width="120" height="40" zIndex="2" backColor="rgba(255, 0, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse4" top="220" left="40" width="120" height="40" zIndex="3" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse5" top="360" left="40" width="120" height="40" zIndex="4" backColor="rgba(255, 0, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse6" top="420" left="40" width="120" height="40" zIndex="5" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse8" top="20" left="180" width="120" height="40" zIndex="6" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse9" top="90" left="180" width="120" height="40" zIndex="7" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse10" top="150" left="180" width="120" height="40" zIndex="8" backColor="rgba(255, 0, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse11" top="220" left="180" width="120" height="40" zIndex="9" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse12" top="360" left="180" width="120" height="40" zIndex="10" backColor="rgba(255, 0, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse13" top="420" left="180" width="120" height="40" zIndex="11" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse15" top="20" left="320" width="120" height="40" zIndex="12" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse16" top="90" left="320" width="120" height="40" zIndex="13" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse17" top="150" left="320" width="120" height="40" zIndex="14" backColor="rgba(255, 0, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse18" top="220" left="320" width="120" height="40" zIndex="15" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse19" top="360" left="320" width="120" height="40" zIndex="16" backColor="rgba(255, 0, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse20" top="420" left="320" width="120" height="40" zIndex="17" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse22" top="20" left="620" width="120" height="40" zIndex="18" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse23" top="90" left="620" width="120" height="40" zIndex="19" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse24" top="150" left="620" width="120" height="40" zIndex="20" backColor="rgba(255, 0, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse25" top="220" left="620" width="120" height="40" zIndex="21" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse27" top="90" left="480" width="120" height="40" zIndex="22" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse29" top="20" left="760" width="120" height="40" zIndex="23" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse30" top="90" left="760" width="120" height="40" zIndex="24" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse31" top="150" left="760" width="120" height="40" zIndex="25" backColor="rgba(255, 0, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse32" top="220" left="760" width="120" height="40" zIndex="26" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse28" top="20" left="480" width="120" height="40" zIndex="27" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse34" top="150" left="480" width="120" height="40" zIndex="28" backColor="rgba(255, 0, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse35" top="220" left="480" width="120" height="40" zIndex="29" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse36" top="360" left="480" width="120" height="40" zIndex="30" backColor="rgba(255, 0, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse37" top="420" left="480" width="120" height="40" zIndex="31" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse7" top="490" left="40" width="120" height="40" zIndex="32" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse14" top="490" left="180" width="120" height="40" zIndex="33" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse21" top="490" left="320" width="120" height="40" zIndex="34" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse39" top="490" left="480" width="120" height="40" zIndex="35" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse41" top="280" left="40" width="120" height="40" zIndex="36" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse42" top="280" left="180" width="120" height="40" zIndex="37" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse43" top="280" left="320" width="120" height="40" zIndex="38" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse44" top="280" left="620" width="120" height="40" zIndex="39" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse45" top="280" left="760" width="120" height="40" zIndex="40" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse46" top="280" left="480" width="120" height="40" zIndex="41" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="96" backColor="rgba(0, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>

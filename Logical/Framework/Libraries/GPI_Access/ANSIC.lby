@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Library Version="1.0.0" SubType="ANSIC" xmlns="http://br-automation.co.at/AS/Library">
+  <Files>
+    <File Description="Exported functions and function blocks">GPI_Access.fun</File>
+    <File Description="Exported data types">Types.typ</File>
+    <File Description="Exported constants">Constants.var</File>
+    <File TransferedForTargetSourceCompare="true">GPI_Access_Init.c</File>
+    <File TransferedForTargetSourceCompare="true">GPI_Access_GetCredentials.c</File>
+  </Files>
+  <Dependencies>
+    <Dependency ObjectName="AsHttp" />
+    <Dependency ObjectName="AsBrStr" />
+    <Dependency ObjectName="sys_lib" />
+    <Dependency ObjectName="FileIO" />
+    <Dependency ObjectName="AsSMTP" />
+    <Dependency ObjectName="GPI_ARLog" />
+    <Dependency ObjectName="AsARCfg" />
+  </Dependencies>
+</Library>

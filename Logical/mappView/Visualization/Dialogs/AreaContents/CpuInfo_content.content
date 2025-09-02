@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="CpuInfo_content" guid="ba7972d1-dbe9-4253-b4a1-bcdedea892a8" height="400" width="600" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox1" top="20" left="340" width="240" height="140" zIndex="0" text="Versions" headerGradient="linear-gradient(to left, #FFFFFF 10%,#FF8800 100%)">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.Label" id="Label2" top="3" left="-1" width="40" height="20" zIndex="0" text="AS" />
+        <Widget xsi:type="widgets.brease.Label" id="Label3" top="23" left="-1" width="41" height="20" zIndex="1" text="AR" />
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput2" top="3" left="39" width="140" height="20" zIndex="2" value="AR 6.0.0.0" borderWidth="1px" cornerRadius="2px" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput3" top="23" left="39" width="140" height="20" zIndex="3" value="AS 6.0.0.0" borderWidth="1px" cornerRadius="2px" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput4" top="43" left="99" width="121" height="20" zIndex="4" value="Framework" borderWidth="1px" cornerRadius="2px" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.Label" id="Label4" top="43" left="-1" width="101" height="20" zIndex="5" text="Framework" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox2" top="20" left="20" width="300" height="140" zIndex="1" text="General" headerGradient="linear-gradient(to left, #FFFFFF 10%,#FF8800 100%)">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput1" top="43" left="79" width="140" height="20" zIndex="0" value="999.999.999.999" borderWidth="1px" cornerRadius="2px" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.Label" id="Label1" top="43" left="20" width="40" height="20" zIndex="1" text="IP:" />
+        <Widget xsi:type="widgets.brease.Label" id="Label5" top="4" left="20" width="60" height="20" zIndex="2" text="Name:" />
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput5" top="23" left="20" width="260" height="20" zIndex="3" value="Beschreibung" borderWidth="1px" cornerRadius="2px" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput6" top="4" left="80" width="200" height="20" zIndex="4" value="CPU name" borderWidth="1px" cornerRadius="2px" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput7" top="63" left="79" width="140" height="20" zIndex="5" value="cpu type" borderWidth="1px" cornerRadius="2px" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.Label" id="Label6" top="63" left="20" width="40" height="20" zIndex="6" text="Type:" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox3" top="180" left="20" width="560" height="160" zIndex="2" text="Test status" headerGradient="linear-gradient(to left, #FFFFFF 10%,#FF8800 100%)">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.Label" id="Label7" top="3" left="19" width="101" height="20" zIndex="0" text="Control Step:" />
+        <Widget xsi:type="widgets.brease.Label" id="Label8" top="24" left="19" width="141" height="20" zIndex="1" text="Framework State:" />
+        <Widget xsi:type="widgets.brease.Label" id="Label9" top="44" left="20" width="140" height="20" zIndex="2" text="Actual Testcase:" />
+        <Widget xsi:type="widgets.brease.Label" id="Label10" top="64" left="19" width="141" height="20" zIndex="3" text="Actual Step in Test:" />
+        <Widget xsi:type="widgets.brease.Label" id="Label11" top="84" left="19" width="91" height="20" zIndex="4" text="Testcounter:" />
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput8" top="4" left="179" width="320" height="20" zIndex="5" value="Step" borderWidth="1px" cornerRadius="2px" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput9" top="63" left="179" width="320" height="20" zIndex="6" value="Step" borderWidth="1px" cornerRadius="2px" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput10" top="43" left="179" width="320" height="20" zIndex="7" value="Testcase" borderWidth="1px" cornerRadius="2px" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput11" top="23" left="179" width="320" height="20" zIndex="8" value="State" borderWidth="1px" cornerRadius="2px" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput1" top="83" left="179" width="61" height="17" zIndex="9" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" borderWidth="1px" cornerRadius="2px" borderColor="rgba(200, 200, 200, 1)" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput2" top="83" left="255" width="61" height="17" zIndex="10" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" borderWidth="1px" cornerRadius="2px" borderColor="rgba(200, 200, 200, 1)" borderStyle="solid" />
+        <Widget xsi:type="widgets.brease.Label" id="Label12" top="83" left="239" width="21" height="20" zIndex="11" text="/" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Button" id="Button_OpenSDM" top="360" left="480" zIndex="3" text="SDM" />
+  </Widgets>
+</Content>

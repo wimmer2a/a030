@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_LinearGaugeContent" guid="b0534244-6a7f-40d4-80f9-a6d10eec1ae2" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge1" top="10" left="10" width="340" height="50" zIndex="101" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge2" top="50" left="10" width="340" height="50" zIndex="102" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge3" top="90" left="10" width="340" height="50" zIndex="103" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge4" top="130" left="10" width="340" height="50" zIndex="104" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge5" top="170" left="10" width="340" height="50" zIndex="105" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge6" top="210" left="10" width="340" height="50" zIndex="106" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge7" top="250" left="10" width="340" height="50" zIndex="107" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge8" top="290" left="10" width="340" height="50" zIndex="108" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge9" top="330" left="10" width="340" height="50" zIndex="109" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge10" top="370" left="10" width="340" height="50" zIndex="110" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge11" top="410" left="10" width="340" height="50" zIndex="111" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge12" top="450" left="10" width="340" height="50" zIndex="112" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge13" top="490" left="10" width="340" height="50" zIndex="113" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge14" top="10" left="350" width="320" height="50" zIndex="114" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge15" top="50" left="350" width="320" height="50" zIndex="115" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge16" top="90" left="350" width="320" height="50" zIndex="116" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge17" top="130" left="350" width="320" height="50" zIndex="117" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge18" top="170" left="350" width="320" height="50" zIndex="118" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge19" top="210" left="350" width="320" height="50" zIndex="119" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge20" top="250" left="350" width="320" height="50" zIndex="120" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge21" top="290" left="350" width="320" height="50" zIndex="121" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge22" top="330" left="350" width="320" height="50" zIndex="122" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge23" top="370" left="350" width="320" height="50" zIndex="123" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge24" top="410" left="350" width="320" height="50" zIndex="124" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge25" top="450" left="350" width="320" height="50" zIndex="125" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge26" top="490" left="350" width="320" height="50" zIndex="126" borderWidth="5px" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge27" top="10" left="660" width="260" height="50" zIndex="127" scaleFontSize="8px" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge28" top="50" left="660" width="260" height="50" zIndex="128" scaleFontSize="8px" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge29" top="90" left="660" width="260" height="50" zIndex="129" scaleFontSize="8px" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge30" top="130" left="660" width="260" height="50" zIndex="130" scaleFontSize="8px" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge31" top="170" left="660" width="260" height="50" zIndex="131" scaleFontSize="8px" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge32" top="210" left="660" width="260" height="50" zIndex="132" scaleFontSize="8px" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge33" top="250" left="660" width="260" height="50" zIndex="133" scaleFontSize="8px" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge34" top="290" left="660" width="260" height="50" zIndex="134" scaleFontSize="8px" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge35" top="330" left="660" width="260" height="50" zIndex="135" scaleFontSize="8px" />
+  </Widgets>
+</Content>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?AutomationStudio Version="4.2.8.54 SP"?>
+<Layer xmlns="http://br-automation.co.at/AS/VC/Project" Name="LockVisu">
+  <Property Name="BackColor" Value="9"/>
+  <Property Name="Description" Value=""/>
+  <Property Name="Height" Value="600"/>
+  <Property Name="Left" Value="0"/>
+  <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.LockLayer.StatusDatapoint]"/>
+  <Property Name="Top" Value="0"/>
+  <Property Name="Width" Value="1024"/>
+  <TextGroup>
+    <TextLayer LanguageId="en">
+      <Text ID="100843" Value="Login"/>
+      <Text ID="100844" Value="Enter password:"/>
+    </TextLayer>
+    <TextLayer LanguageId="de">
+      <Text ID="100843" Value="Login"/>
+      <Text ID="100844" Value="Enter password:"/>
+    </TextLayer>
+    <IndexMap>
+      <Index ID="100843" Value="0"/>
+      <Index ID="100844" Value="1"/>
+    </IndexMap>
+  </TextGroup>
+  <Controls>
+    <Control ClassId="0x00001003" Name="HotSpot_1">
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="EmbVirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_37]"/>
+      <Property Name="Height" Value="600"/>
+      <Property Name="KeyMatrixOffset" Value="None"/>
+      <Property Name="Left" Value="0"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="0"/>
+      <Property Name="VirtualKey" Value="Source[local].VirtualKey[%embVirtualKey_37]"/>
+      <Property Name="Width" Value="1024"/>
+    </Control>
+    <Control ClassId="0x00001001" Name="Shape_1">
+      <Property Name="BackColor" Value="251"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="ForeColor" Value="7"/>
+      <Property Name="Height" Value="147"/>
+      <Property Name="Left" Value="288"/>
+      <Property Name="LineWidth" Value="2"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.LockLayer.Login.StatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="211"/>
+      <Property Name="Width" Value="465"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_1">
+      <Property Name="Border" Value="Source[local].Border[FrameHeader]"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Font" Value="Source[local].Font[Status]"/>
+      <Property Name="Height" Value="22"/>
+      <Property Name="Left" Value="288"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.LockLayer.Login.StatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="0"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="189"/>
+      <Property Name="Width" Value="465"/>
+    </Control>
+    <Control ClassId="0x00001004" Name="Text_2">
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="FillStyle" Value="Transparent"/>
+      <Property Name="Font" Value="Source[local].Font[Status]"/>
+      <Property Name="Height" Value="26"/>
+      <Property Name="Left" Value="341"/>
+      <Property Name="SimulationIndex" Value="0"/>
+      <Property Name="SimulationValue" Value=""/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.LockLayer.Login.StatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="TextGroup" Value="Source[embedded].TextGroup"/>
+      <Property Name="TextIndexOffset" Value="1"/>
+      <Property Name="TextSource" Value="SingleText"/>
+      <Property Name="Top" Value="246"/>
+      <Property Name="Width" Value="161"/>
+    </Control>
+    <Control ClassId="0x0000100B" Name="String_1">
+      <Property Name="AlignmentHorizontal" Value="Left"/>
+      <Property Name="AlignmentVertical" Value="Center"/>
+      <Property Name="BackColor" Value="15"/>
+      <Property Name="CompletionDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.LockLayer.Login.bPasswordEntered]"/>
+      <Property Name="CompletionValue" Value="1"/>
+      <Property Name="ControlID" Value="0"/>
+      <Property Name="Description" Value=""/>
+      <Property Name="Font" Value="Source[local].Font[Status]"/>
+      <Property Name="Height" Value="25"/>
+      <Property Name="InputTouchpad" Value="Source[local].TouchPad[AlphaPad]"/>
+      <Property Name="Left" Value="343"/>
+      <Property Name="SimulationValue" Value="ABC"/>
+      <Property Name="StatusDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.LockLayer.Login.StatusDatapoint]"/>
+      <Property Name="StyleClass" Value="Source[relative:StyleGroup].StyleClass[Empty]"/>
+      <Property Name="Top" Value="274"/>
+      <Property Name="ValueDatapoint" Value="Source[global].Variable[DataSourceFramework.Framework.SteuerCPU.VisuControl.Visu.LockLayer.Login.Password]"/>
+      <Property Name="Width" Value="342"/>
+    </Control>
+  </Controls>
+  <KeyMapping/>
+</Layer>

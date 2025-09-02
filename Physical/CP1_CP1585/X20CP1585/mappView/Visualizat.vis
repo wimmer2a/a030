@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<vdef:Visualization id="Visu" xmlns:vdef="http://www.br-automation.com/iat2015/visualizationDefinition/v2">
+  <StartPage pageRefId="MainPage" />
+  <Pages>
+		<Page refId="MainPage"/>
+		<Page refId="MainPage2"/>
+		<Page refId="StressPage"/>
+		<Page refId="PdfPageSmall"/>
+		<Page refId="PdfPageSmallNative"/>		
+		<Page refId="PdfPageBig"/>
+		<Page refId="VButton"/>
+		<Page refId="VCheckBox"/>
+		<Page refId="VDateTimeInput"/>
+		<Page refId="VDateTimeOutput"/>
+		<Page refId="VEllipse"/>
+		<Page refId="VImage"/>
+		<Page refId="VImageList"/>
+		<Page refId="VLabel"/>
+		<Page refId="VLanguageSelector"/>
+		<Page refId="VLine"/>
+		<Page refId="VLogin"/>
+		<Page refId="VLoginButton"/>
+		<Page refId="VLoginInfo"/>
+		<Page refId="VLogoutButton"/>
+		<Page refId="VMeasurementSystem"/>
+		<Page refId="VMomentaryPushButton"/>
+		<Page refId="VNavigation"/>
+		<Page refId="VNavigationBar"/>
+		<Page refId="VNumericInput"/>
+		<Page refId="VNumericOutput"/>
+		<Page refId="VProgressBar"/>
+		<Page refId="VPushButton"/>
+		<Page refId="VRectangle"/>
+		<Page refId="VTextInput"/>
+		<Page refId="VTextOutput"/>
+		<Page refId="VToggleButton"/>
+		<Page refId="B_BarChart"/>
+		<Page refId="B_BarChartItem"/>
+		<Page refId="B_BasicSlider"/>
+		<Page refId="B_ButtonBar"/>
+		<Page refId="B_DropDownBox"/>
+		<Page refId="B_GroupBox"/>
+		<Page refId="B_LinearGauge"/>
+		<Page refId="B_ListBox"/>
+		<Page refId="B_Password"/>
+		<Page refId="B_RadialGauge"/>
+		<Page refId="B_RadioButton"/>
+		<Page refId="B_RadioButtonGroup"/>
+		<Page refId="B_TabControl"/>
+		<Page refId="B_TabItem"/>
+		<Page refId="B_Table"/>
+		<Page refId="B_TableItem"/>
+		<Page refId="B_ToggleSwitch"/>
+		<Page refId="C_FavoriteWatch"/>
+		<Page refId="C_FlyOut"/>
+		<Page refId="C_LineChart"/>
+		<Page refId="C_OnlineChart"/>
+		<Page refId="C_Timeline"/>
+		<Page refId="C_VideoPlayer"/>
+		<Page refId="C_WebViewer"/>
+		<Page refId="PerfNumOut"/>	
+		<Page refId="B_AlarmList"/>
+		<Page refId="B_FlexBox"/>
+		<Page refId="C_LadderEditor"/>
+		<Page refId="C_Paper"/>
+		<Page refId="B_PieChart"/>
+		<Page refId="C_ProfileGenerator"/>
+		<Page refId="B_RadialSlider"/>
+		<Page refId="C_Sequencer"/>
+		<Page refId="B_TableItemImageList"/>
+		<Page refId="C_VNCViewer"/>
+		<Page refId="B_AlarmHistory"/>
+		<Page refId="B_AuditList"/>
+		<Page refId="B_TextPicker"/>
+		<Page refId="B_RadialButtonBar"/>
+		<Page refId="C_BarChartThreshold"/>
+		<Page refId="C_StackedBarChart"/>
+		<Page refId="C_ContentControl"/>
+		<Page refId="C_ContentCarousel"/>
+		<Page refId="B_HoverButton"/>
+		<Page refId="C_MotionPad"/>
+		<Page refId="C_XYJoystick"/>
+		<Page refId="B_DonutChart"/>
+		<Page refId="B_RangeSlider"/>
+		<Page refId="C_TextPad"/>
+		<Page refId="C_GridLine"/>
+		<Page refId="B_AlarmLine"/>
+		<Page refId="C_InfoBanner"/>
+		<Page refId="C_Skyline"/>
+		<Page refId="C_XYChart"/>
+		<Page refId="C_Joystick"/>
+		<Page refId="C_UserList"/>
+		
+
+					
+  </Pages>
+  <Navigations>
+  	<Navigation refId="Navigation" />
+  </Navigations>		  
+  <BindingsSets>
+    <BindingsSet refId="ParamBinding" />
+	<BindingsSet refId="LoopBinding" />
+  </BindingsSets>
+  <EventBindingsSets>
+    <EventBindingsSet refId="event1" />
+  </EventBindingsSets>
+  <Dialogs />
+  <SnippetsSets>
+    <!--<SnippetsSet refid=""/>-->
+  </SnippetsSets>
+  <ExpressionsSets>
+    <!--<ExpressionsSet refid=""/>-->
+  </ExpressionsSets>
+  <VariablesSets>
+    <!--<VariablesSet refId="" />-->
+  </VariablesSets>
+  <!--<StartTheme themeRefId="" />
+  <Themes>
+    <Theme refId=""/>
+  </Themes>-->
+  <Configurations>
+    <Configuration key="activityCount" value="false" />
+	<Configuration key="zoom" value="true" />
+	<Configuration key="watchdog" value="30000" />	
+  </Configurations>
+</vdef:Visualization>

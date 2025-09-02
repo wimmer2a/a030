@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.3.4.121 SP?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">arrow.svg</Object>
+    <Object Type="File">batman.svg</Object>
+    <Object Type="File">flower.svg</Object>
+    <Object Type="File">flower4.svg</Object>
+    <Object Type="File">linux.svg</Object>
+    <Object Type="File">pinguin.svg</Object>
+    <Object Type="File">trashcan.svg</Object>
+    <Object Type="File">trashcan1.svg</Object>
+    <Object Type="File">easter16.svg</Object>
+    <Object Type="File">easter20.svg</Object>
+    <Object Type="File">easter13.svg</Object>
+    <Object Type="File">selection7.svg</Object>
+    <Object Type="File">weather48.svg</Object>
+    <Object Type="File">weather63.svg</Object>
+    <Object Type="File">candy1.svg</Object>
+    <Object Type="File">candy24.svg</Object>
+    <Object Type="File">candy13.svg</Object>
+    <Object Type="File">candy21.svg</Object>
+    <Object Type="File">airport20.svg</Object>
+    <Object Type="File">airport8.svg</Object>
+    <Object Type="File">airport1.svg</Object>
+    <Object Type="File">medical2.svg</Object>
+    <Object Type="File">medical6.svg</Object>
+  </Objects>
+</Package>

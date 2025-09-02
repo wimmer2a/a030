@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_FavoriteWatchContent" guid="9e9e4401-ebd4-4c67-b5f6-77478064f201" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch1" top="20" left="10" width="120" height="90" zIndex="101">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut1" zIndex="0" text="$IAT/heating" unit="{'metric':'CEL','imperial':'FAH','imperial-us':'KEL'}" />
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemOut" id="FavoriteWatchItemOut1" zIndex="1" text="FavoriteWatchItemOut1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch2" top="120" left="10" width="120" height="90" zIndex="102">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut2" zIndex="0" text="FavoriteWatchItemInOut2" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch3" top="220" left="10" width="120" height="100" zIndex="103">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut3" zIndex="0" text="FavoriteWatchItemInOut3" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch4" top="330" left="10" width="120" height="90" zIndex="104">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut4" zIndex="0" text="FavoriteWatchItemInOut4" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch5" top="430" left="10" width="120" height="90" zIndex="105">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut5" zIndex="0" text="FavoriteWatchItemInOut5" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch6" top="20" left="140" width="120" height="90" zIndex="106">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut6" zIndex="0" text="FavoriteWatchItemInOut6" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch7" top="120" left="140" width="120" height="90" zIndex="107">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut7" zIndex="0" text="FavoriteWatchItemInOut7" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch8" top="220" left="140" width="120" height="100" zIndex="108">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut8" zIndex="0" text="FavoriteWatchItemInOut8" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch9" top="330" left="140" width="120" height="90" zIndex="109">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut9" zIndex="0" text="FavoriteWatchItemInOut9" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch10" top="430" left="140" width="120" height="90" zIndex="110">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut10" zIndex="0" text="FavoriteWatchItemInOut10" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch11" top="20" left="270" width="120" height="90" zIndex="111">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut11" zIndex="0" text="FavoriteWatchItemInOut11" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch12" top="120" left="270" width="120" height="90" zIndex="112">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut12" zIndex="0" text="FavoriteWatchItemInOut12" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch13" top="220" left="270" width="120" height="100" zIndex="113">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut13" zIndex="0" text="FavoriteWatchItemInOut13" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch14" top="330" left="270" width="120" height="90" zIndex="114">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut14" zIndex="0" text="FavoriteWatchItemInOut14" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch15" top="430" left="270" width="120" height="90" zIndex="115">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut15" zIndex="0" text="FavoriteWatchItemInOut15" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch16" top="20" left="400" width="120" height="90" zIndex="116">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut16" zIndex="0" text="FavoriteWatchItemInOut16" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch17" top="120" left="400" width="120" height="90" zIndex="117">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut17" zIndex="0" text="FavoriteWatchItemInOut17" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch18" top="220" left="400" width="120" height="100" zIndex="118">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut18" zIndex="0" text="FavoriteWatchItemInOut18" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch19" top="330" left="400" width="120" height="90" zIndex="119">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut19" zIndex="0" text="FavoriteWatchItemInOut19" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch20" top="430" left="400" width="120" height="90" zIndex="120">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut20" zIndex="0" text="FavoriteWatchItemInOut20" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch21" top="20" left="530" width="120" height="90" zIndex="121">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut21" zIndex="0" text="FavoriteWatchItemInOut21" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch22" top="120" left="530" width="120" height="90" zIndex="122">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut22" zIndex="0" text="FavoriteWatchItemInOut22" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch23" top="220" left="530" width="120" height="100" zIndex="123">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut23" zIndex="0" text="FavoriteWatchItemInOut23" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch24" top="330" left="530" width="120" height="90" zIndex="124">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut24" zIndex="0" text="FavoriteWatchItemInOut24" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch25" top="430" left="530" width="120" height="90" zIndex="125">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut25" zIndex="0" text="FavoriteWatchItemInOut25" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch26" top="20" left="660" width="120" height="90" zIndex="126">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut26" zIndex="0" text="FavoriteWatchItemInOut26" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch27" top="120" left="660" width="120" height="90" zIndex="127">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut27" zIndex="0" text="FavoriteWatchItemInOut27" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch28" top="220" left="660" width="120" height="100" zIndex="128">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut28" zIndex="0" text="FavoriteWatchItemInOut28" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch29" top="20" left="790" width="120" height="90" zIndex="129">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut29" zIndex="0" text="FavoriteWatchItemInOut29" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch30" top="120" left="790" width="120" height="90" zIndex="130">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut30" zIndex="0" text="FavoriteWatchItemInOut30" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FavoriteWatch" id="FavoriteWatch31" top="220" left="790" width="120" height="100" zIndex="131">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FavoriteWatchItemInOut" id="FavoriteWatchItemInOut31" zIndex="0" text="FavoriteWatchItemInOut31" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

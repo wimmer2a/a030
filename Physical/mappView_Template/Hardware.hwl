@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?AutomationStudio FileVersion="4.9"?>
+<BR.AS.HardwareTopology>
+  <TimeStamps>
+    <TimeStamp LogicalPath="mappView_Template.Hardware.hw" LastWriteTime="10/03/2023 09:10:40" />
+  </TimeStamps>
+  <Modules>
+    <Module Name="X20EM1612" Type="X20EM1612" X="100" Y="100" />
+  </Modules>
+  <Links />
+  <InfoElements />
+</BR.AS.HardwareTopology>

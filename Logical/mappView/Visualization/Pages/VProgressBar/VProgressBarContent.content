@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VProgressBarContent" guid="32a88d7a-a618-469e-af92-4a2fb23629f3" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar1" top="20" left="30" width="400" height="25" zIndex="0" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar2" top="60" left="30" width="400" height="25" zIndex="1" barColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar3" top="100" left="30" width="400" height="25" zIndex="2" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar4" top="140" left="30" width="400" height="25" zIndex="3" barColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar5" top="180" left="30" width="400" height="25" zIndex="4" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar6" top="220" left="30" width="400" height="25" zIndex="5" barColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar7" top="260" left="30" width="400" height="25" zIndex="6" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar8" top="300" left="30" width="400" height="25" zIndex="7" barColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar9" top="340" left="30" width="400" height="25" zIndex="8" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar10" top="380" left="30" width="400" height="25" zIndex="9" barColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar11" top="420" left="30" width="400" height="25" zIndex="10" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar12" top="460" left="30" width="400" height="25" zIndex="11" barColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar13" top="500" left="30" width="400" height="25" zIndex="12" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar15" top="60" left="440" width="400" height="25" zIndex="13" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar16" top="100" left="440" width="400" height="25" zIndex="14" barColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar17" top="140" left="440" width="400" height="25" zIndex="15" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar18" top="180" left="440" width="400" height="25" zIndex="16" barColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar19" top="220" left="440" width="400" height="25" zIndex="17" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar20" top="260" left="440" width="400" height="25" zIndex="18" barColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar21" top="300" left="440" width="400" height="25" zIndex="19" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar22" top="340" left="440" width="400" height="25" zIndex="20" barBorderStyle="groove" barColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar23" top="380" left="440" width="240" height="25" zIndex="21" barBorderStyle="double" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar24" top="420" left="440" width="240" height="25" zIndex="22" barBorderStyle="dotted" barColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar25" top="460" left="440" width="240" height="25" zIndex="23" barBorderStyle="dashed" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar26" top="500" left="440" width="240" height="25" zIndex="24" barBorderStyle="solid" barColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="99" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar14" top="20" left="440" width="400" height="25" zIndex="100" barColor="rgba(128, 0, 128, 1)" />
+  </Widgets>
+</Content>

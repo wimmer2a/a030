@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_BarChartItemContent" guid="9ab103c8-6248-49ba-be8f-7a748904bf54" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart1" top="10" left="10" width="670" height="520" zIndex="101" fontSize="12px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem1" zIndex="0" text="a" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem2" zIndex="1" text="b" backColor="rgba(128, 0, 128, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem3" zIndex="2" text="c" backColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem4" zIndex="3" text="d" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem5" zIndex="4" text="e" backColor="rgba(128, 0, 128, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem6" zIndex="5" text="f" backColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem7" zIndex="6" text="g" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem8" zIndex="7" text="h" backColor="rgba(128, 0, 128, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem9" zIndex="8" text="i" backColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem10" zIndex="9" text="j" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem11" zIndex="10" text="k" backColor="rgba(128, 0, 128, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem12" zIndex="11" text="l" backColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem13" zIndex="12" text="m" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem14" zIndex="13" text="n" backColor="rgba(128, 0, 128, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem15" zIndex="14" text="o" backColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem16" zIndex="15" text="p" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem17" zIndex="16" text="q" backColor="rgba(128, 0, 128, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem18" zIndex="17" text="r" backColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem19" zIndex="18" text="s" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem20" zIndex="19" text="t" backColor="rgba(128, 0, 128, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem21" zIndex="20" text="u" backColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem22" zIndex="21" text="v" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem23" zIndex="22" text="w" backColor="rgba(128, 0, 128, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem24" zIndex="23" text="x" backColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem25" zIndex="24" text="y" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem26" zIndex="25" text="z" backColor="rgba(128, 0, 128, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem27" zIndex="26" text="a1" backColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem28" zIndex="27" text="b1" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem29" zIndex="28" text="c1" backColor="rgba(128, 0, 128, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem30" zIndex="29" text="d1" backColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem31" zIndex="30" text="e1" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem32" zIndex="31" text="f1" backColor="rgba(128, 0, 128, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem33" zIndex="32" text="g1" backColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem34" zIndex="33" text="h1" />
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem35" zIndex="34" text="i1" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

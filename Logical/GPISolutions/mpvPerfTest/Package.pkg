@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.3.7.46 SP?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="Program" Language="ANSIC" Description="Test task for measuring page changes">T_PageChange</Object>
+    <Object Type="Package">Hilfstasks</Object>
+    <Object Type="Program" Language="ANSIC">WidgetsControl</Object>
+    <Object Type="Program" Language="IEC">AlarmCtrl</Object>
+    <Object Type="Program" Language="IEC">LadderEdit</Object>
+    <Object Type="Program" Language="IEC">Data</Object>
+    <Object Type="Program" Language="IEC">AuditList</Object>
+    <Object Type="Program" Language="ANSIC" Description="Template Testcase, support of endless/multi mode with reboot (ANSI C)">T_PageChangeNew</Object>
+  </Objects>
+</Package>

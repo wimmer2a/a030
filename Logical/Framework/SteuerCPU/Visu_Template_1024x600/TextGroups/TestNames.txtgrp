@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?AutomationStudio Version="4.9.3.144 SP"?>
+<TextGroup xmlns="http://br-automation.co.at/AS/VC/Project" Name="TestNames">
+  <Property Name="Description" Value=""/>
+  <Property Name="Index" Value="0"/>
+  <TextSnippets/>
+  <TextLayer LanguageId="en">
+    <Text ID="97474" Value="no test"/>
+    <Text ID="97475" Value="WarmStartCpu"/>
+    <Text ID="97476" Value="ColdStartCpu"/>
+    <Text ID="97477" Value="PowerfailCpu"/>
+    <Text ID="97478" Value="PowerfailBC"/>
+    <Text ID="97479" Value="PowerfailHub"/>
+    <Text ID="97480" Value="InitTest"/>
+    <Text ID="97481" Value="FinishTest"/>
+  </TextLayer>
+  <TextLayer LanguageId="de">
+    <Text ID="97474" Value="kein Test"/>
+    <Text ID="97475" Value="WarmStartCpu"/>
+    <Text ID="97476" Value="ColdStartCpu"/>
+    <Text ID="97477" Value="PowerfailCpu"/>
+    <Text ID="97478" Value="PowerfailBC"/>
+    <Text ID="97479" Value="PowerfailHub"/>
+    <Text ID="97480" Value="InitTest"/>
+    <Text ID="97481" Value="FinishTest"/>
+  </TextLayer>
+  <IndexMap>
+    <Index ID="97474" Value="0"/>
+    <Index ID="97475" Value="1"/>
+    <Index ID="97476" Value="2"/>
+    <Index ID="97477" Value="3"/>
+    <Index ID="97478" Value="4"/>
+    <Index ID="97479" Value="5"/>
+    <Index ID="97480" Value="100"/>
+    <Index ID="97481" Value="101"/>
+  </IndexMap>
+</TextGroup>

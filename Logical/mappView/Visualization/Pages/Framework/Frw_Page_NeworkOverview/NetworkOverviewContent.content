@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="NetworkOverviewContent" guid="682b5c20-5480-4285-90d3-cb668e7fcbd7" height="700" width="1100" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Table" id="Table1" top="100" left="0" width="920" height="600" zIndex="0" activeBackGroundGradient="linear-gradient(to top, #FFFFFF 20%,#FF8800 100%)" activeTextColor="rgba(0, 0, 0, 1)">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem1" zIndex="0" columnWidth="160" text="IP" />
+        <Widget xsi:type="widgets.brease.TableItemImageList" id="TableItemImageList1" zIndex="1" columnWidth="60" imageList="['AmpelRot.png', 'AmpelGelb.png', 'AmpelGruen.png', 'AmpelVersionError.png', 'AmpelNoConnection.png', 'install2.png', 'AmpelDisabled.png']" imagePrefix="Media/SymbolLib/ConVC4/" rowHeight="30" text="Online" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem2" zIndex="2" columnWidth="300" text="Description" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem4" zIndex="3" columnWidth="300" text="hostname" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem3" zIndex="4" text="last Ping [s]" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch1" top="40" left="0" width="200" height="40" zIndex="1" mouseDownText="Stop" text="Start" />
+    <Widget xsi:type="widgets.brease.Label" id="Label1" top="0" left="0" width="200" height="40" zIndex="2" text="Network Scan" textAlign="center" fontSize="25px" bold="true" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox1" top="40" left="240" width="200" zIndex="3" text="show only pingable IP" />
+    <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput1" top="40" left="620" width="140" zIndex="4" value="255.255.255.255" />
+    <Widget xsi:type="widgets.brease.Label" id="Label2" top="40" left="580" width="60" zIndex="5" text="act IP:" />
+  </Widgets>
+</Content>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?AutomationStudio Version="4.2.8.54 SP"?>
+<BitmapGroup xmlns="http://br-automation.co.at/AS/VC/Project" Name="Online">
+  <Property Name="Description" Value=""/>
+  <Property Name="Index" Value="5"/>
+  <Property Name="Translate" Value="False"/>
+  <BitmapLayer LanguageId="neutral">
+    <BitmapRef ID="980" Value="Source[local].Bitmap[AmpelRot]"/>
+    <BitmapRef ID="981" Value="Source[local].Bitmap[Ampelgelb]"/>
+    <BitmapRef ID="1030" Value="Source[local].Bitmap[AmpelGruen]"/>
+  </BitmapLayer>
+  <IndexMap>
+    <Index ID="980" Value="0"/>
+    <Index ID="981" Value="1"/>
+    <Index ID="1030" Value="2"/>
+  </IndexMap>
+</BitmapGroup>

@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="Frw_TestConfig_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.Enable" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="TableItemImageList_Enable" attribute="selectedIndex" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.SelectedRow" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="Table1" attribute="selectedRow" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.SelectedColumn" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="Table1" attribute="selectedColumn" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.OverViewContent.CpuNames" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="TableItem_CpuName" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.TestConfig_Content.ImageIdx" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="ImageList1" attribute="selectedIndex" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.TestConfig_Content.Mode" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="DropDownBox2" attribute="selectedIndex" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.TestConfig_Content.ModeText" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="DropDownBox2" attribute="dataProvider" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.TestConfig_Content.ReapatsVisible" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="NumericInput1" attribute="visible" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.TestConfig_Content.RepeatsUnitText" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="TextOutput1" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.TestConfig_Content.ReapatsVisible" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="TextOutput1" attribute="visible" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.TestConfig_Content.TableConfig" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="Table1" attribute="tableConfiguration" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::ExternalCo:ExternalControl.bActivateExternControl" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="Label2" attribute="visible" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::ExternalCo:ExternalControl.bActivateExternControl" attribute="value" />
+      <Target xsi:type="brease" contentRefId="SettingContent" widgetRefId="ToggleButton3" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.TestConfig_Content.Repeats" attribute="value" />
+      <Target xsi:type="brease" contentRefId="TestConfigContent" widgetRefId="NumericInput1" attribute="value" />
+    </Binding>
+  </Bindings>
+</BindingsSet>

@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_AlarmLineContent" guid="9af9ca28-3708-413a-8396-deee2bf4223f" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.AlarmLine" id="AlarmLine1" top="20" left="20" width="880" height="100" zIndex="101">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem1" zIndex="0" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem2" zIndex="1" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem3" width="180" zIndex="2" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem4" zIndex="3" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem5" zIndex="4" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem6" zIndex="5" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem7" zIndex="6" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem8" zIndex="7" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem9" zIndex="8" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem10" zIndex="9" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem11" zIndex="10" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem12" zIndex="11" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem13" zIndex="12" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem14" zIndex="13" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem15" zIndex="14" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem16" zIndex="15" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem17" zIndex="16" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem18" zIndex="17" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem19" zIndex="18" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem20" zIndex="19" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem21" zIndex="20" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem22" zIndex="21" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem23" zIndex="22" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem24" zIndex="23" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem25" zIndex="24" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem26" zIndex="25" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem27" zIndex="26" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem28" zIndex="27" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem29" zIndex="28" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem30" zIndex="29" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem31" zIndex="30" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem32" zIndex="31" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem33" zIndex="32" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem34" zIndex="33" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem35" zIndex="34" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem36" zIndex="35" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.AlarmLine" id="AlarmLine2" top="140" left="20" width="880" height="100" zIndex="102">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem37" zIndex="0" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem38" zIndex="1" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem39" width="180" zIndex="2" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem40" zIndex="3" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem41" zIndex="4" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem42" zIndex="5" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem43" zIndex="6" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem44" zIndex="7" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem45" zIndex="8" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem46" zIndex="9" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem47" zIndex="10" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem48" zIndex="11" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem49" zIndex="12" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem50" zIndex="13" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem51" zIndex="14" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem52" zIndex="15" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem53" zIndex="16" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem54" zIndex="17" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem55" zIndex="18" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem56" zIndex="19" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem57" zIndex="20" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem58" zIndex="21" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem59" zIndex="22" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem60" zIndex="23" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem61" zIndex="24" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem62" zIndex="25" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem63" zIndex="26" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem64" zIndex="27" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem65" zIndex="28" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem66" zIndex="29" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem67" zIndex="30" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem68" zIndex="31" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem69" zIndex="32" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem70" zIndex="33" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem71" zIndex="34" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem72" zIndex="35" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.AlarmLine" id="AlarmLine3" top="260" left="20" width="880" height="100" zIndex="103">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem73" zIndex="0" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem74" zIndex="1" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem75" width="180" zIndex="2" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem76" zIndex="3" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem77" zIndex="4" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem78" zIndex="5" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem79" zIndex="6" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem80" zIndex="7" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem81" zIndex="8" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem82" zIndex="9" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem83" zIndex="10" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem84" zIndex="11" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem85" zIndex="12" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem86" zIndex="13" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem87" zIndex="14" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem88" zIndex="15" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem89" zIndex="16" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem90" zIndex="17" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem91" zIndex="18" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem92" zIndex="19" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem93" zIndex="20" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem94" zIndex="21" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem95" zIndex="22" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem96" zIndex="23" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem97" zIndex="24" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem98" zIndex="25" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem99" zIndex="26" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem100" zIndex="27" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem101" zIndex="28" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem102" zIndex="29" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem103" zIndex="30" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem104" zIndex="31" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem105" zIndex="32" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem106" zIndex="33" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem107" zIndex="34" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem108" zIndex="35" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.AlarmLine" id="AlarmLine4" top="380" left="20" width="660" height="160" zIndex="104">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem109" zIndex="0" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem110" zIndex="1" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem111" width="180" zIndex="2" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem112" zIndex="3" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem114" zIndex="4" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem115" zIndex="5" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem116" zIndex="6" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem117" zIndex="7" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem118" zIndex="8" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem119" zIndex="9" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem120" zIndex="10" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem121" zIndex="11" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem122" zIndex="12" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem123" zIndex="13" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem124" zIndex="14" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem125" zIndex="15" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem126" zIndex="16" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem127" zIndex="17" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem128" zIndex="18" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem129" zIndex="19" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem130" zIndex="20" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem131" zIndex="21" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem132" zIndex="22" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem133" zIndex="23" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem134" zIndex="24" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem135" zIndex="25" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem136" zIndex="26" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem137" zIndex="27" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem138" zIndex="28" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem139" zIndex="29" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem140" zIndex="30" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem141" zIndex="31" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem142" zIndex="32" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem143" zIndex="33" />
+        <Widget xsi:type="widgets.brease.AlarmLineItem" id="AlarmLineItem144" zIndex="34" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.3.8.58 SP?>
+<Package PackageType="PagePackage" xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File" Description="Page description">C_XYJoystick.page</Object>
+    <Object Type="File">C_XYJoystickContent.content</Object>
+  </Objects>
+</Package>

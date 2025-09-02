@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package Version="0.8.5" xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">Framework.var</Object>
+    <Object Type="Package">Libraries</Object>
+    <Object Type="Package">SteuerCPU</Object>
+    <Object Type="Package">TestCPU</Object>
+    <Object Type="Package">externaltools</Object>
+    <Object Type="File" Description="Global data types">Framework.typ</Object>
+  </Objects>
+</Package>

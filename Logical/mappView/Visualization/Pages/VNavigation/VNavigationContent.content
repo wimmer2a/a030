@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VNavigationContent" guid="023db627-a6e5-4c05-8295-6d577563d24b" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Navigation" id="Navigation1" top="10" left="10" width="70" height="530" zIndex="0" navRefId="Navigation" />
+    <Widget xsi:type="widgets.brease.Navigation" id="Navigation2" top="10" left="90" width="70" height="530" zIndex="1" navRefId="Navigation" />
+    <Widget xsi:type="widgets.brease.Navigation" id="Navigation3" top="10" left="170" width="70" height="530" zIndex="2" navRefId="Navigation" />
+    <Widget xsi:type="widgets.brease.Navigation" id="Navigation4" top="10" left="250" width="70" height="530" zIndex="3" navRefId="Navigation" />
+    <Widget xsi:type="widgets.brease.Navigation" id="Navigation5" top="10" left="330" width="70" height="530" zIndex="4" navRefId="Navigation" />
+    <Widget xsi:type="widgets.brease.Navigation" id="Navigation6" top="10" left="410" width="70" height="530" zIndex="5" navRefId="Navigation" />
+    <Widget xsi:type="widgets.brease.Navigation" id="Navigation7" top="10" left="490" width="70" height="530" zIndex="6" navRefId="Navigation" />
+    <Widget xsi:type="widgets.brease.Navigation" id="Navigation8" top="10" left="570" width="70" height="530" zIndex="7" navRefId="Navigation" />
+    <Widget xsi:type="widgets.brease.Navigation" id="Navigation9" top="10" left="650" width="70" height="350" zIndex="8" navRefId="Navigation" />
+    <Widget xsi:type="widgets.brease.Navigation" id="Navigation10" top="10" left="740" width="70" height="350" zIndex="9" navRefId="Navigation" />
+    <Widget xsi:type="widgets.brease.Navigation" id="Navigation11" top="10" left="830" width="70" height="350" zIndex="10" navRefId="Navigation" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>

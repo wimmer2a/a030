@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_SequencerContent" guid="fab93a3d-ee2e-44e6-92db-6ca805be6de8" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.Sequencer" id="Sequencer1" top="7" left="7" width="333" height="532" zIndex="101">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.SequencerEditArea" id="SequencerEditArea1" top="31" left="11" width="282" height="469" zIndex="0" />
+        <Widget xsi:type="widgets.brease.SequencerStepItem" id="SequencerStepItem1" top="71" left="51" width="100" height="80" zIndex="1" />
+        <Widget xsi:type="widgets.brease.SequencerStepItemPopup" id="SequencerStepItemPopup1" top="231" left="51" width="200" height="200" zIndex="2" text="SequencerStepItemPopup1">
+          <Widgets />
+        </Widget>
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Sequencer" id="Sequencer2" top="20" left="680" width="221" height="260" zIndex="102">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.SequencerMonitor" id="SequencerMonitor1" top="58" left="18" width="180" height="160" zIndex="0" />
+        <Widget xsi:type="widgets.brease.SequencerStepItem" id="SequencerStepItem2" top="98" left="38" width="100" height="80" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Sequencer" id="Sequencer3" top="20" left="380" width="280" height="500" zIndex="103">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.SequencerStepItemParameterForm" id="SequencerStepItemParameterForm1" top="338" left="18" width="250" height="150" zIndex="0" />
+        <Widget xsi:type="widgets.brease.SequencerEditArea" id="SequencerEditArea2" top="18" left="38" width="202" height="300" zIndex="1" />
+        <Widget xsi:type="widgets.brease.SequencerStepItem" id="SequencerStepItem3" top="78" left="78" width="100" height="80" zIndex="2" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

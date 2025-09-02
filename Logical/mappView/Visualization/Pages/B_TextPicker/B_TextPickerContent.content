@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_TextPickerContent" guid="2b111866-db28-4221-bf3f-a1fd3fa2f49b" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker1" top="7" left="7" width="98" height="70" zIndex="101" dataProvider="[]" ellipsis="true" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker2" top="84" left="7" width="98" height="70" zIndex="102" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker3" top="161" left="7" width="98" height="70" zIndex="103" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker4" top="238" left="7" width="98" height="70" zIndex="104" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker5" top="315" left="7" width="98" height="70" zIndex="105" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker6" top="392" left="7" width="98" height="70" zIndex="106" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker7" top="469" left="7" width="98" height="70" zIndex="107" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker8" top="7" left="112" width="98" height="70" zIndex="108" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker9" top="84" left="112" width="98" height="70" zIndex="109" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker10" top="161" left="112" width="98" height="70" zIndex="110" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker11" top="238" left="112" width="98" height="70" zIndex="111" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker12" top="315" left="112" width="98" height="70" zIndex="112" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker13" top="392" left="112" width="98" height="70" zIndex="113" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker14" top="469" left="112" width="98" height="70" zIndex="114" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker15" top="7" left="217" width="98" height="70" zIndex="115" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker16" top="84" left="217" width="98" height="70" zIndex="116" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker17" top="161" left="217" width="98" height="70" zIndex="117" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker18" top="238" left="217" width="98" height="70" zIndex="118" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker19" top="315" left="217" width="98" height="70" zIndex="119" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker20" top="392" left="217" width="98" height="70" zIndex="120" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker21" top="469" left="217" width="98" height="70" zIndex="121" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker22" top="7" left="322" width="98" height="70" zIndex="122" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker23" top="84" left="322" width="98" height="70" zIndex="123" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker24" top="161" left="322" width="98" height="70" zIndex="124" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker25" top="238" left="322" width="98" height="70" zIndex="125" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker26" top="315" left="322" width="98" height="70" zIndex="126" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker27" top="392" left="322" width="98" height="70" zIndex="127" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker28" top="469" left="322" width="98" height="70" zIndex="128" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker29" top="7" left="427" width="98" height="70" zIndex="129" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker30" top="84" left="427" width="98" height="70" zIndex="130" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker31" top="161" left="427" width="98" height="70" zIndex="131" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker32" top="238" left="427" width="98" height="70" zIndex="132" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker33" top="315" left="427" width="98" height="70" zIndex="133" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker34" top="392" left="427" width="98" height="70" zIndex="134" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker35" top="469" left="427" width="98" height="70" zIndex="135" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker36" top="7" left="532" width="98" height="70" zIndex="136" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker37" top="84" left="532" width="98" height="70" zIndex="137" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker38" top="161" left="532" width="98" height="70" zIndex="138" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker39" top="238" left="532" width="98" height="70" zIndex="139" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker40" top="315" left="532" width="98" height="70" zIndex="140" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker41" top="392" left="532" width="98" height="70" zIndex="141" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker42" top="469" left="532" width="98" height="70" zIndex="142" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker43" top="7" left="637" width="98" height="70" zIndex="143" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker44" top="84" left="637" width="98" height="70" zIndex="144" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker45" top="161" left="637" width="98" height="70" zIndex="145" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker46" top="238" left="637" width="98" height="70" zIndex="146" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker47" top="7" left="742" width="168" height="70" zIndex="147" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker48" top="84" left="742" width="168" height="70" zIndex="148" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker49" top="161" left="742" width="168" height="70" zIndex="149" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker50" top="238" left="742" width="168" height="70" zIndex="150" dataProvider="[]" ellipsis="true" itemHeight="15px" multiLine="true" wordWrap="true" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker51" top="315" left="637" width="98" height="56" zIndex="151" dataProvider="[]" itemHeight="10px" fontSize="8px" markerHeight="1px" />
+    <Widget xsi:type="widgets.brease.TextPicker" id="TextPicker52" top="315" left="742" width="168" height="56" zIndex="152" dataProvider="[]" ellipsis="true" itemHeight="10px" multiLine="true" wordWrap="true" fontSize="8px" markerHeight="1px" />
+  </Widgets>
+</Content>

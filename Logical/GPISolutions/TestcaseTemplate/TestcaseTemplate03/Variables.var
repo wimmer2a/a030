@@ -1,0 +1,9 @@
+VAR
+	Description : {REDUND_UNREPLICABLE} STRING[160];
+	DTGetTime_0 : DTGetTime;
+	GPI_SeqRegTestCase_0 : {REDUND_UNREPLICABLE} GPI_SeqRegTestCase;
+	Status : UINT;
+	Step : {REDUND_UNREPLICABLE} Step_typ;
+	TestControl : {REDUND_UNREPLICABLE} TestSeqTestCase_typ;
+	TmpValue : STRING[15];
+END_VAR

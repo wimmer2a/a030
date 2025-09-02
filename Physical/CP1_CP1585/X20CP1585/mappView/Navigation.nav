@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ndef:Navigation id="Navigation" xmlns:ndef="http://www.br-automation.com/iat2015/navigationDefinition/v2">
+  <NavigationPaths>
+		
+	<NavigationPath refId="StressPage">
+			<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>
+	
+	<NavigationPath refId="PdfPageSmall">
+			<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>
+
+	<NavigationPath refId="PdfPageSmallNative">
+			<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>		
+			
+	<NavigationPath refId="PdfPageBig">
+			<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>
+		
+	<NavigationPath refId="VButton">
+		<Destination refId="MainPage" 					index="0" />
+	</NavigationPath>
+		
+	<NavigationPath refId="VCheckBox">
+			<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>
+
+	<NavigationPath refId="VDateTimeInput">
+			<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>		
+			
+	<NavigationPath refId="VDateTimeOutput">
+			<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>
+		
+	<NavigationPath refId="VEllipse">
+		<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>
+		
+	<NavigationPath refId="VImage">
+		<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>		
+			
+	<NavigationPath refId="VImageList">
+		<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>			
+			
+	<NavigationPath refId="VLabel">
+		<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>			
+			
+	<NavigationPath refId="VLanguageSelector">
+		<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>			
+			
+	<NavigationPath refId="VLine">
+		<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>			
+			
+	<NavigationPath refId="VLogin">
+		<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>		
+			
+	<NavigationPath refId="VLoginButton">
+		<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>			
+			
+	<NavigationPath refId="VLoginInfo">
+		<Destination refId="MainPage" 				index="0" />
+	</NavigationPath>			
+			
+	<NavigationPath refId="VLogoutButton">
+			<Destination refId="MainPage" 				index="0" />
+		</NavigationPath>			
+			
+	<NavigationPath refId="VMeasurementSystem">
+			<Destination refId="MainPage" 				index="0" />
+		</NavigationPath>			
+			
+	<NavigationPath refId="VMomentaryPushButton">
+			<Destination refId="MainPage" 				index="0" />
+		</NavigationPath>			
+			
+	<NavigationPath refId="VNavigation">
+			<Destination refId="MainPage" 				index="0" />
+			
+		</NavigationPath>			
+			
+	<NavigationPath refId="VNavigationBar">
+			<Destination refId="MainPage" 				index="0" />
+		</NavigationPath>						
+			
+	<NavigationPath refId="VNumericInput">
+			<Destination refId="MainPage" 				index="0" />
+		</NavigationPath>			
+			
+			
+	<NavigationPath refId="VNumericOutput">
+			<Destination refId="MainPage" 				index="0" />
+		</NavigationPath>			
+			
+			
+	<NavigationPath refId="VProgressBar">
+			<Destination refId="MainPage" 				index="0" />
+		</NavigationPath>			
+			
+	<NavigationPath refId="VPushButton">
+			<Destination refId="MainPage" 				index="0" />
+		</NavigationPath>			
+			
+	<NavigationPath refId="VRectangle">
+			<Destination refId="MainPage" 				index="0" />
+		</NavigationPath>		
+			
+	<NavigationPath refId="VTextInput">
+			<Destination refId="MainPage" 				index="0" />
+		</NavigationPath>			
+			
+	<NavigationPath refId="VTextOutput">
+			<Destination refId="MainPage" 				index="0" />
+		</NavigationPath>	
+		
+		<NavigationPath refId="VToggleButton">
+			<Destination refId="MainPage" 				index="0" />
+		</NavigationPath>	
+  </NavigationPaths>
+</ndef:Navigation>

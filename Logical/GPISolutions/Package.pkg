@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.2.9.65 SP?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="Package">TestcaseTemplate</Object>
+    <Object Type="Package" Description="Performance Test von mappView Konfigurationen">mpvPerfTest</Object>
+    <Object Type="Package">Dokumentation</Object>
+    <Object Type="Package">CPULoad</Object>
+  </Objects>
+</Package>

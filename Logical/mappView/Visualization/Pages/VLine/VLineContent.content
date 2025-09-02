@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VLineContent" guid="02bd2e74-6a9f-4bca-a42b-ec426fed329b" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Line" id="Line1" zIndex="0" x1="40" x2="880" y1="140" y2="140" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line2" zIndex="1" x1="40" x2="460" y1="160" y2="160" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line3" zIndex="2" x1="480" x2="880" y1="160" y2="160" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line4" zIndex="3" x1="40" x2="280" y1="180" y2="180" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line5" zIndex="4" x1="300" x2="580" y1="180" y2="180" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line6" zIndex="5" x1="600" x2="880" y1="180" y2="180" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line7" zIndex="6" x1="904" x2="900" y1="364" y2="20" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line9" zIndex="7" x1="20" x2="20" y1="20" y2="400" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line10" zIndex="8" x1="20" x2="20" y1="420" y2="540" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line11" zIndex="9" x1="40" x2="40" y1="240" y2="540" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line12" zIndex="10" x1="60" x2="60" y1="240" y2="540" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line13" zIndex="11" x1="100" x2="100" y1="240" y2="540" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line14" zIndex="12" x1="80" x2="80" y1="420" y2="540" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line15" zIndex="13" x1="80" x2="80" y1="240" y2="400" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line16" zIndex="14" x1="120" x2="120" y1="240" y2="540" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line17" zIndex="15" x1="140" x2="140" y1="240" y2="400" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line18" zIndex="16" x1="140" x2="140" y1="420" y2="540" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line19" zIndex="17" x1="40" x2="880" y1="200" y2="200" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line20" zIndex="18" x1="160" x2="580" y1="260" y2="260" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line21" zIndex="19" x1="160" x2="580" y1="240" y2="240" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line22" zIndex="20" x1="160" x2="580" y1="360" y2="360" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line23" zIndex="21" x1="160" x2="580" y1="280" y2="280" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line24" zIndex="22" x1="160" x2="580" y1="320" y2="320" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line25" zIndex="23" x1="160" x2="580" y1="300" y2="300" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line26" zIndex="24" x1="160" x2="580" y1="380" y2="380" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line27" zIndex="25" x1="160" x2="580" y1="340" y2="340" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line28" zIndex="26" x1="160" x2="580" y1="460" y2="460" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line29" zIndex="27" x1="160" x2="580" y1="440" y2="440" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line31" zIndex="28" x1="160" x2="580" y1="480" y2="480" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line32" zIndex="29" x1="160" x2="580" y1="520" y2="520" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line33" zIndex="30" x1="160" x2="580" y1="500" y2="500" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line36" zIndex="31" x1="600" x2="600" y1="240" y2="540" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line37" zIndex="32" x1="620" x2="620" y1="240" y2="540" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line38" zIndex="33" x1="740" x2="740" y1="240" y2="360" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line39" zIndex="34" x1="760" x2="760" y1="240" y2="360" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line40" zIndex="35" x1="700" x2="700" y1="240" y2="360" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line41" zIndex="36" x1="720" x2="720" y1="240" y2="360" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line42" zIndex="37" x1="680" x2="680" y1="240" y2="540" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line43" zIndex="38" x1="880" x2="40" y1="220" y2="220" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line44" zIndex="39" x1="640" x2="640" y1="240" y2="540" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line45" zIndex="40" x1="660" x2="660" y1="240" y2="540" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line46" zIndex="41" x1="880" x2="40" y1="120" y2="120" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line47" zIndex="42" x1="40" x2="880" y1="20" y2="20" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line48" zIndex="43" x1="40" x2="460" y1="40" y2="40" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line49" zIndex="44" x1="480" x2="880" y1="40" y2="40" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line50" zIndex="45" x1="40" x2="280" y1="60" y2="60" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line51" zIndex="46" x1="300" x2="580" y1="60" y2="60" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line52" zIndex="47" x1="600" x2="880" y1="60" y2="60" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line53" zIndex="48" x1="40" x2="880" y1="80" y2="80" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line54" zIndex="49" x1="880" x2="40" y1="100" y2="100" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line8" zIndex="50" x1="160" x2="300" y1="400" y2="400" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line55" zIndex="51" x1="160" x2="300" y1="420" y2="420" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line56" zIndex="52" x1="320" x2="420" y1="400" y2="400" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line57" zIndex="53" x1="320" x2="420" y1="420" y2="420" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line58" zIndex="54" x1="440" x2="580" y1="400" y2="400" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line59" zIndex="55" x1="440" x2="580" y1="420" y2="420" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line60" zIndex="56" x1="880" x2="880" y1="240" y2="360" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line61" zIndex="57" x1="860" x2="860" y1="240" y2="360" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line62" zIndex="58" x1="840" x2="840" y1="240" y2="360" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line63" zIndex="59" x1="820" x2="820" y1="240" y2="360" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line64" zIndex="60" x1="800" x2="800" y1="240" y2="360" lineColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line65" zIndex="61" x1="780" x2="780" y1="240" y2="360" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Line" id="Line34" zIndex="62" x1="160" x2="580" y1="540" y2="540" lineColor="rgba(192, 0, 192, 1)" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>

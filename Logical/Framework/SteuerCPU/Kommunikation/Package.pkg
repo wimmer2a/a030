@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.2.5.342?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="Program" Language="ANSIC" Description="CPU Status ermitteln">CpuState</Object>
+    <Object Type="Program" Language="ANSIC" Description="Kommandos vom Client zum Master">CmdToMaster</Object>
+    <Object Type="Program" Language="ANSIC" Description="Kommandos vom Master zum Client">CmdToClient</Object>
+  </Objects>
+</Package>

@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VRectangleContent" guid="eaac90cf-a439-4e19-b69a-d57f610bf923" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="10" left="10" width="120" height="60" zIndex="0" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle2" top="80" left="10" width="120" height="60" zIndex="1" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle3" top="150" left="10" width="120" height="60" zIndex="2" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle4" top="220" left="10" width="120" height="60" zIndex="3" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle5" top="290" left="10" width="120" height="60" zIndex="4" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle6" top="360" left="10" width="120" height="60" zIndex="5" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle8" top="10" left="140" width="120" height="60" zIndex="6" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle9" top="80" left="140" width="120" height="60" zIndex="7" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle10" top="150" left="140" width="120" height="60" zIndex="8" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle11" top="220" left="140" width="120" height="60" zIndex="9" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle12" top="290" left="140" width="120" height="60" zIndex="10" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle13" top="360" left="140" width="120" height="60" zIndex="11" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle15" top="10" left="270" width="120" height="60" zIndex="12" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle16" top="80" left="270" width="120" height="60" zIndex="13" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle17" top="150" left="270" width="120" height="60" zIndex="14" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle18" top="220" left="270" width="120" height="60" zIndex="15" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle19" top="290" left="270" width="120" height="60" zIndex="16" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle20" top="360" left="270" width="120" height="60" zIndex="17" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle22" top="10" left="400" width="120" height="60" zIndex="18" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle23" top="80" left="400" width="120" height="60" zIndex="19" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle24" top="150" left="400" width="120" height="60" zIndex="20" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle25" top="220" left="400" width="120" height="60" zIndex="21" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle26" top="290" left="400" width="120" height="60" zIndex="22" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle27" top="360" left="400" width="120" height="60" zIndex="23" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle29" top="10" left="530" width="120" height="60" zIndex="24" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle30" top="80" left="530" width="120" height="60" zIndex="25" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle31" top="150" left="530" width="120" height="60" zIndex="26" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle32" top="220" left="530" width="120" height="60" zIndex="27" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle7" top="430" left="10" width="120" height="60" zIndex="28" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle14" top="430" left="140" width="120" height="60" zIndex="29" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle21" top="430" left="270" width="120" height="60" zIndex="30" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle28" top="430" left="400" width="120" height="60" zIndex="31" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle33" top="290" left="530" width="120" height="60" zIndex="32" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle34" top="360" left="530" width="120" height="60" zIndex="33" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle35" top="430" left="530" width="120" height="60" zIndex="34" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle36" top="10" left="660" width="120" height="60" zIndex="35" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle37" top="80" left="660" width="120" height="60" zIndex="36" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle38" top="150" left="660" width="120" height="60" zIndex="37" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle39" top="220" left="660" width="120" height="60" zIndex="38" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle40" top="290" left="660" width="120" height="60" zIndex="39" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle41" top="10" left="790" width="120" height="60" zIndex="40" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle42" top="80" left="790" width="120" height="60" zIndex="41" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle43" top="150" left="790" width="120" height="60" zIndex="42" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle44" top="220" left="790" width="120" height="60" zIndex="43" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle45" top="290" left="790" width="120" height="60" zIndex="44" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle46" top="500" left="10" width="120" height="40" zIndex="45" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle47" top="500" left="140" width="120" height="40" zIndex="46" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle48" top="500" left="270" width="120" height="40" zIndex="47" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle49" top="500" left="400" width="120" height="40" zIndex="48" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle50" top="500" left="530" width="120" height="40" zIndex="49" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle53" top="360" left="660" width="20" height="60" zIndex="50" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle54" top="440" left="660" width="20" height="60" zIndex="51" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle55" top="510" left="660" width="20" height="30" zIndex="52" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="98" backColor="rgba(0, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>

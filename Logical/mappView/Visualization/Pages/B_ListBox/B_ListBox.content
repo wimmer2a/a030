@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_ListBoxContent" guid="e4a0961b-2735-4f0a-847d-bcb943abae23" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox1" top="30" left="20" width="170" height="60" zIndex="101" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox2" top="100" left="20" width="170" height="60" zIndex="102" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox3" top="170" left="20" width="170" height="60" zIndex="103" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox4" top="240" left="20" width="170" height="60" zIndex="104" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox5" top="310" left="20" width="170" height="60" zIndex="105" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox11" top="380" left="20" width="170" height="60" zIndex="106" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox6" top="450" left="20" width="170" height="60" zIndex="107" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox7" top="30" left="200" width="170" height="60" zIndex="108" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox8" top="100" left="200" width="170" height="60" zIndex="109" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox9" top="170" left="200" width="170" height="60" zIndex="110" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox10" top="240" left="200" width="170" height="60" zIndex="111" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox12" top="310" left="200" width="170" height="60" zIndex="112" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox13" top="380" left="200" width="170" height="60" zIndex="113" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox14" top="450" left="200" width="170" height="60" zIndex="114" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox15" top="30" left="380" width="170" height="60" zIndex="115" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox16" top="100" left="380" width="170" height="60" zIndex="116" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox17" top="170" left="380" width="170" height="60" zIndex="117" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox18" top="240" left="380" width="170" height="60" zIndex="118" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox19" top="310" left="380" width="170" height="60" zIndex="119" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox20" top="380" left="380" width="170" height="60" zIndex="120" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox21" top="450" left="380" width="170" height="60" zIndex="121" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox22" top="30" left="560" width="170" height="60" zIndex="122" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox23" top="100" left="560" width="170" height="60" zIndex="123" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox24" top="170" left="560" width="170" height="60" zIndex="124" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox25" top="240" left="560" width="170" height="60" zIndex="125" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox26" top="310" left="560" width="170" height="60" zIndex="126" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox27" top="380" left="560" width="130" height="60" zIndex="127" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox28" top="450" left="560" width="130" height="60" zIndex="128" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox29" top="30" left="740" width="170" height="60" zIndex="129" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox30" top="100" left="740" width="170" height="60" zIndex="130" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox31" top="170" left="740" width="170" height="60" zIndex="131" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox32" top="240" left="740" width="170" height="60" zIndex="132" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.ListBox" id="ListBox33" top="310" left="740" width="170" height="60" zIndex="133" dataProvider="[]" />
+  </Widgets>
+</Content>

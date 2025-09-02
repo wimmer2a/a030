@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<BR.AS.HardwareTopology Version="0.0.0.1">
+  <TimeStamps>
+    <TimeStamp LogicalPath="CP9_PPC50.Hardware.hw" LastWriteTime="10/06/2020 12:56:30" />
+  </TimeStamps>
+  <Modules>
+    <Module Name="X20BB80" Type="X20BB80" X="284" Y="100" />
+    <Module Name="X20cBM11" Type="X20cBM11" X="322" Y="100" />
+    <Module Name="X20cAT4222" Type="X20cAT4222" X="322" Y="100" />
+    <Module Name="X20TB12a" Type="X20TB12" X="322" Y="127" />
+    <Module Name="X20BM11" Type="X20BM11" X="335" Y="100" />
+    <Module Name="X20AT4222" Type="X20AT4222" X="335" Y="100" />
+    <Module Name="X20TB12b" Type="X20TB12" X="335" Y="127" />
+    <Module Name="X20BM11a" Type="X20BM11" X="348" Y="100" />
+    <Module Name="X20AT4222a" Type="X20AT4222" X="348" Y="100" />
+    <Module Name="X20TB12c" Type="X20TB12" X="348" Y="127" />
+    <Module Name="X20PS9400" Type="X20PS9400" X="309" Y="100" />
+    <Module Name="X20TB12" Type="X20TB12" X="309" Y="127" />
+    <Module Name="X20BC0083" Type="X20BC0083" X="284" Y="100" />
+    <Module Name="4PPC50_0702_13B" Type="4PPC50.0702-13B" X="100" Y="100" />
+  </Modules>
+  <Links>
+    <Link From="4PPC50_0702_13B" To="X20BC0083" FromPort="IF1" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="132.95" Y="202" />
+      <Point X="132.95" Y="202" />
+      <Point X="132.95" Y="207" />
+      <Point X="132.95" Y="215" />
+      <Point X="245" Y="215" />
+      <Point X="245" Y="175" />
+      <Point X="283" Y="175" />
+      <Point X="298" Y="175" />
+      <Point X="298" Y="175" />
+    </Link>
+  </Links>
+  <InfoElements />
+</BR.AS.HardwareTopology>

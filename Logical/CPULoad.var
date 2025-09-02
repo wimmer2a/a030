@@ -1,0 +1,3 @@
+VAR
+	gCPULoad : gCPULoad_typ;
+END_VAR

@@ -1,0 +1,9 @@
+VAR
+	bIoDisabledFromCmd : ARRAY[0..MAX_IDX_TEST_IO] OF BOOL;
+	i : USINT;
+	j : USINT;
+	k : USINT;
+	Step : Step_typ;
+	TON_SwitchOnDelay : TON;
+	x : USINT;
+END_VAR

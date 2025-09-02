@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_TableContent" guid="e05f0b46-1c83-4ce2-bd7e-b04c4b8a83bc" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.Table" id="Table1" top="10" left="10" width="160" height="100" zIndex="101">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem1" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem2" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table2" top="120" left="10" width="160" height="90" zIndex="102">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem3" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem4" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table3" top="220" left="10" width="160" height="90" zIndex="103">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem5" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem6" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table4" top="320" left="10" width="160" height="100" zIndex="104">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem7" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem8" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table5" top="430" left="10" width="160" height="100" zIndex="105">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem9" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem10" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table6" top="10" left="200" width="160" height="100" zIndex="106">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem11" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem12" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table7" top="120" left="200" width="160" height="90" zIndex="107">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem13" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem14" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table8" top="220" left="200" width="160" height="90" zIndex="108">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem15" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem16" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table9" top="320" left="200" width="160" height="100" zIndex="109">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem17" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem18" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table10" top="430" left="200" width="160" height="100" zIndex="110">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem19" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem20" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table11" top="10" left="390" width="160" height="100" zIndex="111">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem21" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem22" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table12" top="120" left="390" width="160" height="90" zIndex="112">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem23" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem24" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table13" top="220" left="390" width="160" height="90" zIndex="113">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem25" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem26" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table14" top="320" left="390" width="160" height="100" zIndex="114">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem27" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem28" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table15" top="430" left="390" width="160" height="100" zIndex="115">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem29" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem30" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table16" top="10" left="580" width="160" height="110" zIndex="116">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem31" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem32" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table17" top="130" left="580" width="160" height="110" zIndex="117">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem33" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem34" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table18" top="260" left="580" width="160" height="110" zIndex="118">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem35" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem36" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table19" top="10" left="760" width="160" height="110" zIndex="119">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem37" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem38" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table20" top="130" left="760" width="160" height="110" zIndex="120">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem39" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem40" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Table" id="Table21" top="260" left="760" width="160" height="110" zIndex="121">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem41" zIndex="0" columnWidth="80" text="Output" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem42" zIndex="1" columnWidth="60" text="Prozent" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

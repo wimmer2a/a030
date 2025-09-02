@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=6.0.2.177 FileVersion="4.9"?>
+<Hardware xmlns="http://br-automation.co.at/AS/Hardware">
+  <Module Name="5AC901.IPLK-00" Type="5AC901.IPLK-00" Version="2.0.0.0">
+    <Connection Connector="SS" TargetModule="5PC910.SX01-00" TargetConnector="SS2" />
+    <Connector Name="IF1">
+      <Parameter ID="DNAConfiguration" Value="manual" />
+    </Connector>
+  </Module>
+  <Module Name="5PC900_TS17_02" Type="5PC900.TS17-02" Version="2.1.0.0">
+    <Connection Connector="SY" TargetModule="5PC910.SX01-00" TargetConnector="SY1" />
+    <Parameter ID="ConfigurationID" Value="MappView_PerfTest_APC910" />
+    <Parameter ID="UserPartitionSize" Value="30" />
+    <Parameter ID="VolatileGlobalPvSize" Value="255000" />
+    <Parameter ID="Cyclic1Duration" Value="1000" />
+    <Parameter ID="Cyclic1Tolerance" Value="1000" />
+    <Parameter ID="Cyclic2Duration" Value="2000" />
+    <Parameter ID="Cyclic2Tolerance" Value="4000" />
+    <Parameter ID="Cyclic3Duration" Value="10000" />
+    <Parameter ID="Cyclic3Tolerance" Value="20000" />
+    <Group ID="FileDevice1" />
+    <Parameter ID="FileDeviceName1" Value="USER" />
+    <Parameter ID="FileDevicePath1" Value="C:\Sim" />
+    <Group ID="FileDevice2" />
+    <Parameter ID="FileDeviceName2" Value="LOG" />
+    <Parameter ID="FileDevicePath2" Value="C:\" />
+    <Group ID="FileDevice3" />
+    <Parameter ID="FileDeviceName3" Value="CF" />
+    <Parameter ID="FileDevicePath3" Value="C:\" />
+    <Group ID="FileDevice4" />
+    <Parameter ID="FileDeviceName4" Value="CF" />
+    <Parameter ID="FileDevicePath4" Value="C:\Audit" />
+    <Parameter ID="TimeZone" Value="140" />
+    <Parameter ID="ActivateDaylightSavingTime" Value="1" />
+    <Parameter ID="ActivateSntp" Value="1" />
+    <Parameter ID="SntpcServAddr1" Value="10.0.30.1" />
+    <Parameter ID="EthernetHostName" Value="mpv-perftest-apc910" />
+    <Parameter ID="EthernetDefaultGateway" Value="172.19.30.1" />
+    <Parameter ID="ActivateFtpServer" Value="1" />
+    <Group ID="FtpUser1" />
+    <Parameter ID="FtpUsername1" Value="hallo" />
+    <Parameter ID="FtpUserPassword1" Value="IlyED3Ftg5OYsReqbn/RmyOWCIi8Im3kUzr0RD00Nbs=" />
+    <Parameter ID="FtpUserSalt1" Value="u+NTU5hY" />
+    <Parameter ID="FTPAccessRight1" Value="0" />
+    <Parameter ID="FTPdevice1" Value="ALL" />
+    <Group ID="FtpUser2" />
+    <Parameter ID="FtpUsername2" Value="Lokaler" />
+    <Parameter ID="FtpUserPassword2" Value="AhLkAkV7QKczr0jp5sc/4E49kHTKvvrcHBXG8VMAWZw=" />
+    <Parameter ID="FtpUserSalt2" Value="ENB021Qy" />
+    <Parameter ID="FTPAccessRight2" Value="0" />
+    <Parameter ID="FTPdevice2" Value="ALL" />
+    <Parameter ID="ActivateWebServer" Value="1" />
+    <Parameter ID="ActivateSdm" Value="1" />
+  </Module>
+  <Module Name="5PC910.SX01-00" Type="5PC910.SX01-00" Version="2.1.2.0">
+    <Connector Name="IF1">
+      <Parameter ID="AssignedOperatingSystem" Value="ARemb" />
+    </Connector>
+    <Connector Name="IF3">
+      <Parameter ID="ActivateDevice" Value="1" />
+      <Parameter ID="HostName" Value="mpv-perftest-apc910" />
+      <Parameter ID="Mode" Value="Manual" />
+      <Parameter ID="InternetAddress" Value="172.19.30.21" />
+      <Parameter ID="SubnetMask" Value="255.255.255.0" />
+      <Parameter ID="ActivateSnmp" Value="2" />
+    </Connector>
+    <Connector Name="IF4">
+      <Parameter ID="AssignedOperatingSystem" Value="ARemb" />
+      <Parameter ID="ActivateDevice" Value="1" />
+      <Parameter ID="HostName" Value="mpv-perftest-apc910" />
+    </Connector>
+    <Connector Name="IF5">
+      <Parameter ID="AssignedOperatingSystem" Value="ARemb" />
+    </Connector>
+    <Connector Name="IF6">
+      <Parameter ID="AssignedOperatingSystem" Value="ARemb" />
+    </Connector>
+    <Connector Name="IF7">
+      <Parameter ID="AssignedOperatingSystem" Value="ARemb" />
+    </Connector>
+    <Connector Name="IF8">
+      <Parameter ID="AssignedOperatingSystem" Value="ARemb" />
+    </Connector>
+    <Connector Name="IF9">
+      <Parameter ID="AssignedOperatingSystem" Value="ARemb" />
+    </Connector>
+  </Module>
+  <Module Name="X20AT4222" Type="X20AT4222" Version="1.6.2.0">
+    <Connection Connector="SS1" TargetModule="X20TB12" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="InputFilter" Value="1ms" />
+    <Parameter ID="SensorType01" Value="0.05 Ohm to 2250.0 Ohm" />
+    <Parameter ID="SensorType02" Value="0.05 Ohm to 2250.0 Ohm" />
+    <Parameter ID="SensorType03" Value="0.05 Ohm to 2250.0 Ohm" />
+    <Parameter ID="SensorType04" Value="0.05 Ohm to 2250.0 Ohm" />
+  </Module>
+  <Module Name="X20BB80a" Type="X20BB80" Version="1.1.0.0">
+    <Connector Name="IF1">
+      <Parameter ID="CycleTime" Value="500" />
+    </Connector>
+  </Module>
+  <Module Name="X20BC0083a" Type="X20BC0083" Version="2.16.1.0" NodeNumber="17">
+    <Connection Connector="PLK1" TargetModule="5AC901.IPLK-00" TargetConnector="IF1">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="SL" TargetModule="X20BB80a" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20BM11" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20PS9400a" Type="X20PS9400" Version="1.8.1.0">
+    <Connection Connector="SS1" TargetModule="X20TB12e" TargetConnector="SS" />
+    <Connection Connector="PS" TargetModule="X20BB80a" TargetConnector="PS1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20TB12" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12c" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12e" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20cAT4222" Type="X20cAT4222" Version="1.6.1.0">
+    <Connection Connector="SS1" TargetModule="X20TB12c" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="InputFilter" Value="1ms" />
+    <Parameter ID="SensorType01" Value="0.05 Ohm to 2250.0 Ohm" />
+    <Parameter ID="SensorType02" Value="0.05 Ohm to 2250.0 Ohm" />
+    <Parameter ID="SensorType03" Value="0.05 Ohm to 2250.0 Ohm" />
+    <Parameter ID="SensorType04" Value="0.05 Ohm to 2250.0 Ohm" />
+  </Module>
+  <Module Name="X20cBM11" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BB80a" TargetConnector="IF1" />
+  </Module>
+</Hardware>

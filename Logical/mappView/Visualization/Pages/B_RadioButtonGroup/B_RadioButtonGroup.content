@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_RadioButtonGroupContent" guid="369d8979-7ce2-43e1-b43a-744f0e138f7b" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup1" top="20" left="20" width="150" height="170" zIndex="101">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton1" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton1" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton2" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton2" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton3" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton3" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton4" top="130" left="10" width="130" height="30" zIndex="3" text="RadioButton4" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup2" top="210" left="20" width="150" height="170" zIndex="102">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton5" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton5" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton6" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton6" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton7" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton7" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton8" top="130" left="10" width="130" height="30" zIndex="3" text="RadioButton8" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup3" top="400" left="20" width="150" height="130" zIndex="103">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton9" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton9" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton10" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton10" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton11" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton11" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup4" top="20" left="200" width="150" height="170" zIndex="104">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton12" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton12" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton13" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton13" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton14" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton14" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton15" top="130" left="10" width="130" height="30" zIndex="3" text="RadioButton15" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup5" top="210" left="200" width="150" height="170" zIndex="105">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton16" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton16" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton17" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton17" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton18" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton18" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton19" top="130" left="10" width="130" height="30" zIndex="3" text="RadioButton19" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup6" top="400" left="200" width="150" height="130" zIndex="106">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton20" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton20" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton21" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton21" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton22" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton22" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup7" top="20" left="380" width="150" height="170" zIndex="107">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton23" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton23" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton24" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton24" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton25" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton25" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton26" top="130" left="10" width="130" height="30" zIndex="3" text="RadioButton26" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup8" top="210" left="380" width="150" height="170" zIndex="108">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton27" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton27" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton28" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton28" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton29" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton29" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton30" top="130" left="10" width="130" height="30" zIndex="3" text="RadioButton30" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup9" top="400" left="380" width="150" height="130" zIndex="109">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton31" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton31" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton32" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton32" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton33" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton33" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup10" top="20" left="560" width="150" height="170" zIndex="110">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton34" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton34" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton35" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton35" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton36" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton36" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton37" top="130" left="10" width="130" height="30" zIndex="3" text="RadioButton37" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup11" top="210" left="560" width="150" height="160" zIndex="111">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton38" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton38" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton39" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton39" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton40" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton40" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton41" top="130" left="10" width="130" height="30" zIndex="3" text="RadioButton41" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup12" top="400" left="560" width="130" height="130" zIndex="112">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton42" top="10" left="0" width="130" height="30" zIndex="0" text="RadioButton42" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton43" top="50" left="0" width="130" height="30" zIndex="1" text="RadioButton43" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton44" top="90" left="0" width="130" height="30" zIndex="2" text="RadioButton44" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup13" top="20" left="740" width="150" height="170" zIndex="113">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton45" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton45" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton46" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton46" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton47" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton47" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton48" top="130" left="10" width="130" height="30" zIndex="3" text="RadioButton48" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.RadioButtonGroup" id="RadioButtonGroup14" top="210" left="740" width="150" height="160" zIndex="114">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton49" top="10" left="10" width="130" height="30" zIndex="0" text="RadioButton49" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton50" top="50" left="10" width="130" height="30" zIndex="1" text="RadioButton50" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton51" top="90" left="10" width="130" height="30" zIndex="2" text="RadioButton51" />
+        <Widget xsi:type="widgets.brease.RadioButton" id="RadioButton52" top="130" left="10" width="130" height="30" zIndex="3" text="RadioButton52" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

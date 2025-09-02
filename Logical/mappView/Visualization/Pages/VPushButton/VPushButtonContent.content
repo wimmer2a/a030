@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VPushButtonContent" guid="fd316174-ebb8-4937-9638-97afd25cd815" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton1" top="20" left="20" width="120" height="40" zIndex="0" text="PushButton1" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton2" top="80" left="20" width="120" height="40" zIndex="1" text="PushButton2" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton3" top="140" left="20" width="120" height="40" zIndex="2" text="PushButton3" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton4" top="200" left="20" width="120" height="40" zIndex="3" text="PushButton4" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton5" top="260" left="20" width="120" height="40" zIndex="4" text="PushButton5" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton6" top="320" left="20" width="120" height="40" zIndex="5" text="PushButton6" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton7" top="380" left="20" width="120" height="40" zIndex="6" text="PushButton7" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton8" top="440" left="20" width="120" height="40" zIndex="7" text="PushButton8" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton10" top="20" left="160" width="120" height="40" zIndex="8" text="PushButton10" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton11" top="80" left="160" width="120" height="40" zIndex="9" text="PushButton11" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton12" top="140" left="160" width="120" height="40" zIndex="10" text="PushButton12" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton13" top="200" left="160" width="120" height="40" zIndex="11" text="PushButton13" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton14" top="260" left="160" width="120" height="40" zIndex="12" text="PushButton14" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton15" top="320" left="160" width="120" height="40" zIndex="13" text="PushButton15" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton16" top="380" left="160" width="120" height="40" zIndex="14" text="PushButton16" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton17" top="440" left="160" width="120" height="40" zIndex="15" text="PushButton17" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton19" top="20" left="320" width="120" height="40" zIndex="16" text="PushButton19" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton20" top="80" left="320" width="120" height="40" zIndex="17" text="PushButton20" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton21" top="140" left="320" width="120" height="40" zIndex="18" text="PushButton21" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton22" top="200" left="320" width="120" height="40" zIndex="19" text="PushButton22" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton23" top="260" left="320" width="120" height="40" zIndex="20" text="PushButton23" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton24" top="320" left="320" width="120" height="40" zIndex="21" text="PushButton24" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton25" top="380" left="320" width="120" height="40" zIndex="22" text="PushButton25" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton28" top="20" left="460" width="120" height="40" zIndex="23" text="PushButton28" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton29" top="80" left="460" width="120" height="40" zIndex="24" text="PushButton29" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton30" top="140" left="460" width="120" height="40" zIndex="25" text="PushButton30" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton31" top="200" left="460" width="120" height="40" zIndex="26" text="PushButton31" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton32" top="260" left="460" width="120" height="40" zIndex="27" text="PushButton32" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton33" top="320" left="460" width="120" height="40" zIndex="28" text="PushButton33" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton34" top="380" left="460" width="120" height="40" zIndex="29" text="PushButton34" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton35" top="440" left="460" width="120" height="40" zIndex="30" text="PushButton35" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton26" top="440" left="320" width="120" height="40" zIndex="31" text="PushButton26" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton27" top="500" left="320" width="120" height="40" zIndex="32" text="PushButton27" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton36" top="500" left="460" width="120" height="40" zIndex="33" text="PushButton36" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton37" top="20" left="620" width="120" height="40" zIndex="34" text="PushButton37" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton38" top="80" left="620" width="120" height="40" zIndex="35" text="PushButton38" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton9" top="500" left="20" width="120" height="40" zIndex="36" text="PushButton9" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton18" top="500" left="160" width="120" height="40" zIndex="37" text="PushButton18" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton39" top="140" left="620" width="120" height="40" zIndex="38" text="PushButton39" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton40" top="200" left="620" width="120" height="40" zIndex="39" text="PushButton40" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton41" top="260" left="620" width="120" height="40" zIndex="40" text="PushButton41" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton42" top="320" left="620" width="120" height="40" zIndex="41" text="PushButton42" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton43" top="380" left="620" width="70" height="40" zIndex="42" text="PushButton43" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton44" top="440" left="620" width="70" height="40" zIndex="43" text="PushButton44" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton45" top="500" left="620" width="70" height="40" zIndex="44" text="PushButton45" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton46" top="20" left="760" width="120" height="40" zIndex="45" text="PushButton46" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton47" top="80" left="760" width="120" height="40" zIndex="46" text="PushButton47" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton48" top="140" left="760" width="120" height="40" zIndex="47" text="PushButton48" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton49" top="200" left="760" width="120" height="40" zIndex="48" text="PushButton49" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton50" top="260" left="760" width="120" height="40" zIndex="49" text="PushButton50" enable="false" />
+    <Widget xsi:type="widgets.brease.PushButton" id="PushButton51" top="320" left="760" width="120" height="40" zIndex="50" text="PushButton51" enable="false" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="99" backColor="rgba(0, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>

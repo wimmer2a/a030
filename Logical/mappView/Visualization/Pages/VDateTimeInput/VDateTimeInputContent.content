@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VDateTimeInputContent" guid="c6024b0c-391f-4751-af95-29024232ad7e" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput1" top="20" left="40" width="250" height="30" zIndex="0" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput2" top="60" left="40" width="250" height="30" zIndex="1" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput3" top="100" left="40" width="250" height="30" zIndex="2" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput4" top="140" left="40" width="250" height="30" zIndex="3" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput5" top="180" left="40" width="250" height="30" zIndex="4" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput6" top="220" left="40" width="250" height="30" zIndex="5" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput7" top="260" left="40" width="250" height="30" zIndex="6" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput8" top="300" left="40" width="250" height="30" zIndex="7" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput9" top="340" left="40" width="250" height="30" zIndex="8" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput10" top="380" left="40" width="250" height="30" zIndex="9" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput11" top="420" left="40" width="250" height="30" zIndex="10" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput12" top="460" left="40" width="250" height="30" zIndex="11" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput13" top="500" left="40" width="250" height="30" zIndex="12" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput15" top="60" left="340" width="250" height="30" zIndex="13" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput16" top="100" left="340" width="250" height="30" zIndex="14" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput17" top="140" left="340" width="250" height="30" zIndex="15" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput18" top="180" left="340" width="250" height="30" zIndex="16" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput19" top="220" left="340" width="250" height="30" zIndex="17" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput20" top="260" left="340" width="250" height="30" zIndex="18" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput21" top="300" left="340" width="250" height="30" zIndex="19" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput22" top="340" left="340" width="250" height="30" zIndex="20" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput23" top="380" left="340" width="250" height="30" zIndex="21" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput24" top="420" left="340" width="250" height="30" zIndex="22" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput25" top="460" left="340" width="250" height="30" zIndex="23" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput26" top="500" left="340" width="250" height="30" zIndex="24" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput27" top="20" left="640" width="250" height="30" zIndex="25" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput29" top="100" left="640" width="250" height="30" zIndex="26" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput30" top="140" left="640" width="250" height="30" zIndex="27" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput31" top="180" left="640" width="250" height="30" zIndex="28" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput32" top="220" left="640" width="250" height="30" zIndex="29" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput33" top="260" left="640" width="250" height="30" zIndex="30" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput34" top="300" left="640" width="250" height="30" zIndex="31" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput35" top="340" left="640" width="250" height="30" zIndex="32" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput14" top="20" left="340" width="250" height="30" zIndex="33" />
+    <Widget xsi:type="widgets.brease.DateTimeInput" id="DateTimeInput28" top="60" left="640" width="250" height="30" zIndex="34" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="99" backColor="rgba(0, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>

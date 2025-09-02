@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="SdmDialog" guid="2a30d75b-bee9-429b-8686-67a65a936162" height="420" width="660" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.WebViewer" id="WebViewer1" top="0" left="0" width="660" height="420" zIndex="0" />
+  </Widgets>
+</Content>

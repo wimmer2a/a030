@@ -1,0 +1,174 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_BarChartThresholdContent" guid="f17b78d3-7d6f-41d5-b706-772ee282c8bc" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart4" top="7" left="7" width="105" height="126" zIndex="101" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem4" zIndex="0" text="BarChartItem4" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold1" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart5" top="140" left="7" width="105" height="126" zIndex="102" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem5" zIndex="0" text="BarChartItem5" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold2" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart6" top="273" left="7" width="105" height="119" zIndex="103" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem6" zIndex="0" text="BarChartItem6" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold3" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart7" top="399" left="7" width="105" height="133" zIndex="104" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem7" zIndex="0" text="BarChartItem7" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold4" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart8" top="7" left="119" width="105" height="126" zIndex="105" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem8" zIndex="0" text="BarChartItem8" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold5" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart9" top="140" left="119" width="105" height="126" zIndex="106" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem9" zIndex="0" text="BarChartItem9" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold6" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart10" top="273" left="119" width="105" height="119" zIndex="107" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem10" zIndex="0" text="BarChartItem10" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold7" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart11" top="399" left="119" width="105" height="133" zIndex="108" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem11" zIndex="0" text="BarChartItem11" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold8" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart12" top="7" left="231" width="105" height="126" zIndex="109" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem12" zIndex="0" text="BarChartItem12" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold9" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart13" top="140" left="231" width="105" height="126" zIndex="110" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem13" zIndex="0" text="BarChartItem13" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold10" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart14" top="273" left="231" width="105" height="119" zIndex="111" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem14" zIndex="0" text="BarChartItem14" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold11" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart15" top="399" left="231" width="105" height="133" zIndex="112" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem15" zIndex="0" text="BarChartItem15" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold12" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart16" top="7" left="343" width="105" height="126" zIndex="113" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem16" zIndex="0" text="BarChartItem16" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold13" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart17" top="140" left="343" width="105" height="126" zIndex="114" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem17" zIndex="0" text="BarChartItem17" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold14" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart18" top="273" left="343" width="105" height="119" zIndex="115" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem18" zIndex="0" text="BarChartItem18" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold15" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart19" top="399" left="343" width="105" height="133" zIndex="116" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem19" zIndex="0" text="BarChartItem19" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold16" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart20" top="7" left="455" width="105" height="126" zIndex="117" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem20" zIndex="0" text="BarChartItem20" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold17" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart21" top="140" left="455" width="105" height="126" zIndex="118" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem21" zIndex="0" text="BarChartItem21" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold18" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart22" top="273" left="455" width="105" height="119" zIndex="119" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem22" zIndex="0" text="BarChartItem22" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold19" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart23" top="399" left="455" width="105" height="133" zIndex="120" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem23" zIndex="0" text="BarChartItem23" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold20" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart24" top="7" left="574" width="105" height="126" zIndex="121" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem24" zIndex="0" text="BarChartItem24" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold21" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart25" top="140" left="574" width="105" height="126" zIndex="122" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem25" zIndex="0" text="BarChartItem25" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold22" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart26" top="273" left="574" width="105" height="119" zIndex="123" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem26" zIndex="0" text="BarChartItem26" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold23" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart27" top="399" left="574" width="105" height="133" zIndex="124" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem27" zIndex="0" text="BarChartItem27" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold24" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart28" top="7" left="693" width="105" height="126" zIndex="125" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem28" zIndex="0" text="BarChartItem28" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold25" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart29" top="140" left="693" width="105" height="126" zIndex="126" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem29" zIndex="0" text="BarChartItem29" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold26" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart30" top="7" left="812" width="105" height="126" zIndex="127" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem30" zIndex="0" text="BarChartItem30" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold27" zIndex="1" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.BarChart" id="BarChart31" top="140" left="812" width="105" height="126" zIndex="128" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.BarChartItem" id="BarChartItem31" zIndex="0" text="BarChartItem31" fontSize="8px" />
+        <Widget xsi:type="widgets.brease.BarChartThreshold" id="BarChartThreshold28" zIndex="1" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

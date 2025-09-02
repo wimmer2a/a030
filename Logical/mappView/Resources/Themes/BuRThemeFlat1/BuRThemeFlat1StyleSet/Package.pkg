@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package SubType="StylesSetPackage" PackageType="StylesSetPackage" xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File" Description="Styles Set">BuRThemeFlat1StyleSet.stylesset</Object>
+    <Object Type="File" TransferedForTargetSourceCompare="true">Default1.styles</Object>
+    <Object Type="File" TransferedForTargetSourceCompare="true">System1.styles</Object>
+    <Object Type="File" TransferedForTargetSourceCompare="true">Buttons1.styles</Object>
+    <Object Type="File" TransferedForTargetSourceCompare="true">Common1.styles</Object>
+    <Object Type="File" TransferedForTargetSourceCompare="true">Container1.styles</Object>
+    <Object Type="File" TransferedForTargetSourceCompare="true">Numeric1.styles</Object>
+    <Object Type="File" TransferedForTargetSourceCompare="true">LabelTexts1.styles</Object>
+    <Object Type="File" TransferedForTargetSourceCompare="true">Graphic1.styles</Object>
+    <Object Type="File" TransferedForTargetSourceCompare="true">Charts1.styles</Object>
+    <Object Type="File" TransferedForTargetSourceCompare="true">Sequencer1.styles</Object>
+    <Object Type="File" TransferedForTargetSourceCompare="true">Lists1.styles</Object>
+  </Objects>
+</Package>

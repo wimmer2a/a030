@@ -1,0 +1,3 @@
+VAR
+	gmpvPerfTest : gmpvPerfTest_typ;
+END_VAR

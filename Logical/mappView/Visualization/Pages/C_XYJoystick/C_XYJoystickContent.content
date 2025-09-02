@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_XYJoystickContent" guid="16a49b62-dce3-4617-9d8d-6753b3fc84cd" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick1" top="7" left="7" width="140" height="119" zIndex="101" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick2" top="140" left="7" width="140" height="119" zIndex="102" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick3" top="273" left="7" width="140" height="126" zIndex="103" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick4" top="413" left="7" width="140" height="133" zIndex="104" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick5" top="7" left="154" width="140" height="119" zIndex="105" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick6" top="140" left="154" width="140" height="119" zIndex="106" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick7" top="273" left="154" width="140" height="126" zIndex="107" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick8" top="413" left="154" width="140" height="133" zIndex="108" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick9" top="7" left="301" width="140" height="119" zIndex="109" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick10" top="140" left="301" width="140" height="119" zIndex="110" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick11" top="273" left="301" width="140" height="126" zIndex="111" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick12" top="413" left="301" width="140" height="133" zIndex="112" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick13" top="7" left="448" width="140" height="119" zIndex="113" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick14" top="140" left="448" width="140" height="119" zIndex="114" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick15" top="273" left="448" width="140" height="126" zIndex="115" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick16" top="413" left="448" width="140" height="133" zIndex="116" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick17" top="7" left="595" width="140" height="119" zIndex="117" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick18" top="140" left="595" width="140" height="119" zIndex="118" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick19" top="273" left="595" width="140" height="126" zIndex="119" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick20" top="7" left="756" width="140" height="133" zIndex="120" thumbSize="30px" />
+    <Widget xsi:type="widgets.brease.XYJoystick" id="XYJoystick21" top="147" left="756" width="140" height="133" zIndex="121" thumbSize="30px" />
+  </Widgets>
+</Content>

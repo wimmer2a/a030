@@ -1,0 +1,222 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_DonutChartContent" guid="e551d279-59bf-46f9-996f-34739f1fe986" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart1" top="14" left="14" width="91" height="91" zIndex="101" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem1" top="84" left="119" zIndex="0" text="DonutChartItem1" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem37" top="56" left="49" zIndex="1" text="DonutChartItem37" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart2" top="119" left="14" width="91" height="91" zIndex="102" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem2" top="84" left="119" zIndex="0" text="DonutChartItem2" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem38" top="77" left="56" zIndex="1" text="DonutChartItem38" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart3" top="224" left="14" width="91" height="91" zIndex="103" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem3" top="84" left="119" zIndex="0" text="DonutChartItem3" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem39" top="91" left="56" zIndex="1" text="DonutChartItem39" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart4" top="336" left="14" width="91" height="91" zIndex="104" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem4" top="84" left="119" zIndex="0" text="DonutChartItem4" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem40" top="49" left="42" zIndex="1" text="DonutChartItem40" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart5" top="441" left="14" width="91" height="91" zIndex="105" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem5" top="84" left="119" zIndex="0" text="DonutChartItem5" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem41" top="70" left="91" zIndex="1" text="DonutChartItem41" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart6" top="14" left="126" width="91" height="91" zIndex="106" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem6" top="84" left="119" zIndex="0" text="DonutChartItem6" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem42" top="84" left="84" zIndex="1" text="DonutChartItem42" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart7" top="119" left="126" width="91" height="91" zIndex="107" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem7" top="84" left="119" zIndex="0" text="DonutChartItem7" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem43" top="77" left="84" zIndex="1" text="DonutChartItem43" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart8" top="224" left="126" width="91" height="91" zIndex="108" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem8" top="84" left="119" zIndex="0" text="DonutChartItem8" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem44" top="84" left="70" zIndex="1" text="DonutChartItem44" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart9" top="336" left="126" width="91" height="91" zIndex="109" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem9" top="84" left="119" zIndex="0" text="DonutChartItem9" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem45" top="63" left="77" zIndex="1" text="DonutChartItem45" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart10" top="441" left="126" width="91" height="91" zIndex="110" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem10" top="84" left="119" zIndex="0" text="DonutChartItem10" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem46" top="63" left="70" zIndex="1" text="DonutChartItem46" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart11" top="14" left="238" width="91" height="91" zIndex="111" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem11" top="84" left="119" zIndex="0" text="DonutChartItem11" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem47" top="84" left="63" zIndex="1" text="DonutChartItem47" backColor="rgba(192, 0, 0, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart12" top="119" left="238" width="91" height="91" zIndex="112" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem12" top="84" left="119" zIndex="0" text="DonutChartItem12" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem48" top="70" left="77" zIndex="1" text="DonutChartItem48" backColor="rgba(192, 0, 0, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart13" top="224" left="238" width="91" height="91" zIndex="113" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem13" top="84" left="119" zIndex="0" text="DonutChartItem13" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem49" top="42" left="56" zIndex="1" text="DonutChartItem49" backColor="rgba(192, 0, 0, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart14" top="336" left="238" width="91" height="91" zIndex="114" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem14" top="84" left="119" zIndex="0" text="DonutChartItem14" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem50" top="35" left="42" zIndex="1" text="DonutChartItem50" backColor="rgba(192, 0, 0, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart15" top="441" left="238" width="91" height="91" zIndex="115" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem15" top="84" left="119" zIndex="0" text="DonutChartItem15" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem51" top="42" left="14" zIndex="1" text="DonutChartItem51" backColor="rgba(192, 0, 0, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart16" top="14" left="350" width="91" height="91" zIndex="116" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem16" top="84" left="119" zIndex="0" text="DonutChartItem16" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem52" top="56" left="70" zIndex="1" text="DonutChartItem52" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart17" top="119" left="350" width="91" height="91" zIndex="117" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem17" top="84" left="119" zIndex="0" text="DonutChartItem17" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem53" top="28" left="77" zIndex="1" text="DonutChartItem53" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart18" top="224" left="350" width="91" height="91" zIndex="118" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem18" top="84" left="119" zIndex="0" text="DonutChartItem18" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem54" top="35" left="49" zIndex="1" text="DonutChartItem54" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart19" top="336" left="350" width="91" height="91" zIndex="119" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem19" top="84" left="119" zIndex="0" text="DonutChartItem19" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem55" top="7" left="42" zIndex="1" text="DonutChartItem55" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart20" top="441" left="350" width="91" height="91" zIndex="120" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem20" top="84" left="119" zIndex="0" text="DonutChartItem20" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem56" top="28" left="63" zIndex="1" text="DonutChartItem56" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart21" top="12" left="462" width="91" height="91" zIndex="121" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem21" top="84" left="119" zIndex="0" text="DonutChartItem21" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem57" top="58" left="49" zIndex="1" text="DonutChartItem57" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart22" top="117" left="462" width="91" height="91" zIndex="122" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem22" top="84" left="119" zIndex="0" text="DonutChartItem22" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem58" top="37" left="70" zIndex="1" text="DonutChartItem58" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart23" top="222" left="462" width="91" height="91" zIndex="123" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem23" top="84" left="119" zIndex="0" text="DonutChartItem23" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem59" top="51" left="84" zIndex="1" text="DonutChartItem59" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart24" top="334" left="462" width="91" height="91" zIndex="124" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem24" top="84" left="119" zIndex="0" text="DonutChartItem24" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem60" top="9" left="70" zIndex="1" text="DonutChartItem60" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart25" top="439" left="462" width="91" height="91" zIndex="125" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem25" top="84" left="119" zIndex="0" text="DonutChartItem25" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem61" top="2" left="70" zIndex="1" text="DonutChartItem61" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart26" top="14" left="574" width="91" height="91" zIndex="126" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem26" top="84" left="119" zIndex="0" text="DonutChartItem26" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem62" top="56" left="77" zIndex="1" text="DonutChartItem62" backColor="rgba(192, 0, 0, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart27" top="119" left="574" width="91" height="91" zIndex="127" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem27" top="84" left="119" zIndex="0" text="DonutChartItem27" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem63" top="42" left="70" zIndex="1" text="DonutChartItem63" backColor="rgba(192, 0, 0, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart28" top="224" left="574" width="91" height="91" zIndex="128" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem28" top="84" left="119" zIndex="0" text="DonutChartItem28" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem64" top="49" left="49" zIndex="1" text="DonutChartItem64" backColor="rgba(192, 0, 0, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart29" top="336" left="574" width="91" height="91" zIndex="129" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem29" top="84" left="119" zIndex="0" text="DonutChartItem29" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem65" top="42" left="77" zIndex="1" text="DonutChartItem65" backColor="rgba(192, 0, 0, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart30" top="441" left="574" width="91" height="91" zIndex="130" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem30" top="84" left="119" zIndex="0" text="DonutChartItem30" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem66" top="28" left="56" zIndex="1" text="DonutChartItem66" backColor="rgba(192, 0, 0, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart31" top="14" left="686" width="91" height="91" zIndex="131" fontSize="8px" italic="false">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem31" top="84" left="119" zIndex="0" text="DonutChartItem31" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem67" top="77" left="56" zIndex="1" text="DonutChartItem67" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart32" top="119" left="686" width="91" height="91" zIndex="132" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem32" top="84" left="119" zIndex="0" text="DonutChartItem32" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem68" top="42" left="84" zIndex="1" text="DonutChartItem68" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart33" top="224" left="686" width="91" height="91" zIndex="133" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem33" top="84" left="119" zIndex="0" text="DonutChartItem33" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem69" top="28" left="91" zIndex="1" text="DonutChartItem69" backColor="rgba(0, 192, 192, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart34" top="14" left="805" width="91" height="91" zIndex="134" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem34" top="84" left="119" zIndex="0" text="DonutChartItem34" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem70" top="49" left="70" zIndex="1" text="DonutChartItem70" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart35" top="119" left="805" width="91" height="91" zIndex="135" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem35" top="84" left="119" zIndex="0" text="DonutChartItem35" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem71" top="49" left="77" zIndex="1" text="DonutChartItem71" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DonutChart" id="DonutChart36" top="224" left="805" width="91" height="91" zIndex="136" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem36" top="84" left="119" zIndex="0" text="DonutChartItem36" />
+        <Widget xsi:type="widgets.brease.DonutChartItem" id="DonutChartItem72" top="35" left="70" zIndex="1" text="DonutChartItem72" backColor="rgba(128, 0, 128, 1)" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

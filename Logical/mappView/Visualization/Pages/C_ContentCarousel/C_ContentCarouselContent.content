@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_ContentCarouselContent" guid="037d9025-bdf1-43a7-9a18-79ca2d61a1ac" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.ContentCarousel" id="ContentCarousel1" top="14" left="7" width="679" height="518" zIndex="101" contentList="['VDateTimeOutputContent','B_PasswordContent','B_BarChartContent','B_BasicSliderContent','B_ButtonBarContent','B_GroupBoxContent','B_LinearGaugeContent','B_PieChartContent','B_RadialGaugeContent','B_RadialSliderContent','C_BarChartThresholdContent','C_LineChartContent','VButtonContent','VCheckBoxContent','VImageListContent','VNumericOutputContent']" />
+  </Widgets>
+</Content>

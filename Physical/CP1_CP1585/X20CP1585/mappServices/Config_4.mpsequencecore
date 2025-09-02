@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <Element ID="gSequenceCore" Type="mpsequencecore">
+    <Group ID="Sequence">
+      <Property ID="DeviceName" Value="CF" />
+      <Group ID="Commands">
+        <Group ID="Command[0]">
+          <Property ID="Name" Value="SequenceStart" />
+          <Selector ID="CommandType" Value="WaitForPV">
+            <Property ID="WaitPV" Value="::WidgetsCon:sequencerStart" />
+          </Selector>
+        </Group>
+        <Group ID="Command[1]">
+          <Property ID="Name" Value="SequenceEnd" />
+          <Selector ID="CommandType" Value="WaitForTime" />
+        </Group>
+        <Group ID="Command[2]">
+          <Property ID="Name" Value="MacroEnd" />
+        </Group>
+        <Group ID="Command[3]">
+          <Property ID="Name" Value="AbsoluteMovement" />
+          <Selector ID="CommandType" Value="Movement">
+            <Property ID="PVStruct" Value="::WidgetsCon:CommandStructure" />
+            <Property ID="ParStruct" Value="::WidgetsCon:ParameterStructure" />
+          </Selector>
+        </Group>
+      </Group>
+      <Group ID="Macro">
+        <Property ID="MacroNamespace" Value="MpSequence/Configuration" />
+      </Group>
+    </Group>
+    <Group ID="Display">
+      <Group ID="Datapoints">
+        <Group ID="[0]">
+          <Property ID="Id" Value="Command.Duration" />
+          <Group ID="EngineeringUnit">
+            <Property ID="Code" Value="SEC" />
+            <Group ID="Range">
+              <Selector ID="High">
+                <Property ID="Value" Value="1000" />
+              </Selector>
+            </Group>
+          </Group>
+          <Group ID="DisplayUnits">
+            <Group ID="Metric">
+              <Property ID="Code" Value="SEC" />
+            </Group>
+            <Group ID="Imperial">
+              <Property ID="Code" Value="SEC" />
+            </Group>
+            <Group ID="ImperialUS">
+              <Property ID="Code" Value="SEC" />
+            </Group>
+          </Group>
+        </Group>
+        <Group ID="[1]">
+          <Property ID="Id" Value="Command.Timeout" />
+          <Group ID="EngineeringUnit">
+            <Property ID="Code" Value="SEC" />
+            <Group ID="Range">
+              <Selector ID="High">
+                <Property ID="Value" Value="1000" />
+              </Selector>
+            </Group>
+          </Group>
+          <Group ID="DisplayUnits">
+            <Group ID="Metric">
+              <Property ID="Code" Value="SEC" />
+            </Group>
+            <Group ID="Imperial">
+              <Property ID="Code" Value="SEC" />
+            </Group>
+            <Group ID="ImperialUS">
+              <Property ID="Code" Value="SEC" />
+            </Group>
+          </Group>
+        </Group>
+      </Group>
+    </Group>
+  </Element>
+</Configuration>

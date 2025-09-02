@@ -1,0 +1,191 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_TabItemContent" guid="ffae92f9-48a8-48e0-8259-b68e1111fabf" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.TabControl" id="TabControl1" top="0" left="10" width="900" height="370" zIndex="101">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem1" left="0" width="100" height="30" zIndex="0" text="TabItem1">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput1" top="10" left="20" width="170" height="80" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem2" left="0" width="100" height="30" zIndex="1" text="TabItem2">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput2" top="10" left="20" width="170" height="80" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem3" left="0" width="100" height="30" zIndex="2" text="TabItem3">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput3" top="10" left="20" width="170" height="80" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem4" left="0" width="100" height="30" zIndex="3" text="TabItem4">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput4" top="10" left="20" width="170" height="80" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem5" left="0" width="100" height="30" zIndex="4" text="TabItem5">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput5" top="10" left="20" width="170" height="80" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem6" left="0" width="100" height="30" zIndex="5" text="TabItem6">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput6" top="10" left="20" width="170" height="80" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem7" left="0" width="100" height="30" zIndex="6" text="TabItem7">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput7" top="10" left="20" width="170" height="80" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem8" left="0" width="100" height="30" zIndex="7" text="TabItem8">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput8" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem9" left="0" width="100" height="30" zIndex="8" text="TabItem9">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput9" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem10" left="0" width="100" height="30" zIndex="9" text="TabItem10">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput10" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem11" left="0" width="100" height="30" zIndex="10" text="TabItem11">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput11" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem12" left="0" width="100" height="30" zIndex="11" text="TabItem12">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput12" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem13" left="0" width="100" height="30" zIndex="12" text="TabItem13">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput13" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem14" left="0" width="100" height="30" zIndex="13" text="TabItem14">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput14" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem15" left="0" width="100" height="30" zIndex="14" text="TabItem15">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput15" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem16" left="0" width="100" height="30" zIndex="15" text="TabItem16">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput16" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem17" left="0" width="100" height="30" zIndex="16" text="TabItem17">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput17" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem18" left="0" width="100" height="30" zIndex="17" text="TabItem18">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput18" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem19" left="0" width="100" height="30" zIndex="18" text="TabItem19">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput19" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem20" left="0" width="100" height="30" zIndex="19" text="TabItem20">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput20" top="10" left="10" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem21" left="0" width="100" height="30" zIndex="20" text="TabItem21">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput21" top="10" left="10" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem22" left="0" width="100" height="30" zIndex="21" text="TabItem22">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput22" top="10" left="10" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem23" left="0" width="100" height="30" zIndex="22" text="TabItem23">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput23" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem24" left="0" width="100" height="30" zIndex="23" text="TabItem24">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput24" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem25" left="0" width="100" height="30" zIndex="24" text="TabItem25">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput25" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem26" left="0" width="100" height="30" zIndex="25" text="TabItem26">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput26" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem27" left="0" width="100" height="30" zIndex="26" text="TabItem27">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput27" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem28" left="0" width="100" height="30" zIndex="27" text="TabItem28">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput28" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem29" left="0" width="100" height="30" zIndex="28" text="TabItem29">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput29" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem30" left="0" width="100" height="30" zIndex="29" text="TabItem30">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput30" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem31" left="0" width="100" height="30" zIndex="30" text="TabItem31">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput31" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem32" left="0" width="100" height="30" zIndex="31" text="TabItem32">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput32" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem33" left="0" width="100" height="30" zIndex="32" text="TabItem33">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput33" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem34" left="0" width="100" height="30" zIndex="33" text="TabItem34">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput34" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem35" left="0" width="100" height="30" zIndex="34" text="TabItem35">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput35" top="10" left="20" width="180" height="90" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem36" left="0" width="100" height="30" zIndex="35" text="TabItem36">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.TabItem" id="TabItem37" left="0" width="100" height="30" zIndex="36" text="TabItem37">
+          <Widgets />
+        </Widget>
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EventBindingSet id="Frw_IOs_eventbinding" xmlns="http://www.br-automation.com/iat2014/eventbinding/v2" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+    <EventBinding id="ButtonAllIOsOff">
+      <Source xsi:type="widgets.brease.Button.Event" contentRefId="IO_Content" widgetRefId="ButtonAllIOsOff" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::AsGlobalPV:gManualMode.bSwitchAllIOsOff">
+            <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="ButtonAllIOsOn">
+      <Source xsi:type="widgets.brease.Button.Event" contentRefId="IO_Content" widgetRefId="ButtonAllIOsOn" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::AsGlobalPV:gManualMode.bSwitchAllIOsOn">
+            <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="ButtonAllCPUsOff">
+      <Source xsi:type="widgets.brease.Button.Event" contentRefId="IO_Content" widgetRefId="ButtonAllCPUsOff" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::AsGlobalPV:gManualMode.bSwitchAllCPUsOff">
+            <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="ButtonAllCPUsOn">
+      <Source xsi:type="widgets.brease.Button.Event" contentRefId="IO_Content" widgetRefId="ButtonAllCPUsOn" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::AsGlobalPV:gManualMode.bSwitchAllCPUsOn">
+            <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="ButtonGroupIOsOff">
+      <Source xsi:type="widgets.brease.Button.Event" contentRefId="IO_Content" widgetRefId="ButtonGroupIOsOff" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::AsGlobalPV:gManualMode.bSwitchIOGroupOff">
+            <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="ButtonGroupIOsOn">
+      <Source xsi:type="widgets.brease.Button.Event" contentRefId="IO_Content" widgetRefId="ButtonGroupIOsOn" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::AsGlobalPV:gManualMode.bSwitchIOGroupOn">
+            <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="ButtonAllCPUsOff1">
+      <Source xsi:type="widgets.brease.Button.Event" contentRefId="IO_Content" widgetRefId="ButtonAllCPUsOff1" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::AsGlobalPV:gManualMode.bSwitchAllCPUsOff">
+            <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="ButtonAllCPUsOn1">
+      <Source xsi:type="widgets.brease.Button.Event" contentRefId="IO_Content" widgetRefId="ButtonAllCPUsOn1" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::AsGlobalPV:gManualMode.bSwitchAllCPUsOn">
+            <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="EventBinding_ToggleIO_Do">
+      <Source xsi:type="widgets.brease.TableItemImageList.Event" contentRefId="IO_Content" widgetRefId="TableItemImageList_OnOff" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::VisuContro:mappViewData.IO_Content.DIO.ClickOnOff">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="1" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="EventBinding_ToggleCPU_Do">
+      <Source xsi:type="widgets.brease.TableItemImageList.Event" contentRefId="IO_Content" widgetRefId="TableItemImageList_OnOffCPU" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::VisuContro:mappViewData.IO_Content.Cpu.ClickOnOff">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="1" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Bindings>
+</EventBindingSet>

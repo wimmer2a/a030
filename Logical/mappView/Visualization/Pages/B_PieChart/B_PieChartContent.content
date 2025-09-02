@@ -1,0 +1,356 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_PieChartContent" guid="10a553b4-76ec-46a0-860e-1c5cb7939810" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart1" top="7" left="7" width="98" height="98" zIndex="101" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem1" top="77" left="86" zIndex="0" text="PieChartItem1" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem55" top="42" left="49" zIndex="1" text="PieChartItem55" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem115" top="84" left="89" zIndex="2" text="PieChartItem115" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart2" top="105" left="7" width="98" height="98" zIndex="102" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem2" top="91" left="86" zIndex="0" text="PieChartItem2" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem56" top="42" left="49" zIndex="1" text="PieChartItem56" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem117" top="84" left="89" zIndex="2" text="PieChartItem117" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart3" top="196" left="7" width="98" height="98" zIndex="103" fontSize="7px" padding="0px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem3" top="77" left="86" zIndex="0" text="PieChartItem3" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem57" top="35" left="49" zIndex="1" text="PieChartItem57" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem116" top="84" left="89" zIndex="2" text="PieChartItem116" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart4" top="287" left="7" width="98" height="98" zIndex="104" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem4" top="91" left="86" zIndex="0" text="PieChartItem4" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem58" top="35" left="56" zIndex="1" text="PieChartItem58" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem118" top="84" left="89" zIndex="2" text="PieChartItem118" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart5" top="371" left="7" width="98" height="98" zIndex="105" fontSize="7px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem5" top="77" left="86" zIndex="0" text="PieChartItem5" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem59" top="49" left="42" zIndex="1" text="PieChartItem59" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem60" top="28" left="63" zIndex="2" text="PieChartItem60" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart6" top="462" left="7" width="98" height="98" zIndex="106" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem6" top="91" left="86" zIndex="0" text="PieChartItem6" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem61" top="28" left="63" zIndex="1" text="PieChartItem61" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem119" top="84" left="89" zIndex="2" text="PieChartItem119" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart7" top="7" left="105" width="98" height="98" zIndex="107" fontSize="8px" fontName="Arial">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem7" top="77" left="86" zIndex="0" text="PieChartItem7" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem62" top="35" left="35" zIndex="1" text="PieChartItem62" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem125" top="84" left="89" zIndex="2" text="PieChartItem125" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart8" top="105" left="105" width="98" height="98" zIndex="108" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem8" top="91" left="86" zIndex="0" text="PieChartItem8" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem63" top="77" left="88" zIndex="1" text="PieChartItem63" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem124" top="84" left="89" zIndex="2" text="PieChartItem124" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart9" top="196" left="105" width="98" height="98" zIndex="109" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem9" top="77" left="86" zIndex="0" text="PieChartItem9" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem64" top="77" left="88" zIndex="1" text="PieChartItem64" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem123" top="84" left="89" zIndex="2" text="PieChartItem123" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart10" top="287" left="105" width="98" height="98" zIndex="110" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem10" top="91" left="86" zIndex="0" text="PieChartItem10" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem65" top="77" left="88" zIndex="1" text="PieChartItem65" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem122" top="84" left="89" zIndex="2" text="PieChartItem122" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart11" top="371" left="105" width="98" height="98" zIndex="111" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem11" top="77" left="86" zIndex="0" text="PieChartItem11" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem66" top="77" left="88" zIndex="1" text="PieChartItem66" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem121" top="84" left="89" zIndex="2" text="PieChartItem121" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart12" top="462" left="105" width="98" height="98" zIndex="112" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem12" top="91" left="86" zIndex="0" text="PieChartItem12" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem67" top="77" left="88" zIndex="1" text="PieChartItem67" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem120" top="84" left="89" zIndex="2" text="PieChartItem120" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart13" top="7" left="203" width="98" height="98" zIndex="113" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem13" top="77" left="86" zIndex="0" text="PieChartItem13" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem69" top="77" left="88" zIndex="1" text="PieChartItem69" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem126" top="84" left="89" zIndex="2" text="PieChartItem126" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart14" top="105" left="203" width="98" height="98" zIndex="114" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem14" top="91" left="86" zIndex="0" text="PieChartItem14" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem70" top="77" left="88" zIndex="1" text="PieChartItem70" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem127" top="84" left="89" zIndex="2" text="PieChartItem127" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart15" top="196" left="203" width="98" height="98" zIndex="115" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem15" top="77" left="86" zIndex="0" text="PieChartItem15" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem71" top="77" left="88" zIndex="1" text="PieChartItem71" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem128" top="84" left="89" zIndex="2" text="PieChartItem128" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart16" top="287" left="203" width="98" height="98" zIndex="116" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem16" top="91" left="86" zIndex="0" text="PieChartItem16" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem72" top="77" left="88" zIndex="1" text="PieChartItem72" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem129" top="84" left="89" zIndex="2" text="PieChartItem129" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart17" top="371" left="203" width="98" height="98" zIndex="117" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem17" top="77" left="86" zIndex="0" text="PieChartItem17" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem73" top="77" left="88" zIndex="1" text="PieChartItem73" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem130" top="84" left="89" zIndex="2" text="PieChartItem130" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart18" top="462" left="203" width="98" height="98" zIndex="118" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem18" top="91" left="86" zIndex="0" text="PieChartItem18" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem68" top="77" left="88" zIndex="1" text="PieChartItem68" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem131" top="84" left="89" zIndex="2" text="PieChartItem131" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart19" top="7" left="301" width="98" height="98" zIndex="119" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem19" top="77" left="86" zIndex="0" text="PieChartItem19" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem74" top="77" left="88" zIndex="1" text="PieChartItem74" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem136" top="84" left="89" zIndex="2" text="PieChartItem136" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart20" top="105" left="301" width="98" height="98" zIndex="120" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem20" top="91" left="86" zIndex="0" text="PieChartItem20" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem75" top="77" left="88" zIndex="1" text="PieChartItem75" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem135" top="84" left="89" zIndex="2" text="PieChartItem135" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart21" top="196" left="301" width="98" height="98" zIndex="121" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem21" top="77" left="86" zIndex="0" text="PieChartItem21" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem76" top="77" left="88" zIndex="1" text="PieChartItem76" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem114" top="84" left="89" zIndex="2" text="PieChartItem114" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart22" top="287" left="301" width="98" height="98" zIndex="122" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem22" top="91" left="86" zIndex="0" text="PieChartItem22" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem77" top="77" left="88" zIndex="1" text="PieChartItem77" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem134" top="84" left="89" zIndex="2" text="PieChartItem134" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart23" top="371" left="301" width="98" height="98" zIndex="123" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem23" top="77" left="86" zIndex="0" text="PieChartItem23" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem78" top="77" left="88" zIndex="1" text="PieChartItem78" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem133" top="84" left="89" zIndex="2" text="PieChartItem133" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart24" top="462" left="301" width="98" height="98" zIndex="124" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem24" top="91" left="86" zIndex="0" text="PieChartItem24" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem79" top="77" left="88" zIndex="1" text="PieChartItem79" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem132" top="84" left="89" zIndex="2" text="PieChartItem132" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart25" top="7" left="399" width="98" height="98" zIndex="125" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem25" top="77" left="86" zIndex="0" text="PieChartItem25" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem85" top="77" left="88" zIndex="1" text="PieChartItem85" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem137" top="84" left="89" zIndex="2" text="PieChartItem137" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart26" top="105" left="399" width="98" height="98" zIndex="126" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem26" top="91" left="86" zIndex="0" text="PieChartItem26" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem84" top="77" left="88" zIndex="1" text="PieChartItem84" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem138" top="84" left="89" zIndex="2" text="PieChartItem138" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart27" top="196" left="399" width="98" height="98" zIndex="127" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem83" top="83" left="89" zIndex="0" text="PieChartItem83" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem110" top="89" left="88" zIndex="1" text="PieChartItem110" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem139" top="89" left="88" zIndex="2" text="PieChartItem139" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart28" top="287" left="399" width="98" height="98" zIndex="128" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem28" top="91" left="86" zIndex="0" text="PieChartItem28" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem82" top="77" left="88" zIndex="1" text="PieChartItem82" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem27" top="84" left="89" zIndex="2" text="PieChartItem27" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart29" top="371" left="399" width="98" height="98" zIndex="129" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem29" top="77" left="86" zIndex="0" text="PieChartItem29" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem81" top="77" left="88" zIndex="1" text="PieChartItem81" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem140" top="84" left="89" zIndex="2" text="PieChartItem140" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart30" top="462" left="399" width="98" height="98" zIndex="130" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem30" top="91" left="86" zIndex="0" text="PieChartItem30" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem80" top="77" left="88" zIndex="1" text="PieChartItem80" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem141" top="84" left="89" zIndex="2" text="PieChartItem141" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart31" top="7" left="497" width="98" height="98" zIndex="131" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem31" top="77" left="86" zIndex="0" text="PieChartItem31" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem86" top="77" left="88" zIndex="1" text="PieChartItem86" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem113" top="84" left="89" zIndex="2" text="PieChartItem113" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart32" top="105" left="497" width="98" height="98" zIndex="132" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem32" top="91" left="86" zIndex="0" text="PieChartItem32" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem93" top="77" left="88" zIndex="1" text="PieChartItem93" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem112" top="84" left="89" zIndex="2" text="PieChartItem112" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart33" top="196" left="497" width="98" height="98" zIndex="133" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem33" top="77" left="86" zIndex="0" text="PieChartItem33" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem87" top="77" left="88" zIndex="1" text="PieChartItem87" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem144" top="84" left="89" zIndex="2" text="PieChartItem144" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart34" top="287" left="497" width="98" height="98" zIndex="134" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem34" top="91" left="86" zIndex="0" text="PieChartItem34" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem88" top="77" left="88" zIndex="1" text="PieChartItem88" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem111" top="84" left="89" zIndex="2" text="PieChartItem111" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart35" top="371" left="497" width="98" height="98" zIndex="135" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem35" top="77" left="86" zIndex="0" text="PieChartItem35" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem89" top="77" left="88" zIndex="1" text="PieChartItem89" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem143" top="84" left="89" zIndex="2" text="PieChartItem143" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart36" top="462" left="497" width="98" height="98" zIndex="136" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem36" top="91" left="86" zIndex="0" text="PieChartItem36" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem90" top="77" left="88" zIndex="1" text="PieChartItem90" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem142" top="84" left="89" zIndex="2" text="PieChartItem142" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart37" top="7" left="595" width="98" height="98" zIndex="137" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem37" top="77" left="86" zIndex="0" text="PieChartItem37" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem91" top="77" left="88" zIndex="1" text="PieChartItem91" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem145" top="84" left="89" zIndex="2" text="PieChartItem145" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart38" top="105" left="595" width="98" height="98" zIndex="138" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem38" top="91" left="86" zIndex="0" text="PieChartItem38" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem92" top="77" left="88" zIndex="1" text="PieChartItem92" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem146" top="84" left="89" zIndex="2" text="PieChartItem146" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart39" top="196" left="595" width="98" height="98" zIndex="139" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem39" top="77" left="86" zIndex="0" text="PieChartItem39" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem94" top="77" left="88" zIndex="1" text="PieChartItem94" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem147" top="84" left="89" zIndex="2" text="PieChartItem147" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart40" top="287" left="595" width="98" height="98" zIndex="140" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem40" top="91" left="86" zIndex="0" text="PieChartItem40" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem95" top="77" left="88" zIndex="1" text="PieChartItem95" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem148" top="84" left="89" zIndex="2" text="PieChartItem148" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart41" top="371" left="595" width="98" height="98" zIndex="141" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem41" top="77" left="86" zIndex="0" text="PieChartItem41" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem96" top="77" left="88" zIndex="1" text="PieChartItem96" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem149" top="84" left="89" zIndex="2" text="PieChartItem149" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart42" top="462" left="595" width="98" height="98" zIndex="142" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem42" top="91" left="86" zIndex="0" text="PieChartItem42" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem97" top="77" left="88" zIndex="1" text="PieChartItem97" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem150" top="84" left="89" zIndex="2" text="PieChartItem150" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart43" top="0" left="714" width="98" height="98" zIndex="143" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem43" top="77" left="86" zIndex="0" text="PieChartItem43" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem98" top="77" left="88" zIndex="1" text="PieChartItem98" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem151" top="84" left="89" zIndex="2" text="PieChartItem151" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart44" top="98" left="714" width="98" height="98" zIndex="144" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem44" top="91" left="86" zIndex="0" text="PieChartItem44" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem99" top="77" left="88" zIndex="1" text="PieChartItem99" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem152" top="84" left="89" zIndex="2" text="PieChartItem152" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart45" top="189" left="714" width="98" height="98" zIndex="145" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem45" top="77" left="86" zIndex="0" text="PieChartItem45" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem100" top="77" left="88" zIndex="1" text="PieChartItem100" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem153" top="84" left="89" zIndex="2" text="PieChartItem153" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart46" top="280" left="714" width="98" height="98" zIndex="146" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem46" top="91" left="86" zIndex="0" text="PieChartItem46" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem101" top="77" left="88" zIndex="1" text="PieChartItem101" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem154" top="84" left="89" zIndex="2" text="PieChartItem154" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart47" top="0" left="819" width="98" height="98" zIndex="147" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem47" top="77" left="86" zIndex="0" text="PieChartItem47" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem105" top="77" left="88" zIndex="1" text="PieChartItem105" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem158" top="84" left="89" zIndex="2" text="PieChartItem158" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart48" top="98" left="819" width="98" height="98" zIndex="148" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem48" top="91" left="86" zIndex="0" text="PieChartItem48" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem104" top="77" left="88" zIndex="1" text="PieChartItem104" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem157" top="84" left="89" zIndex="2" text="PieChartItem157" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart49" top="189" left="819" width="98" height="98" zIndex="149" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem49" top="77" left="86" zIndex="0" text="PieChartItem49" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem103" top="77" left="88" zIndex="1" text="PieChartItem103" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem156" top="84" left="89" zIndex="2" text="PieChartItem156" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.PieChart" id="PieChart50" top="280" left="819" width="98" height="98" zIndex="150" fontSize="8px">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem50" top="91" left="86" zIndex="0" text="PieChartItem50" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem102" top="77" left="88" zIndex="1" text="PieChartItem102" />
+        <Widget xsi:type="widgets.brease.PieChartItem" id="PieChartItem155" top="84" left="89" zIndex="2" text="PieChartItem155" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="Frw_Settings" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+    <Binding mode="oneWay">
+      <Source xsi:type="listElement">
+        <Selector xsi:type="brease" contentRefId="SettingContent" widgetRefId="DropDownBox1" attribute="selectedIndex" />
+        <be:List xsi:type="be:opcUa" attribute="value">
+          <bt:Element index="0" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[0].isValid" />
+          <bt:Element index="1" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[1].isValid" />
+          <bt:Element index="2" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[2].isValid" />
+          <bt:Element index="3" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[3].isValid" />
+          <bt:Element index="4" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[4].isValid" />
+        </be:List>
+      </Source>
+      <Target xsi:type="brease" contentRefId="SettingContent" widgetRefId="CheckBox2" attribute="value" />
+    </Binding>
+    <Binding mode="oneWay">
+      <Source xsi:type="listElement">
+        <Selector xsi:type="brease" contentRefId="SettingContent" widgetRefId="DropDownBox1" attribute="selectedIndex" />
+        <be:List xsi:type="be:opcUa" attribute="value">
+          <bt:Element index="0" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[0].ipAddress" />
+          <bt:Element index="1" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[1].ipAddress" />
+          <bt:Element index="2" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[2].ipAddress" />
+          <bt:Element index="3" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[3].ipAddress" />
+          <bt:Element index="4" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[4].ipAddress" />
+        </be:List>
+      </Source>
+      <Target xsi:type="brease" contentRefId="SettingContent" widgetRefId="TextOutput1" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.StatusBar.bAutoLogoutEnabled" attribute="value" />
+      <Target xsi:type="brease" contentRefId="SettingContent" widgetRefId="CheckBox1" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::TestContro:bEnableRebootMasterCpu" attribute="value" />
+      <Target xsi:type="brease" contentRefId="SettingContent" widgetRefId="CheckBox3" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::TestContro:bRebootMasterCpu" attribute="value" />
+      <Target xsi:type="brease" contentRefId="SettingContent" widgetRefId="ToggleButton1" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::TestContro:bEnableDeleteRetainFile" attribute="value" />
+      <Target xsi:type="brease" contentRefId="SettingContent" widgetRefId="CheckBox4" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::TestContro:bDeleteRetainFile" attribute="value" />
+      <Target xsi:type="brease" contentRefId="SettingContent" widgetRefId="ToggleButton2" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.Users.Active" attribute="value" />
+      <Target xsi:type="brease" contentRefId="SettingContent" widgetRefId="NumericOutput1" attribute="value" />
+    </Binding>
+  </Bindings>
+</BindingsSet>

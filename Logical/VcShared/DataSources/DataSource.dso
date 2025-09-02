@@ -1,0 +1,1330 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?AutomationStudio Version="4.4.4.112"?>
+<DataSource xmlns="http://br-automation.co.at/AS/VC/Project" Name="DataSource">
+  <Property Name="AutoRefresh" Value="False" />
+  <Property Name="DefaultUpdateTime" Value="200" />
+  <Property Name="Description" Value="" />
+  <Property Name="IsIntern" Value="False" />
+  <Property Name="TextGroup" Value="None" />
+  <DataPoints>
+    <Folder Name="NotToPackage">
+      <Property Name="Description" Value="" />
+      <Property Name="FolderType" Value="Package" />
+      <Folder Name="CpcCheckReservation">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Program" />
+        <Folder Name="GPI_TestResourceSummary_0">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="FunctionBlock" />
+          <Folder Name="Detail">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct[0..10]" />
+            <Folder Name="Detail[0]">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct" />
+              <DataPoint Name="ResourceName">
+                <Property Name="Description" Value="" />
+                <Property Name="PLCType" Value="STRING" />
+                <Property Name="StringLength" Value="80" />
+                <Property Name="UpdateTime" Value="Default" />
+                <Property Name="UserID" Value="None" />
+                <Property Name="VCType" Value="STRING" />
+                <Property Name="ConnectingVisus" Value="NotToPackage\Visu" />
+                <Property Name="ConnectedBySharedResource" Value="False" />
+              </DataPoint>
+              <DataPoint Name="Tester">
+                <Property Name="Description" Value="" />
+                <Property Name="PLCType" Value="STRING" />
+                <Property Name="StringLength" Value="40" />
+                <Property Name="UpdateTime" Value="Default" />
+                <Property Name="UserID" Value="None" />
+                <Property Name="VCType" Value="STRING" />
+                <Property Name="ConnectingVisus" Value="NotToPackage\Visu" />
+                <Property Name="ConnectedBySharedResource" Value="False" />
+              </DataPoint>
+            </Folder>
+            <Folder Name="Detail[2]">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct" />
+              <DataPoint Name="ResourceName">
+                <Property Name="Description" Value="" />
+                <Property Name="PLCType" Value="STRING" />
+                <Property Name="StringLength" Value="80" />
+                <Property Name="UpdateTime" Value="Default" />
+                <Property Name="UserID" Value="None" />
+                <Property Name="VCType" Value="STRING" />
+                <Property Name="ConnectingVisus" Value="NotToPackage\Visu" />
+                <Property Name="ConnectedBySharedResource" Value="False" />
+              </DataPoint>
+              <DataPoint Name="Tester">
+                <Property Name="Description" Value="" />
+                <Property Name="PLCType" Value="STRING" />
+                <Property Name="StringLength" Value="40" />
+                <Property Name="UpdateTime" Value="Default" />
+                <Property Name="UserID" Value="None" />
+                <Property Name="VCType" Value="STRING" />
+                <Property Name="ConnectingVisus" Value="NotToPackage\Visu" />
+                <Property Name="ConnectedBySharedResource" Value="False" />
+              </DataPoint>
+            </Folder>
+            <Folder Name="Detail[1]">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct" />
+              <DataPoint Name="ResourceName">
+                <Property Name="Description" Value="" />
+                <Property Name="PLCType" Value="STRING" />
+                <Property Name="StringLength" Value="80" />
+                <Property Name="UpdateTime" Value="Default" />
+                <Property Name="UserID" Value="None" />
+                <Property Name="VCType" Value="STRING" />
+                <Property Name="ConnectingVisus" Value="NotToPackage\Visu" />
+                <Property Name="ConnectedBySharedResource" Value="False" />
+              </DataPoint>
+              <DataPoint Name="Tester">
+                <Property Name="Description" Value="" />
+                <Property Name="PLCType" Value="STRING" />
+                <Property Name="StringLength" Value="40" />
+                <Property Name="UpdateTime" Value="Default" />
+                <Property Name="UserID" Value="None" />
+                <Property Name="VCType" Value="STRING" />
+                <Property Name="ConnectingVisus" Value="NotToPackage\Visu" />
+                <Property Name="ConnectedBySharedResource" Value="False" />
+              </DataPoint>
+            </Folder>
+          </Folder>
+        </Folder>
+        <DataPoint Name="Ok_Counter">
+          <Property Name="Description" Value="" />
+          <Property Name="PLCType" Value="UDINT" />
+          <Property Name="UpdateTime" Value="Default" />
+          <Property Name="UserID" Value="None" />
+          <Property Name="VCType" Value="INTEGER" />
+          <Property Name="ConnectingVisus" Value="NotToPackage\Visu" />
+          <Property Name="ConnectedBySharedResource" Value="False" />
+        </DataPoint>
+        <DataPoint Name="Fail_Counter">
+          <Property Name="Description" Value="" />
+          <Property Name="PLCType" Value="UDINT" />
+          <Property Name="UpdateTime" Value="Default" />
+          <Property Name="UserID" Value="None" />
+          <Property Name="VCType" Value="INTEGER" />
+          <Property Name="ConnectingVisus" Value="NotToPackage\Visu" />
+          <Property Name="ConnectedBySharedResource" Value="False" />
+        </DataPoint>
+      </Folder>
+      <Folder Name="CPC">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Package" />
+        <Folder Name="CpcCheckReservation">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Program" />
+          <DataPoint Name="Fail_Counter">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="UDINT" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="INTEGER" />
+            <Property Name="ConnectingVisus" Value="NotToPackage\CPC\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+          <DataPoint Name="Ok_Counter">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="UDINT" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="INTEGER" />
+            <Property Name="ConnectingVisus" Value="NotToPackage\CPC\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+          <Folder Name="GPI_TestResourceSummary_0">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="FunctionBlock" />
+            <Folder Name="Detail">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..10]" />
+              <Folder Name="Detail[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="ResourceName">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="STRING" />
+                  <Property Name="StringLength" Value="80" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="STRING" />
+                  <Property Name="ConnectingVisus" Value="NotToPackage\CPC\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Tester">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="STRING" />
+                  <Property Name="StringLength" Value="40" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="STRING" />
+                  <Property Name="ConnectingVisus" Value="NotToPackage\CPC\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+              <Folder Name="Detail[2]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="ResourceName">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="STRING" />
+                  <Property Name="StringLength" Value="80" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="STRING" />
+                  <Property Name="ConnectingVisus" Value="NotToPackage\CPC\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Tester">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="STRING" />
+                  <Property Name="StringLength" Value="40" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="STRING" />
+                  <Property Name="ConnectingVisus" Value="NotToPackage\CPC\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+              <Folder Name="Detail[1]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Tester">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="STRING" />
+                  <Property Name="StringLength" Value="40" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="STRING" />
+                  <Property Name="ConnectingVisus" Value="NotToPackage\CPC\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="ResourceName">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="STRING" />
+                  <Property Name="StringLength" Value="80" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="STRING" />
+                  <Property Name="ConnectingVisus" Value="NotToPackage\CPC\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+        </Folder>
+      </Folder>
+    </Folder>
+    <Folder Name="GPISolutions">
+      <Property Name="Description" Value="" />
+      <Property Name="FolderType" Value="Package" />
+      <Folder Name="RedundancyControllerTest">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Package" />
+        <Folder Name="RedundantCtrl_SupportTasks">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Package" />
+          <Folder Name="VisuCheck">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Program" />
+            <DataPoint Name="SetPage">
+              <Property Name="ConnectedBySharedResource" Value="False" />
+              <Property Name="ConnectingVisus" Value="GPISolutions\RedundancyControllerTest\RedundantCtrl_SupportTasks\VNC_Terminal" />
+              <Property Name="Description" Value="" />
+              <Property Name="PLCType" Value="UINT" />
+              <Property Name="UpdateTime" Value="Default" />
+              <Property Name="UserID" Value="None" />
+              <Property Name="VCType" Value="INTEGER" />
+            </DataPoint>
+            <DataPoint Name="ActPage">
+              <Property Name="ConnectedBySharedResource" Value="False" />
+              <Property Name="ConnectingVisus" Value="GPISolutions\RedundancyControllerTest\RedundantCtrl_SupportTasks\VNC_Terminal" />
+              <Property Name="Description" Value="" />
+              <Property Name="PLCType" Value="UINT" />
+              <Property Name="UpdateTime" Value="Default" />
+              <Property Name="UserID" Value="None" />
+              <Property Name="VCType" Value="INTEGER" />
+            </DataPoint>
+            <DataPoint Name="Counter">
+              <Property Name="ConnectedBySharedResource" Value="False" />
+              <Property Name="ConnectingVisus" Value="GPISolutions\RedundancyControllerTest\RedundantCtrl_SupportTasks\VNC_Terminal" />
+              <Property Name="Description" Value="" />
+              <Property Name="PLCType" Value="USINT" />
+              <Property Name="UpdateTime" Value="Default" />
+              <Property Name="UserID" Value="None" />
+              <Property Name="VCType" Value="INTEGER" />
+            </DataPoint>
+          </Folder>
+          <Folder Name="RedIOHandling">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Program" />
+            <DataPoint Name="iCN_Input">
+              <Property Name="ConnectedBySharedResource" Value="False" />
+              <Property Name="ConnectingVisus" Value="GPISolutions\RedundancyControllerTest\RedundantCtrl_SupportTasks\VNC_Terminal" />
+              <Property Name="Description" Value="" />
+              <Property Name="PLCType" Value="UINT" />
+              <Property Name="UpdateTime" Value="Default" />
+              <Property Name="UserID" Value="None" />
+              <Property Name="VCType" Value="INTEGER" />
+            </DataPoint>
+          </Folder>
+        </Folder>
+      </Folder>
+    </Folder>
+    <Folder Name="gTestControl">
+      <Property Name="Description" Value="" />
+      <Property Name="FolderType" Value="Struct" />
+      <DataPoint Name="bCancel">
+        <Property Name="Description" Value="" />
+        <Property Name="PLCType" Value="BOOL" />
+        <Property Name="UpdateTime" Value="Default" />
+        <Property Name="UserID" Value="None" />
+        <Property Name="VCType" Value="BOOL" />
+        <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+        <Property Name="ConnectedBySharedResource" Value="False" />
+      </DataPoint>
+      <DataPoint Name="bPause">
+        <Property Name="Description" Value="" />
+        <Property Name="PLCType" Value="BOOL" />
+        <Property Name="UpdateTime" Value="Default" />
+        <Property Name="UserID" Value="None" />
+        <Property Name="VCType" Value="BOOL" />
+        <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+        <Property Name="ConnectedBySharedResource" Value="False" />
+      </DataPoint>
+      <DataPoint Name="bStart">
+        <Property Name="Description" Value="" />
+        <Property Name="PLCType" Value="BOOL" />
+        <Property Name="UpdateTime" Value="Default" />
+        <Property Name="UserID" Value="None" />
+        <Property Name="VCType" Value="BOOL" />
+        <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+        <Property Name="ConnectedBySharedResource" Value="False" />
+      </DataPoint>
+    </Folder>
+    <Folder Name="gVisu">
+      <Property Name="Description" Value="" />
+      <Property Name="FolderType" Value="Struct" />
+      <DataPoint Name="TestRunningStatusDatapoint">
+        <Property Name="Description" Value="" />
+        <Property Name="PLCType" Value="UINT" />
+        <Property Name="UpdateTime" Value="Default" />
+        <Property Name="UserID" Value="None" />
+        <Property Name="VCType" Value="INTEGER" />
+        <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+        <Property Name="ConnectedBySharedResource" Value="False" />
+      </DataPoint>
+      <Folder Name="Progress">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Struct" />
+        <Folder Name="Cpu">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct[0..3]" />
+          <Folder Name="Cpu[2]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Master">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..4]" />
+              <Folder Name="Master[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Percent">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="StatusDatapoint">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+          <Folder Name="Cpu[0]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Master">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..4]" />
+              <Folder Name="Master[3]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Percent">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="StatusDatapoint">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+              <Folder Name="Master[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Percent">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="StatusDatapoint">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+              <Folder Name="Master[1]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Percent">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="StatusDatapoint">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+              <Folder Name="Master[2]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Percent">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="StatusDatapoint">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+          <Folder Name="Cpu[1]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Master">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..4]" />
+              <Folder Name="Master[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="StatusDatapoint">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Percent">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+              <Folder Name="Master[2]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="StatusDatapoint">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Percent">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+              <Folder Name="Master[3]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="StatusDatapoint">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Percent">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+              <Folder Name="Master[1]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Percent">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="StatusDatapoint">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+          <Folder Name="Cpu[3]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Master">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..4]" />
+              <Folder Name="Master[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="StatusDatapoint">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Percent">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+        </Folder>
+      </Folder>
+    </Folder>
+    <DataPoint Name="gUseAsFirmware">
+      <Property Name="Description" Value="" />
+      <Property Name="PLCType" Value="BOOL" />
+      <Property Name="UpdateTime" Value="Default" />
+      <Property Name="UserID" Value="None" />
+      <Property Name="VCType" Value="BOOL" />
+      <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+      <Property Name="ConnectedBySharedResource" Value="False" />
+    </DataPoint>
+    <Folder Name="gManualMode">
+      <Property Name="Description" Value="" />
+      <Property Name="FolderType" Value="Struct" />
+      <DataPoint Name="bTransferMode">
+        <Property Name="Description" Value="" />
+        <Property Name="PLCType" Value="BOOL" />
+        <Property Name="UpdateTime" Value="Default" />
+        <Property Name="UserID" Value="None" />
+        <Property Name="VCType" Value="BOOL" />
+        <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+        <Property Name="ConnectedBySharedResource" Value="False" />
+      </DataPoint>
+      <DataPoint Name="bSwitchAllNodesOn">
+        <Property Name="Description" Value="" />
+        <Property Name="PLCType" Value="BOOL" />
+        <Property Name="UpdateTime" Value="Default" />
+        <Property Name="UserID" Value="None" />
+        <Property Name="VCType" Value="BOOL" />
+        <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+        <Property Name="ConnectedBySharedResource" Value="False" />
+      </DataPoint>
+      <DataPoint Name="bSwitchAllOff">
+        <Property Name="Description" Value="" />
+        <Property Name="PLCType" Value="BOOL" />
+        <Property Name="UpdateTime" Value="Default" />
+        <Property Name="UserID" Value="None" />
+        <Property Name="VCType" Value="BOOL" />
+        <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+        <Property Name="ConnectedBySharedResource" Value="False" />
+      </DataPoint>
+    </Folder>
+    <DataPoint Name="gAlive">
+      <Property Name="Description" Value="" />
+      <Property Name="PLCType" Value="UDINT[0..5]" />
+      <Property Name="UpdateTime" Value="Default" />
+      <Property Name="UserID" Value="None" />
+      <Property Name="VCType" Value="INTEGER[]" />
+      <Property Name="ConnectingVisus" Value="" />
+      <Property Name="ConnectedBySharedResource" Value="False" />
+      <DataPoint Name="gAlive[0]">
+        <Property Name="Description" Value="" />
+        <Property Name="PLCType" Value="UDINT" />
+        <Property Name="UpdateTime" Value="Default" />
+        <Property Name="UserID" Value="None" />
+        <Property Name="VCType" Value="INTEGER" />
+        <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+        <Property Name="ConnectedBySharedResource" Value="False" />
+      </DataPoint>
+      <DataPoint Name="gAlive[2]">
+        <Property Name="Description" Value="" />
+        <Property Name="PLCType" Value="UDINT" />
+        <Property Name="UpdateTime" Value="Default" />
+        <Property Name="UserID" Value="None" />
+        <Property Name="VCType" Value="INTEGER" />
+        <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+        <Property Name="ConnectedBySharedResource" Value="False" />
+      </DataPoint>
+      <DataPoint Name="gAlive[3]">
+        <Property Name="Description" Value="" />
+        <Property Name="PLCType" Value="UDINT" />
+        <Property Name="UpdateTime" Value="Default" />
+        <Property Name="UserID" Value="None" />
+        <Property Name="VCType" Value="INTEGER" />
+        <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+        <Property Name="ConnectedBySharedResource" Value="False" />
+      </DataPoint>
+      <DataPoint Name="gAlive[1]">
+        <Property Name="Description" Value="" />
+        <Property Name="PLCType" Value="UDINT" />
+        <Property Name="UpdateTime" Value="Default" />
+        <Property Name="UserID" Value="None" />
+        <Property Name="VCType" Value="INTEGER" />
+        <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+        <Property Name="ConnectedBySharedResource" Value="False" />
+      </DataPoint>
+    </DataPoint>
+    <Folder Name="gUdpCommand">
+      <Property Name="Description" Value="" />
+      <Property Name="FolderType" Value="Struct" />
+      <Folder Name="Status">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Struct" />
+        <DataPoint Name="ActTestRun">
+          <Property Name="Description" Value="" />
+          <Property Name="PLCType" Value="UINT" />
+          <Property Name="UpdateTime" Value="Default" />
+          <Property Name="UserID" Value="None" />
+          <Property Name="VCType" Value="INTEGER" />
+          <Property Name="ConnectingVisus" Value="obsolet\TestCPU\Tests\PP65_Visu,obsolet\TestCPU\Tests\PP500_Visu" />
+          <Property Name="ConnectedBySharedResource" Value="False" />
+        </DataPoint>
+      </Folder>
+      <Folder Name="Data">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Struct" />
+        <DataPoint Name="TestCase">
+          <Property Name="Description" Value="" />
+          <Property Name="PLCType" Value="Testcase_typ" />
+          <Property Name="UpdateTime" Value="Default" />
+          <Property Name="UserID" Value="None" />
+          <Property Name="VCType" Value="INTEGER" />
+          <Property Name="ConnectingVisus" Value="obsolet\TestCPU\Tests\PP65_Visu,obsolet\TestCPU\Tests\PP500_Visu" />
+          <Property Name="ConnectedBySharedResource" Value="False" />
+        </DataPoint>
+        <DataPoint Name="MasterSlot">
+          <Property Name="Description" Value="" />
+          <Property Name="PLCType" Value="MasterSlot_typ" />
+          <Property Name="UpdateTime" Value="Default" />
+          <Property Name="UserID" Value="None" />
+          <Property Name="VCType" Value="INTEGER" />
+          <Property Name="ConnectingVisus" Value="obsolet\TestCPU\Tests\PP65_Visu,obsolet\TestCPU\Tests\PP500_Visu" />
+          <Property Name="ConnectedBySharedResource" Value="False" />
+        </DataPoint>
+        <DataPoint Name="NumOfTestRuns">
+          <Property Name="Description" Value="" />
+          <Property Name="PLCType" Value="UINT" />
+          <Property Name="UpdateTime" Value="Default" />
+          <Property Name="UserID" Value="None" />
+          <Property Name="VCType" Value="INTEGER" />
+          <Property Name="ConnectingVisus" Value="obsolet\TestCPU\Tests\PP65_Visu,obsolet\TestCPU\Tests\PP500_Visu" />
+          <Property Name="ConnectedBySharedResource" Value="False" />
+        </DataPoint>
+      </Folder>
+    </Folder>
+    <Folder Name="SteuerCPU">
+      <Property Name="Description" Value="" />
+      <Property Name="FolderType" Value="Package" />
+      <Folder Name="TestControl">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Program" />
+        <Folder Name="Step">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="Text">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="80" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+      </Folder>
+    </Folder>
+    <Folder Name="gCpu">
+      <Property Name="Description" Value="" />
+      <Property Name="FolderType" Value="Struct[0..5]" />
+      <Folder Name="gCpu[3]">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Struct" />
+        <Folder Name="Master">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct[0..4]" />
+          <Folder Name="Master[0]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Test">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..2]" />
+              <Folder Name="Test[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Cnt">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Enable">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="BOOL" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="BOOL" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+        </Folder>
+      </Folder>
+      <Folder Name="gCpu[0]">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Struct" />
+        <Folder Name="Master">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct[0..4]" />
+          <Folder Name="Master[2]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Test">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..2]" />
+              <Folder Name="Test[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Enable">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="BOOL" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="BOOL" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Cnt">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+          <Folder Name="Master[0]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Test">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..2]" />
+              <Folder Name="Test[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Enable">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="BOOL" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="BOOL" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Cnt">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+          <Folder Name="Master[1]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Test">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..2]" />
+              <Folder Name="Test[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Cnt">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Enable">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="BOOL" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="BOOL" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+          <Folder Name="Master[3]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Test">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..2]" />
+              <Folder Name="Test[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Cnt">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Enable">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="BOOL" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="BOOL" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+        </Folder>
+      </Folder>
+      <Folder Name="gCpu[1]">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Struct" />
+        <Folder Name="Master">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct[0..4]" />
+          <Folder Name="Master[3]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Test">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..2]" />
+              <Folder Name="Test[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Enable">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="BOOL" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="BOOL" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Cnt">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+          <Folder Name="Master[1]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Test">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..2]" />
+              <Folder Name="Test[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Cnt">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Enable">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="BOOL" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="BOOL" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+          <Folder Name="Master[2]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Test">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..2]" />
+              <Folder Name="Test[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Cnt">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Enable">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="BOOL" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="BOOL" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+          <Folder Name="Master[0]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Test">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..2]" />
+              <Folder Name="Test[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Enable">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="BOOL" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="BOOL" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Cnt">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+        </Folder>
+      </Folder>
+      <Folder Name="gCpu[2]">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Struct" />
+        <Folder Name="Master">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct[0..4]" />
+          <Folder Name="Master[0]">
+            <Property Name="Description" Value="" />
+            <Property Name="FolderType" Value="Struct" />
+            <Folder Name="Test">
+              <Property Name="Description" Value="" />
+              <Property Name="FolderType" Value="Struct[0..2]" />
+              <Folder Name="Test[0]">
+                <Property Name="Description" Value="" />
+                <Property Name="FolderType" Value="Struct" />
+                <DataPoint Name="Enable">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="BOOL" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="BOOL" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+                <DataPoint Name="Cnt">
+                  <Property Name="Description" Value="" />
+                  <Property Name="PLCType" Value="UINT" />
+                  <Property Name="UpdateTime" Value="Default" />
+                  <Property Name="UserID" Value="None" />
+                  <Property Name="VCType" Value="INTEGER" />
+                  <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+                  <Property Name="ConnectedBySharedResource" Value="False" />
+                </DataPoint>
+              </Folder>
+            </Folder>
+          </Folder>
+        </Folder>
+      </Folder>
+    </Folder>
+    <Folder Name="gConfig">
+      <Property Name="Description" Value="" />
+      <Property Name="FolderType" Value="Struct" />
+      <Folder Name="Hub">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Struct[0..4]" />
+        <Folder Name="Hub[3]">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="Description">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="40" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+        <Folder Name="Hub[2]">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="Description">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="40" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+        <Folder Name="Hub[1]">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="Description">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="40" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+        <Folder Name="Hub[0]">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="Description">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="40" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+      </Folder>
+      <Folder Name="Cpu">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Struct[0..5]" />
+        <Folder Name="Cpu[0]">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="bDo">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="BOOL" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="BOOL" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+          <DataPoint Name="Description">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="40" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+        <Folder Name="Cpu[1]">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="bDo">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="BOOL" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="BOOL" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+          <DataPoint Name="Description">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="40" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+        <Folder Name="Cpu[2]">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="bDo">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="BOOL" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="BOOL" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+          <DataPoint Name="Description">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="40" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+        <Folder Name="Cpu[3]">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="bDo">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="BOOL" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="BOOL" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+          <DataPoint Name="Description">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="40" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+      </Folder>
+      <Folder Name="InterfaceHub">
+        <Property Name="Description" Value="" />
+        <Property Name="FolderType" Value="Struct[0..3]" />
+        <Folder Name="InterfaceHub[3]">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="bDo">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="BOOL" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="BOOL" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+          <DataPoint Name="Description">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="40" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+        <Folder Name="InterfaceHub[2]">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="Description">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="40" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+          <DataPoint Name="bDo">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="BOOL" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="BOOL" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+        <Folder Name="InterfaceHub[0]">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="bDo">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="BOOL" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="BOOL" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+          <DataPoint Name="Description">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="40" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+        <Folder Name="InterfaceHub[1]">
+          <Property Name="Description" Value="" />
+          <Property Name="FolderType" Value="Struct" />
+          <DataPoint Name="Description">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="STRING" />
+            <Property Name="StringLength" Value="40" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="STRING" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+          <DataPoint Name="bDo">
+            <Property Name="Description" Value="" />
+            <Property Name="PLCType" Value="BOOL" />
+            <Property Name="UpdateTime" Value="Default" />
+            <Property Name="UserID" Value="None" />
+            <Property Name="VCType" Value="BOOL" />
+            <Property Name="ConnectingVisus" Value="obsolet\SteuerCPU\Visu" />
+            <Property Name="ConnectedBySharedResource" Value="False" />
+          </DataPoint>
+        </Folder>
+      </Folder>
+    </Folder>
+  </DataPoints>
+</DataSource>

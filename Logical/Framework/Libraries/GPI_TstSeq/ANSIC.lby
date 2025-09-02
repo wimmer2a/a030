@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Library Version="1.04.0" SubType="ANSIC" xmlns="http://br-automation.co.at/AS/Library">
+  <Files>
+    <File Description="Exported functions and function blocks">GPI_TstSeq.fun</File>
+    <File Description="Exported data types">Types.typ</File>
+    <File Description="Exported constants">Constants.var</File>
+    <File>GPI_SeqInit.c</File>
+    <File>GPI_SeqReadFile.c</File>
+    <File>GPI_SeqGetTestCase.c</File>
+    <File>GPI_SeqRegTestCase.c</File>
+    <File>GPI_SeqResetTestCase.c</File>
+    <File>GPI_SeqTestCaseControl.c</File>
+    <File>GPI_SeqSetLogFileData.c</File>
+  </Files>
+  <Dependencies>
+    <Dependency ObjectName="FileIO" />
+    <Dependency ObjectName="sys_lib" />
+    <Dependency ObjectName="AsXml" />
+    <Dependency ObjectName="AsBrStr" />
+    <Dependency ObjectName="GPI_Logger" />
+  </Dependencies>
+</Library>

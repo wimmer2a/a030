@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="TestConfigContent" guid="a0bc6e2a-a4cc-4214-bbe5-5163ca3d8adc" height="700" width="1100" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Table" id="Table1" top="0" left="807" width="290" height="700" zIndex="1" multiLine="true" rowHeight="40" activeBackGroundGradient="linear-gradient(to top, #FFFFFF 20%,#FF8800 100%)" activeTextColor="rgba(0, 0, 0, 1)" cellAlign="center center" fontSize="18px" headerFontSize="20px" permissionOperate="['FrwAdmin', 'FrwTester']">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItemImageList" id="TableItemImageList_Enable" zIndex="0" columnWidth="36" imageList="['checkbox.png', 'checkbox_checked.png', 'checkboxDisabled.png']" imagePrefix="Media/SymbolLib/ConVC4/" rowHeight="30" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem_CpuName" zIndex="1" columnWidth="250" rowHeight="80" text="CPU Name" fontSize="18px" cellAlign="left center" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Button" id="StartTestButton" top="595" left="583" width="190" height="71" zIndex="2" text="Test starten" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox2" top="106" left="25" width="193" zIndex="3" listWidth="180" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput1" top="153" left="25" zIndex="4" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':1,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':1,'minimumIntegerDigits':1}}" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList1" top="6" left="362" width="436" height="686" zIndex="0" imageAlign="center top" imageList="['Mode_ParallelWithoutRepeats.png', 'Mode_ParallelWithRepeats.png', 'Mode_ParallelEndless.png', 'Mode_ParallelWithRepeats.png', 'Mode_SerialWithoutRepeats.png', 'Mode_SerialSingleRepeats.png', 'Mode_SerialSingleRepeats.png']" imagePrefix="Media/SymbolLib/ConVC4/" />
+    <Widget xsi:type="widgets.brease.Label" id="Label1" top="70" left="25" width="95" zIndex="5" text="TestModus:" />
+    <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput1" top="155" left="135" width="193" zIndex="6" />
+    <Widget xsi:type="widgets.brease.Label" id="Label2" top="580" left="580" width="200" height="100" zIndex="7" breakWord="true" multiLine="true" text="External Control" textColor="rgba(255, 0, 0, 1)" textAlign="center" fontSize="40px" bold="true" visible="false" />
+  </Widgets>
+</Content>

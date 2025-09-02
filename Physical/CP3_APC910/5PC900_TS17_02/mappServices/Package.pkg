@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package SubType="mappServices" PackageType="mappServices" xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_1_Q.mpalarmxquery</Object>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_2.mpcodebox</Object>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_3.mpcodeboxcore</Object>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_4.mpsequencecore</Object>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_5_Q.mpauditquery</Object>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_6.mpfilemanager</Object>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_7.mpskyline</Object>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_8.mpalarmxcore</Object>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_9.mpalarmxhistory</Object>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_10.mpaudittrail</Object>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_Cat.mpalarmxcategory</Object>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_Lis.mpalarmxlist</Object>
+    <Object Type="File" Reference="true">\Physical\CP1_CP1585\X20CP1585\mappServices\Config_Que.mpalarmxquery</Object>
+  </Objects>
+</Package>

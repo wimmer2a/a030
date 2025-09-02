@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<tmx version="1.4">
+  <header creationtool="B&amp;R Automation Studio" creationtoolversion="4.2" datatype="unknown" segtype="sentence" adminlang="en" srclang="en" o-tmf="TMX">
+    <note>Change the namespace to define where this text module should be located within the logical structure of your texts</note>
+    <prop type="x-BR-TS:Namespace">IAT</prop>
+  </header>
+  <body>
+    <tu tuid="LoginButton">
+      <tuv xml:lang="fr">
+        <seg>Login</seg>
+      </tuv>
+      <tuv xml:lang="de">
+        <seg>Login</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Login</seg>
+      </tuv>
+    </tu>
+    <tu tuid="LogoutButton">
+      <tuv xml:lang="de">
+        <seg>Logout</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Logout</seg>
+      </tuv>
+    </tu>
+    <tu tuid="ActUser">
+      <tuv xml:lang="de">
+        <seg>Aktueller Benutzer:</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>actual user:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="TestOverView">
+      <tuv xml:lang="de">
+        <seg>Testübersicht</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>test overview</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Settings">
+      <tuv xml:lang="de">
+        <seg>Einstellungen</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>Settings</seg>
+      </tuv>
+    </tu>
+    <tu tuid="IO_ButtonAllIOsOff">
+      <tuv xml:lang="de">
+        <seg>alle IOs aus</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>all IOs off</seg>
+      </tuv>
+    </tu>
+    <tu tuid="IO_ButtonAllIOsOn">
+      <tuv xml:lang="de">
+        <seg>alle IOs ein</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>all IOs on</seg>
+      </tuv>
+    </tu>
+    <tu tuid="IO_ButtonAllCPUsOff">
+      <tuv xml:lang="de">
+        <seg>alle CPUs aus</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>all CPUs off</seg>
+      </tuv>
+    </tu>
+    <tu tuid="IO_ButtonAllCPUsOn">
+      <tuv xml:lang="de">
+        <seg>alle CPUs ein</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>all CPUs on</seg>
+      </tuv>
+    </tu>
+    <tu tuid="IO_ButtonIOGrpOff">
+      <tuv xml:lang="de">
+        <seg>IO Gruppe aus</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>IO Group off</seg>
+      </tuv>
+    </tu>
+    <tu tuid="IO_ButtonIOGrpOn">
+      <tuv xml:lang="de">
+        <seg>IO Gruppe ein</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>IO Group on</seg>
+      </tuv>
+    </tu>
+    <tu tuid="IO_LabelGrpNo">
+      <tuv xml:lang="de">
+        <seg>Gruppennr:</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>group no:</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Overview_HideTestCpu">
+      <tuv xml:lang="de">
+        <seg>nicht ausgewählte TestCpu/Setup ausblenden</seg>
+      </tuv>
+      <tuv xml:lang="en">
+        <seg>hide unselected TestCpu/Setup</seg>
+      </tuv>
+    </tu>
+  </body>
+</tmx>

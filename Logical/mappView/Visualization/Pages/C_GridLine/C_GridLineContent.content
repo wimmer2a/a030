@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_GridLineContent" guid="a35033d3-50c1-497c-b016-a9ca6dc9f944" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.GridLine" id="GridLine1" top="20" left="20" width="880" height="160" zIndex="101">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem1" zIndex="0">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem28" zIndex="27">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem27" zIndex="26">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem26" zIndex="25">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem25" zIndex="24">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem24" zIndex="23">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem23" zIndex="22">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem22" zIndex="21">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem21" zIndex="20">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem20" zIndex="19">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem19" zIndex="18">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem18" zIndex="17">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem17" zIndex="16">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem16" zIndex="15">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem15" zIndex="14">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem14" zIndex="13">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem13" zIndex="12">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem12" zIndex="11">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem11" zIndex="10">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem10" zIndex="9">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem9" zIndex="8">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem8" zIndex="7">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem7" zIndex="6">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem6" zIndex="5">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem5" zIndex="4">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem4" zIndex="3">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem3" zIndex="2">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem2" zIndex="1">
+          <Widgets />
+        </Widget>
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GridLine" id="GridLine2" top="380" left="20" width="660" height="160" zIndex="102">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem29" zIndex="0">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem30" zIndex="27">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem31" zIndex="26">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem32" zIndex="25">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem33" zIndex="24">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem34" zIndex="23">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem35" zIndex="22">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem36" zIndex="21">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem37" zIndex="20">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem38" zIndex="19">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem39" zIndex="18">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem40" zIndex="17">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem41" zIndex="16">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem42" zIndex="15">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem43" zIndex="14">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem44" zIndex="13">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem45" zIndex="12">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem46" zIndex="11">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem47" zIndex="10">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem48" zIndex="9">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem49" zIndex="8">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem50" zIndex="7">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem51" zIndex="6">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem52" zIndex="5">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem53" zIndex="4">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem54" zIndex="3">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem55" zIndex="2">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem56" zIndex="1">
+          <Widgets />
+        </Widget>
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.GridLine" id="GridLine3" top="200" left="20" width="880" height="160" zIndex="103">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem57" zIndex="0">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem67" zIndex="10">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem76" zIndex="19">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem75" zIndex="18">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem74" zIndex="17">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem73" zIndex="16">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem72" zIndex="15">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem71" zIndex="14">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem70" zIndex="13">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem69" zIndex="12">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem68" zIndex="11">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem66" zIndex="9">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem65" zIndex="8">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem64" zIndex="7">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem63" zIndex="6">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem62" zIndex="5">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem61" zIndex="4">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem60" zIndex="3">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem59" zIndex="2">
+          <Widgets />
+        </Widget>
+        <Widget xsi:type="widgets.brease.GridLineItem" id="GridLineItem58" zIndex="1">
+          <Widgets />
+        </Widget>
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

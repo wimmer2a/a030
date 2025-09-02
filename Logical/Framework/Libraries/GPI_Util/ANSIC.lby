@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Library Version="2.0.0" SubType="ANSIC" xmlns="http://br-automation.co.at/AS/Library">
+  <Files>
+    <File Description="Exported functions and function blocks">GPI_Util.fun</File>
+    <File Description="Exported data types">GPI_Util.typ</File>
+    <File Description="Exported constants">GPI_Util.var</File>
+    <File>GPI_Util_Intern.h</File>
+    <File>GPI_Util_Intern.c</File>
+    <File>GPI_CmpVersion.c</File>
+    <File>GPI_VersionRange.c</File>
+    <File>GPI_CmpActAR.c</File>
+  </Files>
+  <Dependencies>
+    <Dependency ObjectName="brsystem" />
+    <Dependency ObjectName="AsBrStr" />
+  </Dependencies>
+</Library>

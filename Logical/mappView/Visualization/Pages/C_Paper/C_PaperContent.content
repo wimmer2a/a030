@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_PaperContent" guid="d16e40f0-6a18-4a55-8d4e-9506a53573cf" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper2" top="7" left="7" width="301" height="336" zIndex="101" svgFilePath="Media/SVG/batman.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper3" top="14" left="546" width="364" height="343" zIndex="102" svgFilePath="Media/SVG/pinguin.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper4" top="364" left="14" width="70" height="70" zIndex="103" svgFilePath="Media/SVG/flower.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper5" top="14" left="329" width="56" height="49" zIndex="104" svgFilePath="Media/SVG/arrow.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper6" top="21" left="476" width="56" height="49" zIndex="105" svgFilePath="Media/SVG/flower4.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper7" top="63" left="399" width="63" height="56" zIndex="106" svgFilePath="Media/SVG/linux.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper8" top="455" left="28" width="70" height="77" zIndex="107" svgFilePath="Media/SVG/trashcan.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper9" top="119" left="322" width="63" height="63" zIndex="108" svgFilePath="Media/SVG/trashcan1.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper1" top="329" left="385" width="63" height="63" zIndex="109" svgFilePath="Media/SVG/easter13.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper10" top="245" left="448" width="70" height="63" zIndex="110" svgFilePath="Media/SVG/easter16.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper11" top="462" left="147" width="70" height="70" zIndex="111" svgFilePath="Media/SVG/easter20.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper12" top="210" left="364" width="63" height="63" zIndex="112" svgFilePath="Media/SVG/airport1.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper13" top="364" left="112" width="63" height="63" zIndex="113" svgFilePath="Media/SVG/airport8.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper14" top="357" left="280" width="63" height="63" zIndex="114" svgFilePath="Media/SVG/airport20.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper15" top="126" left="469" width="63" height="63" zIndex="115" svgFilePath="Media/SVG/candy1.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper16" top="357" left="469" width="63" height="63" zIndex="116" svgFilePath="Media/SVG/candy13.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper17" top="378" left="602" width="63" height="63" zIndex="117" svgFilePath="Media/SVG/candy21.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper18" top="385" left="196" width="63" height="63" zIndex="118" svgFilePath="Media/SVG/candy24.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper19" top="469" left="266" width="63" height="63" zIndex="119" svgFilePath="Media/SVG/medical2.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper20" top="462" left="420" width="70" height="70" zIndex="120" svgFilePath="Media/SVG/medical6.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper21" top="434" left="343" width="63" height="63" zIndex="121" svgFilePath="Media/SVG/selection7.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper22" top="448" left="518" width="70" height="70" zIndex="122" svgFilePath="Media/SVG/weather48.svg" />
+    <Widget xsi:type="widgets.brease.Paper" id="Paper23" top="469" left="616" width="63" height="63" zIndex="123" svgFilePath="Media/SVG/weather63.svg" />
+  </Widgets>
+</Content>

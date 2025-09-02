@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?AutomationStudio Version="4.2.8.54 SP"?>
+<TextGroup xmlns="http://br-automation.co.at/AS/VC/Project" Name="CpuTestCycles">
+  <Property Name="Description" Value=""/>
+  <Property Name="Index" Value="3"/>
+  <TextSnippets/>
+  <TextLayer LanguageId="en">
+    <Text ID="100286" Value="One Cycle"/>
+    <Text ID="100287" Value="Multi Cycles"/>
+    <Text ID="100288" Value="configured by File"/>
+  </TextLayer>
+  <TextLayer LanguageId="de">
+    <Text ID="100286" Value="ein Durchlauf"/>
+    <Text ID="100287" Value="mehrere Durchläufe"/>
+    <Text ID="100288" Value="konfiguriert durch Datei"/>
+  </TextLayer>
+  <IndexMap>
+    <Index ID="100286" Value="0"/>
+    <Index ID="100287" Value="1"/>
+    <Index ID="100288" Value="2"/>
+  </IndexMap>
+</TextGroup>

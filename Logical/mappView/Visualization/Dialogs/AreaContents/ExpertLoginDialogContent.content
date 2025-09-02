@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="ExpertLoginDialogContent" guid="a70e565a-1d30-48e8-be3b-990b7dca1574" height="200" width="350" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Login" id="Login1" top="18" left="28" zIndex="0" userName="TestUser" />
+  </Widgets>
+</Content>

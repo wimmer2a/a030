@@ -1,0 +1,2272 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="6.0"?>
+<OpcUaSource FileVersion="10">
+  <Aliases>
+    <ACLAliases>
+      <ACL Id="1">
+        <ACE RoleName="Everyone" Access="0x10A1" />
+        <ACE RoleName="Administrators" Access="0x10E5" />
+      </ACL>
+    </ACLAliases>
+    <EURangeViolationAliases />
+    <EURangesAliases>
+      <EURanges Id="1">
+        <EURange>
+          <Low ValueProvider="Const">0</Low>
+          <High ValueProvider="Const">200</High>
+        </EURange>
+      </EURanges>
+      <EURanges Id="2">
+        <EURange>
+          <Low ValueProvider="Const">0</Low>
+          <High ValueProvider="Const">350</High>
+        </EURange>
+      </EURanges>
+    </EURangesAliases>
+    <EngineeringUnitAliases>
+      <EngineeringUnit Id="1" UnitId="5066068" NameSpaceUri="http://www.opcfoundation.org/UA/units/un/cefact" Name="millimetre" Symbol="mm" />
+      <EngineeringUnit Id="2" UnitId="13360" NameSpaceUri="http://www.opcfoundation.org/UA/units/un/cefact" Name="millilitre per second" Symbol="ml/s" />
+      <EngineeringUnit Id="3" UnitId="4403510" NameSpaceUri="http://www.opcfoundation.org/UA/units/un/cefact" Name="millimetre per second" Symbol="mm/s" />
+    </EngineeringUnitAliases>
+  </Aliases>
+  <Module Name="&lt;Default&gt;">
+    <GlobalVariables>
+      <Variable Name="CMD_REPEAT_TIME" />
+      <Variable Name="CNT_TEST_CPU" />
+      <Variable Name="CNT_TEST_CPU_SETUP" />
+      <Variable Name="CNT_TEST_IO" />
+      <Variable Name="ENDLESS_REPEAT" />
+      <Variable Name="FRAMEWORK_DATA_SIZE" />
+      <Variable Name="gActiveTestCases" />
+      <Variable Name="gActRepeatCnt" />
+      <Variable Name="gAlarmXCore">
+        <Variable Name="Internal" />
+      </Variable>
+      <Variable Name="gAlarmXHistory">
+        <Variable Name="Internal" />
+      </Variable>
+      <Variable Name="gAuditTrail">
+        <Variable Name="Internal" />
+      </Variable>
+      <Variable Name="gBuildInfo">
+        <Variable Name="GPI_AS_H_Version" />
+        <Variable Name="GPI_AS_H_Win_User" />
+        <Variable Name="GPI_AS_H_WinVersion" />
+        <Variable Name="GPI_AS_H_WinLanguage" />
+        <Variable Name="GPI_AS_H_WinPCName" />
+        <Variable Name="GPI_AS_Buildmode" />
+        <Variable Name="GPI_AS_Bin_Path" />
+        <Variable Name="GPI_AS_Sys_Path" />
+        <Variable Name="GPI_AS_Prj_Path" />
+        <Variable Name="GPI_AS_Prj_Name" />
+        <Variable Name="GPI_AS_Prj_BuildDate" />
+        <Variable Name="GPI_AS_Prj_Conf" />
+        <Variable Name="GPI_AS_Prj_TypGenV" />
+        <Variable Name="GPI_AS_Conf_CPUName" />
+        <Variable Name="GPI_AS_Conf_GCCVer" />
+        <Variable Name="GPI_AS_Conf_ARVer" />
+        <Variable Name="GPI_AS_Conf_VCVer" />
+        <Variable Name="GPI_AS_Conf_Onlineconf" />
+        <Variable Name="GPI_AS_Prj_mappView" />
+        <Variable Name="GPI_AS_Prj_mappServices" />
+        <Variable Name="GPI_AS_Prj_mappMotion" />
+        <Variable Name="GPI_AS_Prj_mappCockpit" />
+        <Variable Name="GPI_AS_Prj_mappControl" />
+      </Variable>
+      <Variable Name="gCmdFromMaster">
+        <Variable Name="Data">
+          <Variable Name="Cmd" />
+          <Variable Name="CmdData" />
+          <Variable Name="InternalID" />
+        </Variable>
+        <Variable Name="Status">
+          <Variable Name="ActCmd" />
+          <Variable Name="InternalID" />
+          <Variable Name="bBusy" />
+          <Variable Name="bError" />
+          <Variable Name="bTimeOut" />
+          <Variable Name="bFinished" />
+          <Variable Name="bReseted" />
+        </Variable>
+      </Variable>
+      <Variable Name="gCmdToMaster">
+        <Variable Name="bSend" />
+        <Variable Name="Data">
+          <Variable Name="Cmd" />
+          <Variable Name="CmdData" />
+          <Variable Name="InternalID" />
+        </Variable>
+        <Variable Name="Status">
+          <Variable Name="ActCmd" />
+          <Variable Name="InternalID" />
+          <Variable Name="bBusy" />
+          <Variable Name="bError" />
+          <Variable Name="bTimeOut" />
+          <Variable Name="bFinished" />
+          <Variable Name="bReseted" />
+          <Variable Name="bRunning" />
+        </Variable>
+      </Variable>
+      <Variable Name="gCodeBoxCore">
+        <Variable Name="Internal" />
+      </Variable>
+      <Variable Name="gCpuDataAdr" />
+      <Variable Name="gCPULoad">
+        <Variable Name="set_load" />
+        <Variable Name="start" />
+        <Variable Name="run" />
+      </Variable>
+      <Variable Name="gExternalControlAdr" />
+      <Variable Name="gFrameWorkInternDirName" />
+      <Variable Name="gFrameworkLoggerIdent" />
+      <Variable Name="gFW_Version" />
+      <Variable Name="gGPI_TestSequenceIdent" />
+      <Variable Name="gInfoStruct">
+        <Variable Name="AS_Version" />
+        <Variable Name="WindowsLanguage" />
+        <Variable Name="WindowsVersion" />
+        <Variable Name="XSL_FileName" />
+        <Variable Name="Tester" />
+        <Variable Name="Description" />
+        <Variable Name="CPU_Type" />
+        <Variable Name="Version" />
+      </Variable>
+      <Variable Name="gLogFileName" />
+      <Variable Name="gLogIdent" />
+      <Variable Name="gManualMode">
+        <Variable Name="bSwitchAllOn" />
+        <Variable Name="bSwitchAllOff" />
+        <Variable Name="bTransferMode" />
+      </Variable>
+      <Variable Name="gMasterConfig">
+        <Variable Name="TestNetworkIf" />
+        <Variable Name="FileDeviceName" />
+        <Variable Name="FileDeviceParameter" />
+        <Variable Name="LogDir" />
+        <Variable Name="ParallelRun">
+          <Variable Name="bEnable" />
+          <Variable Name="SwitchOnDelay_ms" />
+        </Variable>
+        <Variable Name="Connection">
+          <Variable Name="bAutoRebootAfterTimeOut" />
+          <Variable Name="AutoRebootCnt" />
+          <Variable Name="MaxCntAutoReboot" />
+          <Variable Name="TimeOut_ms" />
+        </Variable>
+        <Variable Name="Mail">
+          <Variable Name="bEnable" />
+          <Variable Name="ServerIP" />
+          <Variable Name="Receiver" />
+          <Variable Name="Sender" />
+        </Variable>
+        <Variable Name="MemCheck">
+          <Variable Name="MinMemSizePerCpu" />
+        </Variable>
+        <Variable Name="Visu">
+          <Variable Name="VisuName" />
+          <Variable Name="Lock">
+            <Variable Name="bEnable" />
+            <Variable Name="LockTime_ms" />
+            <Variable Name="Password" />
+          </Variable>
+          <Variable Name="MainPage">
+            <Variable Name="bHideDoState" />
+            <Variable Name="bHideVariousInfo" />
+            <Variable Name="bHideTestcaseName" />
+            <Variable Name="bHideTestcaseCnt" />
+            <Variable Name="bHideTestSystemCnt" />
+            <Variable Name="bHideTestState" />
+            <Variable Name="bHideFrameworkState" />
+            <Variable Name="bShowTestCpuControlStep" />
+          </Variable>
+          <Variable Name="IoPage">
+            <Variable Name="bHideIoType" />
+            <Variable Name="bHideIoIndex" />
+          </Variable>
+        </Variable>
+        <Variable Name="Cpu" />
+        <Variable Name="IO" />
+        <Variable Name="Cpc">
+          <Variable Name="IpAddress" />
+          <Variable Name="If" />
+          <Variable Name="SendInterval_s" />
+        </Variable>
+      </Variable>
+      <Variable Name="gNetworkOverview">
+        <Variable Name="bScanCycleFinished" />
+        <Variable Name="IpSegment" />
+        <Variable Name="MasterCpuIF" />
+        <Variable Name="Station" />
+      </Variable>
+      <Variable Name="gRebootTime">
+        <Variable Name="DT_RunMode" />
+        <Variable Name="DT_Restart" />
+        <Variable Name="InitReason" />
+        <Variable Name="RebootTime_s" />
+        <Variable Name="PowerfailCorrValue_ms" />
+      </Variable>
+      <Variable Name="gRetainVar">
+        <Variable Name="Ident" />
+        <Variable Name="FileName" />
+        <Variable Name="VarName" />
+        <Variable Name="VarCnt" />
+      </Variable>
+      <Variable Name="gSequenceCore">
+        <Variable Name="Internal" />
+      </Variable>
+      <Variable Name="gTestConfig">
+        <Variable Name="TestNetworkIf" />
+        <Variable Name="MasterIP" />
+        <Variable Name="CpuName" />
+        <Variable Name="FileDeviceName" />
+        <Variable Name="FileDeviceParameter" />
+        <Variable Name="LogDir" />
+        <Variable Name="bIgnoreRetainError" />
+        <Variable Name="TestCase">
+          <Variable Name="bOverWriteExisting" />
+          <Variable Name="bParallelRun" />
+        </Variable>
+        <Variable Name="MemCheck">
+          <Variable Name="MinMemSize" />
+        </Variable>
+      </Variable>
+      <Variable Name="gTestControl">
+        <Variable Name="Cmd">
+          <Variable Name="bStart" />
+          <Variable Name="bPause" />
+          <Variable Name="bStop" />
+          <Variable Name="bCancel" />
+        </Variable>
+        <Variable Name="Setting">
+          <Variable Name="bEndless" />
+          <Variable Name="RepeatCnt" />
+        </Variable>
+      </Variable>
+      <Variable Name="gTestIndex" />
+      <Variable Name="gUdpAliveDataAdr" />
+      <Variable Name="gVisualisation">
+        <Variable Name="ChangePage" />
+        <Variable Name="ActPage" />
+        <Variable Name="TestSettings">
+          <Variable Name="TestSystem">
+            <Variable Name="Mode" />
+            <Variable Name="Repeats" />
+          </Variable>
+          <Variable Name="TestCpu">
+            <Variable Name="Mode" />
+            <Variable Name="Repeats" />
+          </Variable>
+        </Variable>
+        <Variable Name="bExternalControlActivated" />
+      </Variable>
+      <Variable Name="MAX_IDX_TEST_CPU" />
+      <Variable Name="MAX_IDX_TEST_CPU_SETUP" />
+      <Variable Name="MAX_IDX_TEST_IO" />
+      <Variable Name="PORT_NUMBER_ALIVE" />
+      <Variable Name="PORT_NUMBER_CMD_FROM_MASTER" />
+      <Variable Name="PORT_NUMBER_CMD_TO_MASTER" />
+      <Variable Name="PORT_NUMBER_CPC_INFO" />
+    </GlobalVariables>
+    <Task Name="FrameWorkI">
+      <Variable Name="DevLink_0">
+        <Variable Name="enable" />
+        <Variable Name="pDevice" />
+        <Variable Name="pParam" />
+        <Variable Name="status" />
+        <Variable Name="handle" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="DirCreate_Intern">
+        <Variable Name="enable" />
+        <Variable Name="pDevice" />
+        <Variable Name="pName" />
+        <Variable Name="status" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="GPI_ArLogCreate_0">
+        <Variable Name="enable" />
+        <Variable Name="pName" />
+        <Variable Name="BufferSizePerTaskClass" />
+        <Variable Name="status" />
+        <Variable Name="ident" />
+      </Variable>
+      <Variable Name="GPI_SeqInit_0">
+        <Variable Name="Enable" />
+        <Variable Name="MaxCountSequence" />
+        <Variable Name="MaxFileSize" />
+        <Variable Name="Status" />
+        <Variable Name="Ident" />
+      </Variable>
+    </Task>
+    <Task Name="PageChange">
+      <Variable Name="arduinoIp" />
+      <Variable Name="bTestReboot" />
+      <Variable Name="checkCounter" />
+      <Variable Name="clientIndex" />
+      <Variable Name="CLIENTS_MAX" />
+      <Variable Name="CSV_Entry">
+        <Variable Name="bEnable" />
+        <Variable Name="pData" />
+        <Variable Name="pDataSize" />
+        <Variable Name="Ident" />
+        <Variable Name="Status" />
+      </Variable>
+      <Variable Name="CSV_File">
+        <Variable Name="bEnable" />
+        <Variable Name="pFileName" />
+        <Variable Name="pDevice" />
+        <Variable Name="bOverWriteExistingFile" />
+        <Variable Name="FileFormat" />
+        <Variable Name="pHeader" />
+        <Variable Name="Ident" />
+        <Variable Name="Status" />
+      </Variable>
+      <Variable Name="CSV_Init">
+        <Variable Name="bEnable" />
+        <Variable Name="BufferSize" />
+        <Variable Name="Status" />
+        <Variable Name="Ident" />
+      </Variable>
+      <Variable Name="CSV_Vallog_Data" />
+      <Variable Name="csvDir" />
+      <Variable Name="Description" />
+      <Variable Name="DTGetTime_0">
+        <Variable Name="enable" />
+        <Variable Name="status" />
+        <Variable Name="DT1" />
+      </Variable>
+      <Variable Name="errorCounter" />
+      <Variable Name="errorNumber" />
+      <Variable Name="errorStepNo" />
+      <Variable Name="failedPages" />
+      <Variable Name="goToMain" />
+      <Variable Name="GPI_SeqRegTestCase_0">
+        <Variable Name="Enable" />
+        <Variable Name="Ident" />
+        <Variable Name="pCaseData" />
+        <Variable Name="DataLen" />
+        <Variable Name="bOverwriteExist" />
+        <Variable Name="Status" />
+        <Variable Name="Index" />
+      </Variable>
+      <Variable Name="i" />
+      <Variable Name="itoaString" />
+      <Variable Name="itoaString2" />
+      <Variable Name="j" />
+      <Variable Name="k" />
+      <Variable Name="lastStepNo" />
+      <Variable Name="lastStepText" />
+      <Variable Name="measureString" />
+      <Variable Name="mpvClient" />
+      <Variable Name="PAGE_CYCLES" />
+      <Variable Name="PAGE_CYCLES_MAX" />
+      <Variable Name="pageCycle" />
+      <Variable Name="pageIndex" />
+      <Variable Name="PAGES_MAX" />
+      <Variable Name="plkIosOk" />
+      <Variable Name="retryStepNo" />
+      <Variable Name="startTime" />
+      <Variable Name="Status" />
+      <Variable Name="Step">
+        <Variable Name="Text" />
+        <Variable Name="No" />
+      </Variable>
+      <Variable Name="stepText" />
+      <Variable Name="STRESS_LEVELS_MAX" />
+      <Variable Name="stressLevel" />
+      <Variable Name="stressLevelindex" />
+      <Variable Name="systemTime" />
+      <Variable Name="systemTime1000" />
+      <Variable Name="TestControl">
+        <Variable Name="Settings">
+          <Variable Name="Name" />
+          <Variable Name="bParallelUsePossible" />
+        </Variable>
+        <Variable Name="Cmd">
+          <Variable Name="bStart" />
+          <Variable Name="bStop" />
+          <Variable Name="bPause" />
+          <Variable Name="bReset" />
+        </Variable>
+        <Variable Name="CmdData">
+          <Variable Name="SetupIdx" />
+          <Variable Name="CntRepeat" />
+          <Variable Name="bEndless" />
+        </Variable>
+        <Variable Name="Status">
+          <Variable Name="pActStepText" />
+          <Variable Name="bRunning" />
+          <Variable Name="bFinished" />
+          <Variable Name="ActCntRepeat" />
+          <Variable Name="bError" />
+          <Variable Name="bFatalError" />
+        </Variable>
+        <Variable Name="Intern">
+          <Variable Name="Var1" />
+        </Variable>
+      </Variable>
+      <Variable Name="testInfo">
+        <Variable Name="AS_Version" />
+        <Variable Name="AR_Version" />
+        <Variable Name="MappView_Version" />
+        <Variable Name="Project_TFS_Changeset" />
+        <Variable Name="T50_Image_Version" />
+        <Variable Name="T30_Image_Version" />
+        <Variable Name="MP7150_Image_Version" />
+        <Variable Name="MP7151_Image_Version" />
+        <Variable Name="PPC_Windows_Version" />
+        <Variable Name="PPC_Chrome_Version" />
+        <Variable Name="Testcase_Version" />
+      </Variable>
+      <Variable Name="TmpValue" />
+      <Variable Name="TON_0">
+        <Variable Name="IN" />
+        <Variable Name="PT" />
+        <Variable Name="Q" />
+        <Variable Name="ET" />
+        <Variable Name="StartTime" />
+        <Variable Name="M" />
+        <Variable Name="Restart" />
+      </Variable>
+      <Variable Name="UDP_PORT" />
+      <Variable Name="UdpClose_0">
+        <Variable Name="enable" />
+        <Variable Name="ident" />
+        <Variable Name="status" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="udpIdent" />
+      <Variable Name="UdpOpen_0">
+        <Variable Name="enable" />
+        <Variable Name="pIfAddr" />
+        <Variable Name="port" />
+        <Variable Name="options" />
+        <Variable Name="status" />
+        <Variable Name="ident" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="UdpRecv_0">
+        <Variable Name="enable" />
+        <Variable Name="ident" />
+        <Variable Name="pData" />
+        <Variable Name="datamax" />
+        <Variable Name="flags" />
+        <Variable Name="pIpAddr" />
+        <Variable Name="status" />
+        <Variable Name="recvlen" />
+        <Variable Name="port" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="UdpSend_0">
+        <Variable Name="enable" />
+        <Variable Name="ident" />
+        <Variable Name="pHost" />
+        <Variable Name="port" />
+        <Variable Name="pData" />
+        <Variable Name="datalen" />
+        <Variable Name="flags" />
+        <Variable Name="status" />
+        <Variable Name="sentlen" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="udpString" />
+      <Variable Name="valString" />
+      <Variable Name="visibleRec" />
+    </Task>
+    <Task Name="WidgetsCon">
+      <Variable Name="barChrt" RecursiveEnable="1" EngineeringUnitId="1" />
+      <Variable Name="bscSlider" RecursiveEnable="1" EngineeringUnitId="1" />
+      <Variable Name="check" RecursiveEnable="1" />
+      <Variable Name="CommandStructure">
+        <Variable Name="Start" />
+        <Variable Name="Stop" />
+        <Variable Name="Actuator" />
+        <Variable Name="CurrentMode" />
+        <Variable Name="MovementState" />
+        <Variable Name="CurrentRunTime" />
+        <Variable Name="LastRunTime" />
+      </Variable>
+      <Variable Name="CPUtemp" />
+      <Variable Name="CPUtemp1" />
+      <Variable Name="dataProvider" RecursiveEnable="1" />
+      <Variable Name="dateInput" RecursiveEnable="1" />
+      <Variable Name="dateOut" RecursiveEnable="1" />
+      <Variable Name="DropDown" RecursiveEnable="1" />
+      <Variable Name="favWatchBoxConfig" RecursiveEnable="1" />
+      <Variable Name="i" />
+      <Variable Name="itoaString" />
+      <Variable Name="k" />
+      <Variable Name="linGauge" RecursiveEnable="1" EngineeringUnitId="1">
+        <Variable Name="linGauge[0]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[1]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[2]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[3]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[4]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[5]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[6]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[7]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[8]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[9]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[10]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[11]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[12]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[13]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[14]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[15]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[16]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[17]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[18]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[19]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[20]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[21]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[22]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[23]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[24]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[25]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[26]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[27]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[28]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[29]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[30]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[31]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[32]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[33]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[34]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[35]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[36]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[37]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[38]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[39]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[40]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[41]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[42]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[43]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[44]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[45]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[46]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[47]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[48]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[49]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[50]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[51]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[52]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[53]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[54]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[55]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[56]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[57]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[58]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[59]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[60]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[61]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[62]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[63]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[64]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[65]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[66]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[67]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[68]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[69]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[70]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[71]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[72]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[73]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[74]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[75]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[76]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[77]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[78]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[79]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[80]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[81]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[82]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[83]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[84]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[85]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[86]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[87]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[88]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[89]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[90]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[91]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[92]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[93]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[94]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[95]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[96]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[97]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[98]" EngineeringUnitId="1" />
+        <Variable Name="linGauge[99]" EngineeringUnitId="1" />
+      </Variable>
+      <Variable Name="ListBoxStr" RecursiveEnable="1" />
+      <Variable Name="MpSequenceCore_0">
+        <Variable Name="MpLink">
+          <Variable Name="Internal" />
+        </Variable>
+        <Variable Name="Enable" />
+        <Variable Name="ErrorReset" />
+        <Variable Name="Parameters">
+          <Variable Name="Sequence" />
+          <Variable Name="InitSequence" />
+          <Variable Name="ExitSequence" />
+          <Variable Name="Start">
+            <Variable Name="Mode" />
+            <Variable Name="Step" />
+          </Variable>
+          <Variable Name="Stop">
+            <Variable Name="Mode" />
+          </Variable>
+          <Variable Name="Suspend">
+            <Variable Name="Mode" />
+          </Variable>
+          <Variable Name="Manual">
+            <Variable Name="Command" />
+          </Variable>
+          <Variable Name="SingleCommand">
+            <Variable Name="Command" />
+            <Variable Name="ParametersArraySize" />
+            <Variable Name="Parameters" />
+          </Variable>
+        </Variable>
+        <Variable Name="Update" />
+        <Variable Name="Mode" />
+        <Variable Name="Start" />
+        <Variable Name="Stop" />
+        <Variable Name="Suspend" />
+        <Variable Name="Resume" />
+        <Variable Name="Import" />
+        <Variable Name="Export" />
+        <Variable Name="Active" />
+        <Variable Name="Error" />
+        <Variable Name="StatusID" />
+        <Variable Name="UpdateDone" />
+        <Variable Name="Running" />
+        <Variable Name="Suspended" />
+        <Variable Name="Stopped" />
+        <Variable Name="Info">
+          <Variable Name="ReadyToStart" />
+          <Variable Name="ReadyToResume" />
+          <Variable Name="ActiveSteps" />
+          <Variable Name="ActiveCommands" />
+          <Variable Name="ElapsedTime" />
+          <Variable Name="Cycle">
+            <Variable Name="Count" />
+          </Variable>
+          <Variable Name="Diag">
+            <Variable Name="StatusID">
+              <Variable Name="ID" />
+              <Variable Name="Severity" />
+            </Variable>
+          </Variable>
+        </Variable>
+      </Variable>
+      <Variable Name="numIn" RecursiveEnable="1" />
+      <Variable Name="numOut" RecursiveEnable="1" />
+      <Variable Name="Output" RecursiveEnable="1" />
+      <Variable Name="Parameters">
+        <Variable Name="Sequence" />
+        <Variable Name="InitSequence" />
+        <Variable Name="ExitSequence" />
+        <Variable Name="Start">
+          <Variable Name="Mode" />
+          <Variable Name="Step" />
+        </Variable>
+        <Variable Name="Stop">
+          <Variable Name="Mode" />
+        </Variable>
+        <Variable Name="Suspend">
+          <Variable Name="Mode" />
+        </Variable>
+        <Variable Name="Manual">
+          <Variable Name="Command" />
+        </Variable>
+        <Variable Name="SingleCommand">
+          <Variable Name="Command" />
+          <Variable Name="ParametersArraySize" />
+          <Variable Name="Parameters" />
+        </Variable>
+      </Variable>
+      <Variable Name="ParameterStructure">
+        <Variable Name="TargetPosition" />
+      </Variable>
+      <Variable Name="password" RecursiveEnable="1" />
+      <Variable Name="perfOut" RecursiveEnable="1" />
+      <Variable Name="pieChart" RecursiveEnable="1" />
+      <Variable Name="prBar" RecursiveEnable="1" />
+      <Variable Name="radGauge" RecursiveEnable="1" EngineeringUnitId="2">
+        <Variable Name="radGauge[0]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[1]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[2]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[3]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[4]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[5]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[6]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[7]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[8]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[9]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[10]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[11]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[12]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[13]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[14]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[15]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[16]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[17]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[18]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[19]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[20]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[21]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[22]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[23]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[24]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[25]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[26]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[27]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[28]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[29]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[30]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[31]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[32]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[33]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[34]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[35]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[36]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[37]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[38]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[39]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[40]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[41]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[42]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[43]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[44]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[45]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[46]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[47]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[48]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[49]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[50]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[51]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[52]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[53]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[54]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[55]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[56]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[57]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[58]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[59]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[60]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[61]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[62]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[63]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[64]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[65]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[66]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[67]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[68]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[69]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[70]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[71]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[72]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[73]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[74]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[75]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[76]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[77]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[78]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[79]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[80]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[81]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[82]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[83]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[84]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[85]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[86]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[87]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[88]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[89]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[90]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[91]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[92]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[93]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[94]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[95]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[96]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[97]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[98]" EngineeringUnitId="2" />
+        <Variable Name="radGauge[99]" EngineeringUnitId="2" />
+      </Variable>
+      <Variable Name="radioButt" RecursiveEnable="1" />
+      <Variable Name="selectedIndex" RecursiveEnable="1" />
+      <Variable Name="sequencerStart" />
+      <Variable Name="ShowButton" RecursiveEnable="1" />
+      <Variable Name="textIn" RecursiveEnable="1" />
+      <Variable Name="TimeLineStr" RecursiveEnable="1" />
+      <Variable Name="toggSwitch" RecursiveEnable="1" />
+      <Variable Name="username" RecursiveEnable="1" />
+      <Variable Name="x" RecursiveEnable="1" />
+      <Variable Name="XAxis" RecursiveEnable="1" EURangesId="1" EngineeringUnitId="1">
+        <Variable Name="XAxis[0]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[1]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[2]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[3]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[4]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[5]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[6]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[7]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[8]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[9]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[10]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[11]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[12]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[13]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[14]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[15]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[16]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[17]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[18]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[19]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[20]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[21]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[22]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[23]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[24]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[25]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[26]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[27]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[28]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[29]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[30]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[31]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[32]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[33]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[34]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[35]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[36]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[37]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[38]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[39]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[40]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[41]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[42]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[43]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[44]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[45]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[46]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[47]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[48]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[49]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[50]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[51]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[52]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[53]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[54]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[55]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[56]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[57]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[58]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[59]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[60]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[61]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[62]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[63]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[64]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[65]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[66]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[67]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[68]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[69]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[70]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[71]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[72]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[73]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[74]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[75]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[76]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[77]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[78]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[79]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[80]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[81]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[82]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[83]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[84]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[85]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[86]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[87]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[88]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[89]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[90]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[91]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[92]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[93]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[94]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[95]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[96]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[97]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[98]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxis[99]" EURangesId="1" EngineeringUnitId="1" />
+      </Variable>
+      <Variable Name="XAxisStep" RecursiveEnable="1" EURangesId="1" EngineeringUnitId="1">
+        <Variable Name="XAxisStep[0]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[1]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[2]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[3]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[4]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[5]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[6]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[7]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[8]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[9]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[10]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[11]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[12]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[13]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[14]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[15]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[16]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[17]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[18]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[19]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[20]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[21]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[22]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[23]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[24]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[25]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[26]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[27]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[28]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[29]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[30]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[31]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[32]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[33]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[34]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[35]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[36]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[37]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[38]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[39]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[40]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[41]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[42]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[43]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[44]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[45]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[46]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[47]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[48]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[49]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[50]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[51]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[52]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[53]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[54]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[55]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[56]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[57]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[58]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[59]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[60]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[61]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[62]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[63]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[64]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[65]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[66]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[67]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[68]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[69]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[70]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[71]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[72]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[73]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[74]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[75]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[76]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[77]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[78]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[79]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[80]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[81]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[82]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[83]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[84]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[85]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[86]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[87]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[88]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[89]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[90]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[91]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[92]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[93]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[94]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[95]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[96]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[97]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[98]" EURangesId="1" EngineeringUnitId="1" />
+        <Variable Name="XAxisStep[99]" EURangesId="1" EngineeringUnitId="1" />
+      </Variable>
+      <Variable Name="y" RecursiveEnable="1" />
+      <Variable Name="YAxis" RecursiveEnable="1" EURangesId="2" EngineeringUnitId="3">
+        <Variable Name="YAxis[0]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[1]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[2]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[3]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[4]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[5]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[6]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[7]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[8]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[9]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[10]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[11]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[12]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[13]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[14]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[15]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[16]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[17]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[18]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[19]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[20]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[21]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[22]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[23]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[24]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[25]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[26]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[27]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[28]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[29]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[30]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[31]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[32]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[33]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[34]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[35]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[36]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[37]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[38]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[39]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[40]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[41]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[42]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[43]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[44]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[45]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[46]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[47]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[48]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[49]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[50]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[51]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[52]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[53]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[54]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[55]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[56]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[57]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[58]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[59]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[60]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[61]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[62]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[63]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[64]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[65]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[66]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[67]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[68]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[69]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[70]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[71]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[72]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[73]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[74]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[75]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[76]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[77]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[78]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[79]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[80]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[81]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[82]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[83]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[84]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[85]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[86]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[87]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[88]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[89]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[90]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[91]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[92]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[93]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[94]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[95]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[96]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[97]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[98]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxis[99]" EURangesId="2" EngineeringUnitId="3" />
+      </Variable>
+      <Variable Name="YAxisStep" RecursiveEnable="1" EURangesId="2" EngineeringUnitId="3">
+        <Variable Name="YAxisStep[0]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[1]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[2]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[3]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[4]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[5]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[6]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[7]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[8]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[9]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[10]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[11]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[12]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[13]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[14]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[15]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[16]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[17]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[18]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[19]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[20]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[21]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[22]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[23]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[24]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[25]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[26]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[27]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[28]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[29]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[30]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[31]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[32]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[33]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[34]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[35]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[36]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[37]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[38]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[39]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[40]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[41]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[42]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[43]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[44]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[45]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[46]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[47]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[48]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[49]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[50]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[51]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[52]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[53]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[54]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[55]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[56]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[57]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[58]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[59]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[60]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[61]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[62]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[63]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[64]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[65]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[66]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[67]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[68]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[69]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[70]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[71]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[72]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[73]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[74]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[75]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[76]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[77]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[78]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[79]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[80]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[81]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[82]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[83]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[84]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[85]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[86]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[87]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[88]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[89]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[90]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[91]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[92]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[93]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[94]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[95]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[96]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[97]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[98]" EURangesId="2" EngineeringUnitId="3" />
+        <Variable Name="YAxisStep[99]" EURangesId="2" EngineeringUnitId="3" />
+      </Variable>
+    </Task>
+    <Task Name="StressTask">
+      <Variable Name="MAXBINDING" />
+      <Variable Name="StressMain">
+        <Variable Name="IndexBinding" />
+        <Variable Name="Index" />
+        <Variable Name="MaxIndex" />
+        <Variable Name="BindingArray" RecursiveEnable="1" />
+      </Variable>
+    </Task>
+    <Task Name="AlarmCtrl">
+      <Variable Name="AlarmResetStatus" />
+      <Variable Name="AlarmXSetStatus" />
+      <Variable Name="MpAlarmXCore_0" RecursiveEnable="1">
+        <Variable Name="MpLink">
+          <Variable Name="Internal" />
+        </Variable>
+        <Variable Name="Enable" />
+        <Variable Name="ErrorReset" />
+        <Variable Name="Active" />
+        <Variable Name="Error" />
+        <Variable Name="StatusID" />
+        <Variable Name="ActiveAlarms" />
+        <Variable Name="PendingAlarms" />
+        <Variable Name="Info">
+          <Variable Name="Diag">
+            <Variable Name="StatusID">
+              <Variable Name="ID" />
+              <Variable Name="Severity" />
+            </Variable>
+          </Variable>
+        </Variable>
+      </Variable>
+      <Variable Name="MpAlarmXHistory_0" RecursiveEnable="1">
+        <Variable Name="MpLink">
+          <Variable Name="Internal" />
+        </Variable>
+        <Variable Name="Enable" />
+        <Variable Name="ErrorReset" />
+        <Variable Name="DeviceName" />
+        <Variable Name="Language" />
+        <Variable Name="Export" />
+        <Variable Name="Active" />
+        <Variable Name="Error" />
+        <Variable Name="StatusID" />
+        <Variable Name="CommandBusy" />
+        <Variable Name="CommandDone" />
+        <Variable Name="Info">
+          <Variable Name="Diag">
+            <Variable Name="StatusID">
+              <Variable Name="ID" />
+              <Variable Name="Severity" />
+            </Variable>
+          </Variable>
+        </Variable>
+      </Variable>
+      <Variable Name="UserAlarm" />
+    </Task>
+    <Task Name="Data">
+      <Variable Name="Input" />
+      <Variable Name="Output" />
+    </Task>
+    <Task Name="LadderEdit">
+      <Variable Name="MpCodeBoxCore_0" RecursiveEnable="1">
+        <Variable Name="MpLink">
+          <Variable Name="Internal" />
+        </Variable>
+        <Variable Name="Enable" />
+        <Variable Name="ErrorReset" />
+        <Variable Name="Programs">
+          <Variable Name="Name" />
+        </Variable>
+        <Variable Name="Start" />
+        <Variable Name="Stop" />
+        <Variable Name="Active" />
+        <Variable Name="Error" />
+        <Variable Name="StatusID" />
+        <Variable Name="Running" />
+        <Variable Name="CommandBusy" />
+        <Variable Name="Info">
+          <Variable Name="NumberOfActivePrograms" />
+          <Variable Name="Program" />
+          <Variable Name="Diag">
+            <Variable Name="StatusID">
+              <Variable Name="ID" />
+              <Variable Name="Severity" />
+            </Variable>
+          </Variable>
+        </Variable>
+      </Variable>
+    </Task>
+    <Task Name="AuditList">
+      <Variable Name="CommentVar" />
+      <Variable Name="CustomEventStatus" />
+      <Variable Name="MessageVar" />
+      <Variable Name="MpAuditTrail_0">
+        <Variable Name="MpLink">
+          <Variable Name="Internal" />
+        </Variable>
+        <Variable Name="Enable" />
+        <Variable Name="ErrorReset" />
+        <Variable Name="Language" />
+        <Variable Name="DeviceName" />
+        <Variable Name="Export" />
+        <Variable Name="ExportArchive" />
+        <Variable Name="Active" />
+        <Variable Name="Error" />
+        <Variable Name="StatusID" />
+        <Variable Name="CommandBusy" />
+        <Variable Name="CommandDone" />
+        <Variable Name="CurrentRecord" />
+        <Variable Name="ArchiveAvailable" />
+        <Variable Name="Info">
+          <Variable Name="NumberArchives" />
+          <Variable Name="Diag">
+            <Variable Name="StatusID">
+              <Variable Name="ID" />
+              <Variable Name="Severity" />
+            </Variable>
+          </Variable>
+        </Variable>
+      </Variable>
+      <Variable Name="TriggerEvent" />
+      <Variable Name="TypeVar" />
+    </Task>
+    <Task Name="CpuState">
+      <Variable Name="bCpcInfoSendError" />
+      <Variable Name="CfgGetIPAddr_0">
+        <Variable Name="enable" />
+        <Variable Name="pDevice" />
+        <Variable Name="pIPAddr" />
+        <Variable Name="Len" />
+        <Variable Name="status" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="CpcInfo">
+        <Variable Name="Version" />
+      </Variable>
+      <Variable Name="i" />
+      <Variable Name="InterfaceVersion" />
+      <Variable Name="j" />
+      <Variable Name="LogMsg" />
+      <Variable Name="OldOnlineState" />
+      <Variable Name="OwnIpAdr" />
+      <Variable Name="PackageCnt" />
+      <Variable Name="pCpuData">
+        <Variable Name="IpAddr" />
+        <Variable Name="TestSettings">
+          <Variable Name="Setup" />
+        </Variable>
+        <Variable Name="CmdToClient">
+          <Variable Name="bSend" />
+          <Variable Name="Data">
+            <Variable Name="Cmd" />
+            <Variable Name="CmdData" />
+            <Variable Name="InternalID" />
+          </Variable>
+          <Variable Name="Status">
+            <Variable Name="ActCmd" />
+            <Variable Name="InternalID" />
+            <Variable Name="bBusy" />
+            <Variable Name="bError" />
+            <Variable Name="bTimeOut" />
+            <Variable Name="bFinished" />
+            <Variable Name="bReseted" />
+          </Variable>
+        </Variable>
+        <Variable Name="CmdFromClient">
+          <Variable Name="Data">
+            <Variable Name="Cmd" />
+            <Variable Name="CmdData" />
+            <Variable Name="InternalID" />
+          </Variable>
+          <Variable Name="Status">
+            <Variable Name="ActCmd" />
+            <Variable Name="InternalID" />
+            <Variable Name="bBusy" />
+            <Variable Name="bError" />
+            <Variable Name="bTimeOut" />
+            <Variable Name="bFinished" />
+            <Variable Name="bReseted" />
+            <Variable Name="bRunning" />
+          </Variable>
+        </Variable>
+        <Variable Name="Status">
+          <Variable Name="ArVersion" />
+          <Variable Name="AsVersion" />
+          <Variable Name="CpuType" />
+          <Variable Name="OnlineState" />
+          <Variable Name="ActTestCnt" />
+          <Variable Name="bTestStarted" />
+          <Variable Name="Test">
+            <Variable Name="TestState" />
+            <Variable Name="ControlStep" />
+            <Variable Name="ActiveSetupIdx" />
+            <Variable Name="Setup" />
+          </Variable>
+          <Variable Name="User">
+            <Variable Name="Text" />
+          </Variable>
+        </Variable>
+        <Variable Name="CheckReconnection">
+          <Variable Name="bStart" />
+          <Variable Name="bReconnectFailed" />
+          <Variable Name="Cnt" />
+          <Variable Name="OverAllCnt" />
+          <Variable Name="TON_0">
+            <Variable Name="IN" />
+            <Variable Name="PT" />
+            <Variable Name="Q" />
+            <Variable Name="ET" />
+            <Variable Name="StartTime" />
+            <Variable Name="M" />
+            <Variable Name="Restart" />
+          </Variable>
+        </Variable>
+        <Variable Name="Intern">
+          <Variable Name="bResetNextSetup" />
+          <Variable Name="DestinationName" />
+          <Variable Name="SourceName" />
+          <Variable Name="DirRename_0">
+            <Variable Name="enable" />
+            <Variable Name="pDevice" />
+            <Variable Name="pName" />
+            <Variable Name="pNewName" />
+            <Variable Name="status" />
+            <Variable Name="i_state" />
+            <Variable Name="i_result" />
+            <Variable Name="i_tmp" />
+          </Variable>
+          <Variable Name="CmdStep">
+            <Variable Name="Text" />
+            <Variable Name="No" />
+          </Variable>
+          <Variable Name="TON_0">
+            <Variable Name="IN" />
+            <Variable Name="PT" />
+            <Variable Name="Q" />
+            <Variable Name="ET" />
+            <Variable Name="StartTime" />
+            <Variable Name="M" />
+            <Variable Name="Restart" />
+          </Variable>
+        </Variable>
+      </Variable>
+      <Variable Name="pUdpAliveV0">
+        <Variable Name="Cpu">
+          <Variable Name="Name" />
+          <Variable Name="ArVersion" />
+          <Variable Name="AsVersion" />
+          <Variable Name="CpuType" />
+          <Variable Name="ActCnt" />
+        </Variable>
+        <Variable Name="Test">
+          <Variable Name="TestState" />
+          <Variable Name="ControlStep" />
+          <Variable Name="ActTestCase" />
+          <Variable Name="ActTestCaseStep" />
+          <Variable Name="SetCnt" />
+          <Variable Name="ActCnt" />
+          <Variable Name="bTestFailed" />
+        </Variable>
+        <Variable Name="User">
+          <Variable Name="Text" />
+        </Variable>
+      </Variable>
+      <Variable Name="pUdpAliveV1">
+        <Variable Name="FrameworkData" />
+        <Variable Name="FrameworkVersion" />
+        <Variable Name="Cpu">
+          <Variable Name="Name" />
+          <Variable Name="ArVersion" />
+          <Variable Name="AsVersion" />
+          <Variable Name="CpuType" />
+          <Variable Name="ActCnt" />
+        </Variable>
+        <Variable Name="Test">
+          <Variable Name="TestState" />
+          <Variable Name="ControlStep" />
+          <Variable Name="ActiveSetupIdx" />
+          <Variable Name="Setup" />
+        </Variable>
+        <Variable Name="User">
+          <Variable Name="Text" />
+        </Variable>
+      </Variable>
+      <Variable Name="ReceiveIp" />
+      <Variable Name="RecvBuffer" />
+      <Variable Name="Step">
+        <Variable Name="Text" />
+        <Variable Name="No" />
+      </Variable>
+      <Variable Name="StepCpcInfo">
+        <Variable Name="Text" />
+        <Variable Name="No" />
+      </Variable>
+      <Variable Name="TeleCnt" />
+      <Variable Name="TmpStr" />
+      <Variable Name="TON_0" />
+      <Variable Name="TON_CpcInterval">
+        <Variable Name="IN" />
+        <Variable Name="PT" />
+        <Variable Name="Q" />
+        <Variable Name="ET" />
+        <Variable Name="StartTime" />
+        <Variable Name="M" />
+        <Variable Name="Restart" />
+      </Variable>
+      <Variable Name="UdpAliveData">
+        <Variable Name="FrameworkData" />
+        <Variable Name="FrameworkVersion" />
+        <Variable Name="Cpu">
+          <Variable Name="Name" />
+          <Variable Name="ArVersion" />
+          <Variable Name="AsVersion" />
+          <Variable Name="CpuType" />
+          <Variable Name="ActCnt" />
+        </Variable>
+        <Variable Name="Test">
+          <Variable Name="TestState" />
+          <Variable Name="ControlStep" />
+          <Variable Name="ActiveSetupIdx" />
+          <Variable Name="Setup" />
+        </Variable>
+        <Variable Name="User">
+          <Variable Name="Text" />
+        </Variable>
+      </Variable>
+      <Variable Name="UdpOpen_0">
+        <Variable Name="enable" />
+        <Variable Name="pIfAddr" />
+        <Variable Name="port" />
+        <Variable Name="options" />
+        <Variable Name="status" />
+        <Variable Name="ident" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="UdpOpen_1">
+        <Variable Name="enable" />
+        <Variable Name="pIfAddr" />
+        <Variable Name="port" />
+        <Variable Name="options" />
+        <Variable Name="status" />
+        <Variable Name="ident" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="UdpRecv_0">
+        <Variable Name="enable" />
+        <Variable Name="ident" />
+        <Variable Name="pData" />
+        <Variable Name="datamax" />
+        <Variable Name="flags" />
+        <Variable Name="pIpAddr" />
+        <Variable Name="status" />
+        <Variable Name="recvlen" />
+        <Variable Name="port" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="UdpSend_0">
+        <Variable Name="enable" />
+        <Variable Name="ident" />
+        <Variable Name="pHost" />
+        <Variable Name="port" />
+        <Variable Name="pData" />
+        <Variable Name="datalen" />
+        <Variable Name="flags" />
+        <Variable Name="status" />
+        <Variable Name="sentlen" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="UdpSend_1">
+        <Variable Name="enable" />
+        <Variable Name="ident" />
+        <Variable Name="pHost" />
+        <Variable Name="port" />
+        <Variable Name="pData" />
+        <Variable Name="datalen" />
+        <Variable Name="flags" />
+        <Variable Name="status" />
+        <Variable Name="sentlen" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+    </Task>
+    <Task Name="CmdToMaste">
+      <Variable Name="bCmdActive" />
+      <Variable Name="bCpuSwitchTestsystemPowerfail" />
+      <Variable Name="bFirstToggleFinished" />
+      <Variable Name="bLogEntryCheckReconnection" />
+      <Variable Name="CfgGetIPAddr_0">
+        <Variable Name="enable" />
+        <Variable Name="pDevice" />
+        <Variable Name="pIPAddr" />
+        <Variable Name="Len" />
+        <Variable Name="status" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="Cnt" />
+      <Variable Name="DefaultPowerfailTime_ms" />
+      <Variable Name="Description" />
+      <Variable Name="DTGetTime_0">
+        <Variable Name="enable" />
+        <Variable Name="status" />
+        <Variable Name="DT1" />
+      </Variable>
+      <Variable Name="FileCloseStatus" />
+      <Variable Name="GPI_SaveRetainVarEx_0">
+        <Variable Name="bEnable" />
+        <Variable Name="pIdent" />
+        <Variable Name="pFileName" />
+        <Variable Name="pDevice" />
+        <Variable Name="Option" />
+        <Variable Name="status" />
+      </Variable>
+      <Variable Name="i" />
+      <Variable Name="LogMsg" />
+      <Variable Name="OldCmdFromClientStatus" />
+      <Variable Name="pCpuData">
+        <Variable Name="IpAddr" />
+        <Variable Name="TestSettings">
+          <Variable Name="Setup" />
+        </Variable>
+        <Variable Name="CmdToClient">
+          <Variable Name="bSend" />
+          <Variable Name="Data">
+            <Variable Name="Cmd" />
+            <Variable Name="CmdData" />
+            <Variable Name="InternalID" />
+          </Variable>
+          <Variable Name="Status">
+            <Variable Name="ActCmd" />
+            <Variable Name="InternalID" />
+            <Variable Name="bBusy" />
+            <Variable Name="bError" />
+            <Variable Name="bTimeOut" />
+            <Variable Name="bFinished" />
+            <Variable Name="bReseted" />
+          </Variable>
+        </Variable>
+        <Variable Name="CmdFromClient">
+          <Variable Name="Data">
+            <Variable Name="Cmd" />
+            <Variable Name="CmdData" />
+            <Variable Name="InternalID" />
+          </Variable>
+          <Variable Name="Status">
+            <Variable Name="ActCmd" />
+            <Variable Name="InternalID" />
+            <Variable Name="bBusy" />
+            <Variable Name="bError" />
+            <Variable Name="bTimeOut" />
+            <Variable Name="bFinished" />
+            <Variable Name="bReseted" />
+            <Variable Name="bRunning" />
+          </Variable>
+        </Variable>
+        <Variable Name="Status">
+          <Variable Name="ArVersion" />
+          <Variable Name="AsVersion" />
+          <Variable Name="CpuType" />
+          <Variable Name="OnlineState" />
+          <Variable Name="ActTestCnt" />
+          <Variable Name="bTestStarted" />
+          <Variable Name="Test">
+            <Variable Name="TestState" />
+            <Variable Name="ControlStep" />
+            <Variable Name="ActiveSetupIdx" />
+            <Variable Name="Setup" />
+          </Variable>
+          <Variable Name="User">
+            <Variable Name="Text" />
+          </Variable>
+        </Variable>
+        <Variable Name="CheckReconnection">
+          <Variable Name="bStart" />
+          <Variable Name="bReconnectFailed" />
+          <Variable Name="Cnt" />
+          <Variable Name="OverAllCnt" />
+          <Variable Name="TON_0">
+            <Variable Name="IN" />
+            <Variable Name="PT" />
+            <Variable Name="Q" />
+            <Variable Name="ET" />
+            <Variable Name="StartTime" />
+            <Variable Name="M" />
+            <Variable Name="Restart" />
+          </Variable>
+        </Variable>
+        <Variable Name="Intern">
+          <Variable Name="bResetNextSetup" />
+          <Variable Name="DestinationName" />
+          <Variable Name="SourceName" />
+          <Variable Name="DirRename_0">
+            <Variable Name="enable" />
+            <Variable Name="pDevice" />
+            <Variable Name="pName" />
+            <Variable Name="pNewName" />
+            <Variable Name="status" />
+            <Variable Name="i_state" />
+            <Variable Name="i_result" />
+            <Variable Name="i_tmp" />
+          </Variable>
+          <Variable Name="CmdStep">
+            <Variable Name="Text" />
+            <Variable Name="No" />
+          </Variable>
+          <Variable Name="TON_0">
+            <Variable Name="IN" />
+            <Variable Name="PT" />
+            <Variable Name="Q" />
+            <Variable Name="ET" />
+            <Variable Name="StartTime" />
+            <Variable Name="M" />
+            <Variable Name="Restart" />
+          </Variable>
+        </Variable>
+      </Variable>
+      <Variable Name="pReceiveData">
+        <Variable Name="Cmd" />
+        <Variable Name="CmdData" />
+        <Variable Name="InternalID" />
+      </Variable>
+      <Variable Name="ReceiveBuffer" />
+      <Variable Name="ReceiveIP" />
+      <Variable Name="RestartTimer" />
+      <Variable Name="RTInfo_0">
+        <Variable Name="enable" />
+        <Variable Name="status" />
+        <Variable Name="cycle_time" />
+        <Variable Name="init_reason" />
+        <Variable Name="task_class" />
+      </Variable>
+      <Variable Name="Step">
+        <Variable Name="Text" />
+        <Variable Name="No" />
+      </Variable>
+      <Variable Name="TmpStr" />
+      <Variable Name="TON_SendStatus" />
+      <Variable Name="TON_SwitchOnDelay" />
+      <Variable Name="UdpOpen_0">
+        <Variable Name="enable" />
+        <Variable Name="pIfAddr" />
+        <Variable Name="port" />
+        <Variable Name="options" />
+        <Variable Name="status" />
+        <Variable Name="ident" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="UdpRecv_0">
+        <Variable Name="enable" />
+        <Variable Name="ident" />
+        <Variable Name="pData" />
+        <Variable Name="datamax" />
+        <Variable Name="flags" />
+        <Variable Name="pIpAddr" />
+        <Variable Name="status" />
+        <Variable Name="recvlen" />
+        <Variable Name="port" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="UdpSend_0">
+        <Variable Name="enable" />
+        <Variable Name="ident" />
+        <Variable Name="pHost" />
+        <Variable Name="port" />
+        <Variable Name="pData" />
+        <Variable Name="datalen" />
+        <Variable Name="flags" />
+        <Variable Name="status" />
+        <Variable Name="sentlen" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="UdpSend_State" />
+      <Variable Name="x" />
+      <Variable Name="y" />
+    </Task>
+    <Task Name="CmdToClien">
+      <Variable Name="CfgGetIPAddr_0">
+        <Variable Name="enable" />
+        <Variable Name="pDevice" />
+        <Variable Name="pIPAddr" />
+        <Variable Name="Len" />
+        <Variable Name="status" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="i" />
+      <Variable Name="LogMsg" />
+      <Variable Name="OldCmdFromMaster">
+        <Variable Name="Data">
+          <Variable Name="Cmd" />
+          <Variable Name="CmdData" />
+          <Variable Name="InternalID" />
+        </Variable>
+        <Variable Name="Status">
+          <Variable Name="ActCmd" />
+          <Variable Name="InternalID" />
+          <Variable Name="bBusy" />
+          <Variable Name="bError" />
+          <Variable Name="bTimeOut" />
+          <Variable Name="bFinished" />
+          <Variable Name="bReseted" />
+        </Variable>
+      </Variable>
+      <Variable Name="OwnIpAdr" />
+      <Variable Name="pCmd">
+        <Variable Name="Data">
+          <Variable Name="Cmd" />
+          <Variable Name="CmdData" />
+          <Variable Name="InternalID" />
+        </Variable>
+        <Variable Name="Status">
+          <Variable Name="ActCmd" />
+          <Variable Name="InternalID" />
+          <Variable Name="bBusy" />
+          <Variable Name="bError" />
+          <Variable Name="bTimeOut" />
+          <Variable Name="bFinished" />
+          <Variable Name="bReseted" />
+        </Variable>
+      </Variable>
+      <Variable Name="pCpuData">
+        <Variable Name="IpAddr" />
+        <Variable Name="TestSettings">
+          <Variable Name="Setup" />
+        </Variable>
+        <Variable Name="CmdToClient">
+          <Variable Name="bSend" />
+          <Variable Name="Data">
+            <Variable Name="Cmd" />
+            <Variable Name="CmdData" />
+            <Variable Name="InternalID" />
+          </Variable>
+          <Variable Name="Status">
+            <Variable Name="ActCmd" />
+            <Variable Name="InternalID" />
+            <Variable Name="bBusy" />
+            <Variable Name="bError" />
+            <Variable Name="bTimeOut" />
+            <Variable Name="bFinished" />
+            <Variable Name="bReseted" />
+          </Variable>
+        </Variable>
+        <Variable Name="CmdFromClient">
+          <Variable Name="Data">
+            <Variable Name="Cmd" />
+            <Variable Name="CmdData" />
+            <Variable Name="InternalID" />
+          </Variable>
+          <Variable Name="Status">
+            <Variable Name="ActCmd" />
+            <Variable Name="InternalID" />
+            <Variable Name="bBusy" />
+            <Variable Name="bError" />
+            <Variable Name="bTimeOut" />
+            <Variable Name="bFinished" />
+            <Variable Name="bReseted" />
+            <Variable Name="bRunning" />
+          </Variable>
+        </Variable>
+        <Variable Name="Status">
+          <Variable Name="ArVersion" />
+          <Variable Name="AsVersion" />
+          <Variable Name="CpuType" />
+          <Variable Name="OnlineState" />
+          <Variable Name="ActTestCnt" />
+          <Variable Name="bTestStarted" />
+          <Variable Name="Test">
+            <Variable Name="TestState" />
+            <Variable Name="ControlStep" />
+            <Variable Name="ActiveSetupIdx" />
+            <Variable Name="Setup" />
+          </Variable>
+          <Variable Name="User">
+            <Variable Name="Text" />
+          </Variable>
+        </Variable>
+        <Variable Name="CheckReconnection">
+          <Variable Name="bStart" />
+          <Variable Name="bReconnectFailed" />
+          <Variable Name="Cnt" />
+          <Variable Name="OverAllCnt" />
+          <Variable Name="TON_0">
+            <Variable Name="IN" />
+            <Variable Name="PT" />
+            <Variable Name="Q" />
+            <Variable Name="ET" />
+            <Variable Name="StartTime" />
+            <Variable Name="M" />
+            <Variable Name="Restart" />
+          </Variable>
+        </Variable>
+        <Variable Name="Intern">
+          <Variable Name="bResetNextSetup" />
+          <Variable Name="DestinationName" />
+          <Variable Name="SourceName" />
+          <Variable Name="DirRename_0">
+            <Variable Name="enable" />
+            <Variable Name="pDevice" />
+            <Variable Name="pName" />
+            <Variable Name="pNewName" />
+            <Variable Name="status" />
+            <Variable Name="i_state" />
+            <Variable Name="i_result" />
+            <Variable Name="i_tmp" />
+          </Variable>
+          <Variable Name="CmdStep">
+            <Variable Name="Text" />
+            <Variable Name="No" />
+          </Variable>
+          <Variable Name="TON_0">
+            <Variable Name="IN" />
+            <Variable Name="PT" />
+            <Variable Name="Q" />
+            <Variable Name="ET" />
+            <Variable Name="StartTime" />
+            <Variable Name="M" />
+            <Variable Name="Restart" />
+          </Variable>
+        </Variable>
+      </Variable>
+      <Variable Name="ReceiveBuffer" />
+      <Variable Name="ReceiveIP" />
+      <Variable Name="Step">
+        <Variable Name="Text" />
+        <Variable Name="No" />
+      </Variable>
+      <Variable Name="TmpStr" />
+      <Variable Name="TON_0" />
+      <Variable Name="TON_SendStatus">
+        <Variable Name="IN" />
+        <Variable Name="PT" />
+        <Variable Name="Q" />
+        <Variable Name="ET" />
+        <Variable Name="StartTime" />
+        <Variable Name="M" />
+        <Variable Name="Restart" />
+      </Variable>
+      <Variable Name="UdpOpen_0">
+        <Variable Name="enable" />
+        <Variable Name="pIfAddr" />
+        <Variable Name="port" />
+        <Variable Name="options" />
+        <Variable Name="status" />
+        <Variable Name="ident" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="UdpRecv_0">
+        <Variable Name="enable" />
+        <Variable Name="ident" />
+        <Variable Name="pData" />
+        <Variable Name="datamax" />
+        <Variable Name="flags" />
+        <Variable Name="pIpAddr" />
+        <Variable Name="status" />
+        <Variable Name="recvlen" />
+        <Variable Name="port" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="UdpSend_0">
+        <Variable Name="enable" />
+        <Variable Name="ident" />
+        <Variable Name="pHost" />
+        <Variable Name="port" />
+        <Variable Name="pData" />
+        <Variable Name="datalen" />
+        <Variable Name="flags" />
+        <Variable Name="status" />
+        <Variable Name="sentlen" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="UdpSend_Cmd" />
+      <Variable Name="y" />
+    </Task>
+    <Task Name="LogFile">
+      <Variable Name="GPI_ArLogCyclic_0">
+        <Variable Name="enable" />
+        <Variable Name="Ident" />
+        <Variable Name="status" />
+      </Variable>
+      <Variable Name="InitLogStatus" />
+      <Variable Name="LocalIdent" />
+      <Variable Name="LogOptions">
+        <Variable Name="pFaultSumIdent" />
+        <Variable Name="pTestSumIdent" />
+      </Variable>
+      <Variable Name="Status" />
+    </Task>
+    <Task Name="TestContro">
+      <Variable Name="ActRepeatCnt" />
+      <Variable Name="AttachCnt" />
+      <Variable Name="bAllStartedTestsFinished" />
+      <Variable Name="bFound" />
+      <Variable Name="bNoSequenceFile" />
+      <Variable Name="bRebootByFrameWork" />
+      <Variable Name="BufferStatus" />
+      <Variable Name="CaseDataAdr" />
+      <Variable Name="DataLen" />
+      <Variable Name="DataTyp" />
+      <Variable Name="DeleteArLog_0">
+        <Variable Name="enable" />
+        <Variable Name="ArLogSystem" />
+        <Variable Name="ArLogUser" />
+        <Variable Name="ArLogSafety" />
+        <Variable Name="ArLogFieldbus" />
+        <Variable Name="ArLogRedundancy" />
+        <Variable Name="ArLogMapp" />
+        <Variable Name="ArLogGmc" />
+        <Variable Name="status" />
+        <Variable Name="Step">
+          <Variable Name="No" />
+          <Variable Name="Text" />
+        </Variable>
+      </Variable>
+      <Variable Name="Description" />
+      <Variable Name="DestinationFolder" />
+      <Variable Name="DevLink_0">
+        <Variable Name="enable" />
+        <Variable Name="pDevice" />
+        <Variable Name="pParam" />
+        <Variable Name="status" />
+        <Variable Name="handle" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="DevMemInfo_0">
+        <Variable Name="enable" />
+        <Variable Name="pDevice" />
+        <Variable Name="status" />
+        <Variable Name="freemem" />
+        <Variable Name="memsize" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="DevParameter" />
+      <Variable Name="DirCopy_0">
+        <Variable Name="enable" />
+        <Variable Name="pSrcDev" />
+        <Variable Name="pSrcDir" />
+        <Variable Name="pDestDev" />
+        <Variable Name="pDestDir" />
+        <Variable Name="option" />
+        <Variable Name="status" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="DirCreate_0">
+        <Variable Name="enable" />
+        <Variable Name="pDevice" />
+        <Variable Name="pName" />
+        <Variable Name="status" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="DirDeleteEx_0">
+        <Variable Name="enable" />
+        <Variable Name="pDevice" />
+        <Variable Name="pName" />
+        <Variable Name="status" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="ErrorStep">
+        <Variable Name="Text" />
+        <Variable Name="No" />
+      </Variable>
+      <Variable Name="FileCloseStatus" />
+      <Variable Name="GPI_ReadRetainVar_0">
+        <Variable Name="bEnable" />
+        <Variable Name="pIdent" />
+        <Variable Name="pFileName" />
+        <Variable Name="pDevice" />
+        <Variable Name="status" />
+      </Variable>
+      <Variable Name="GPI_SaveRetainVarEx_0">
+        <Variable Name="bEnable" />
+        <Variable Name="pIdent" />
+        <Variable Name="pFileName" />
+        <Variable Name="pDevice" />
+        <Variable Name="Option" />
+        <Variable Name="status" />
+      </Variable>
+      <Variable Name="GPI_SeqGetTestCase_0">
+        <Variable Name="Enable" />
+        <Variable Name="Ident" />
+        <Variable Name="Index" />
+        <Variable Name="pData" />
+        <Variable Name="len" />
+        <Variable Name="Status" />
+        <Variable Name="pCaseData" />
+      </Variable>
+      <Variable Name="GPI_SeqReadFile_0">
+        <Variable Name="Enable" />
+        <Variable Name="Ident" />
+        <Variable Name="pFileName" />
+        <Variable Name="pDevice" />
+        <Variable Name="Status" />
+        <Variable Name="CntTestCase" />
+        <Variable Name="CntUnknownAttribute" />
+      </Variable>
+      <Variable Name="GPI_SeqResetTestCase_0">
+        <Variable Name="Enable" />
+        <Variable Name="Ident" />
+        <Variable Name="Status" />
+      </Variable>
+      <Variable Name="i" />
+      <Variable Name="Index" />
+      <Variable Name="ItemCnt" />
+      <Variable Name="ItemCnt2" />
+      <Variable Name="ItemName" />
+      <Variable Name="j" />
+      <Variable Name="LastDisplayedTestCase" />
+      <Variable Name="LogMsg" />
+      <Variable Name="MailSubject" />
+      <Variable Name="OpenStatus" />
+      <Variable Name="pTestControl">
+        <Variable Name="Settings">
+          <Variable Name="Name" />
+          <Variable Name="bParallelUsePossible" />
+        </Variable>
+        <Variable Name="Cmd">
+          <Variable Name="bStart" />
+          <Variable Name="bStop" />
+          <Variable Name="bPause" />
+          <Variable Name="bReset" />
+        </Variable>
+        <Variable Name="CmdData">
+          <Variable Name="SetupIdx" />
+          <Variable Name="CntRepeat" />
+          <Variable Name="bEndless" />
+        </Variable>
+        <Variable Name="Status">
+          <Variable Name="pActStepText" />
+          <Variable Name="bRunning" />
+          <Variable Name="bFinished" />
+          <Variable Name="ActCntRepeat" />
+          <Variable Name="bError" />
+          <Variable Name="bFatalError" />
+        </Variable>
+        <Variable Name="Intern">
+          <Variable Name="Var1" />
+        </Variable>
+      </Variable>
+      <Variable Name="pUdpAliveData">
+        <Variable Name="FrameworkData" />
+        <Variable Name="FrameworkVersion" />
+        <Variable Name="Cpu">
+          <Variable Name="Name" />
+          <Variable Name="ArVersion" />
+          <Variable Name="AsVersion" />
+          <Variable Name="CpuType" />
+          <Variable Name="ActCnt" />
+        </Variable>
+        <Variable Name="Test">
+          <Variable Name="TestState" />
+          <Variable Name="ControlStep" />
+          <Variable Name="ActiveSetupIdx" />
+          <Variable Name="Setup" />
+        </Variable>
+        <Variable Name="User">
+          <Variable Name="Text" />
+        </Variable>
+      </Variable>
+      <Variable Name="PvAdr" />
+      <Variable Name="PvName" />
+      <Variable Name="ResultState" />
+      <Variable Name="SdmFileName" />
+      <Variable Name="SdmSystemDump_0">
+        <Variable Name="enable" />
+        <Variable Name="configuration" />
+        <Variable Name="pDevice" />
+        <Variable Name="pFile" />
+        <Variable Name="pParam" />
+        <Variable Name="status" />
+        <Variable Name="i_state" />
+        <Variable Name="i_result" />
+        <Variable Name="i_tmp" />
+      </Variable>
+      <Variable Name="Status" />
+      <Variable Name="Step">
+        <Variable Name="Text" />
+        <Variable Name="No" />
+      </Variable>
+      <Variable Name="TempString" />
+      <Variable Name="TestCaseData">
+        <Variable Name="Name" />
+        <Variable Name="RepeatCnt" />
+      </Variable>
+      <Variable Name="TestDescription" />
+      <Variable Name="TestIndex" />
+      <Variable Name="TestLogNewFileStatus" />
+      <Variable Name="TmpStatus" />
+      <Variable Name="TmpStr" />
+      <Variable Name="TON_ActTestCase">
+        <Variable Name="IN" />
+        <Variable Name="PT" />
+        <Variable Name="Q" />
+        <Variable Name="ET" />
+        <Variable Name="StartTime" />
+        <Variable Name="M" />
+        <Variable Name="Restart" />
+      </Variable>
+      <Variable Name="x" />
+    </Task>
+    <Task Name="CPULoad">
+      <Variable Name="dummyvar1" />
+      <Variable Name="end_msec" />
+      <Variable Name="i" />
+      <Variable Name="set_load" />
+      <Variable Name="start_msec" />
+      <Variable Name="task_duration_real" />
+    </Task>
+  </Module>
+</OpcUaSource>

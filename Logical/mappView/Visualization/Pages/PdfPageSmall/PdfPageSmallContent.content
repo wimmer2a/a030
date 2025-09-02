@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="PdfPageSmallContent" guid="885ab606-fbd4-4844-8798-0db78f0e4194" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.PDFViewer" id="PDFViewer1" top="20" left="200" width="960" height="560" zIndex="0" src="Media/PDF/PDF_Small.pdf" />
+  </Widgets>
+</Content>

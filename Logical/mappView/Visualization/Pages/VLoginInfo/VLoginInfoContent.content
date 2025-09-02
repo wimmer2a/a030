@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VLoginInfoContent" guid="9172214f-4f82-447b-9202-df9a92a07d22" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo1" top="20" left="50" width="120" height="30" zIndex="0" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo2" top="80" left="50" width="120" height="30" zIndex="1" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo3" top="140" left="50" width="120" height="30" zIndex="2" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo4" top="200" left="50" width="120" height="30" zIndex="3" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo5" top="260" left="50" width="120" height="30" zIndex="4" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo6" top="320" left="50" width="120" height="30" zIndex="5" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo7" top="380" left="50" width="120" height="30" zIndex="6" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo8" top="440" left="50" width="120" height="30" zIndex="7" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo9" top="500" left="50" width="120" height="30" zIndex="8" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo10" top="20" left="190" width="120" height="30" zIndex="9" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo12" top="80" left="190" width="120" height="30" zIndex="10" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo13" top="140" left="190" width="120" height="30" zIndex="11" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo14" top="200" left="190" width="120" height="30" zIndex="12" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo15" top="260" left="190" width="120" height="30" zIndex="13" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo16" top="320" left="190" width="120" height="30" zIndex="14" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo17" top="380" left="190" width="120" height="30" zIndex="15" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo18" top="440" left="190" width="120" height="30" zIndex="16" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo21" top="500" left="190" width="120" height="30" zIndex="17" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo22" top="20" left="330" width="120" height="30" zIndex="18" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo23" top="80" left="330" width="120" height="30" zIndex="19" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo24" top="140" left="330" width="120" height="30" zIndex="20" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo25" top="200" left="330" width="120" height="30" zIndex="21" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo26" top="260" left="330" width="120" height="30" zIndex="22" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo27" top="320" left="330" width="120" height="30" zIndex="23" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo28" top="380" left="330" width="120" height="30" zIndex="24" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo31" top="440" left="330" width="120" height="30" zIndex="25" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo32" top="500" left="330" width="120" height="30" zIndex="26" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo33" top="20" left="470" width="120" height="30" zIndex="27" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo34" top="80" left="470" width="120" height="30" zIndex="28" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo35" top="140" left="470" width="120" height="30" zIndex="29" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo36" top="200" left="470" width="120" height="30" zIndex="30" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo37" top="260" left="470" width="120" height="30" zIndex="31" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo38" top="320" left="470" width="120" height="30" zIndex="32" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo29" top="380" left="470" width="120" height="30" zIndex="33" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo39" top="440" left="470" width="120" height="30" zIndex="34" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo40" top="500" left="470" width="120" height="30" zIndex="35" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo41" top="20" left="610" width="120" height="30" zIndex="36" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo42" top="80" left="610" width="120" height="30" zIndex="37" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo43" top="140" left="610" width="120" height="30" zIndex="38" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo44" top="200" left="610" width="120" height="30" zIndex="39" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo45" top="260" left="610" width="120" height="30" zIndex="40" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo46" top="320" left="610" width="120" height="30" zIndex="41" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo49" top="20" left="750" width="120" height="30" zIndex="42" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo50" top="80" left="750" width="120" height="30" zIndex="43" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo51" top="140" left="750" width="120" height="30" zIndex="44" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo52" top="200" left="750" width="120" height="30" zIndex="45" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo53" top="260" left="750" width="120" height="30" zIndex="46" />
+    <Widget xsi:type="widgets.brease.LoginInfo" id="LoginInfo54" top="320" left="750" width="120" height="30" zIndex="47" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="96" backColor="rgba(0, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>

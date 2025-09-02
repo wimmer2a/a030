@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.8.5.98 SP?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">Group.svg</Object>
+    <Object Type="File">PointerImage.svg</Object>
+    <Object Type="File">Unit_A.svg</Object>
+    <Object Type="File">Unit_B.svg</Object>
+    <Object Type="File">Unit_C.svg</Object>
+    <Object Type="File">Unit_End.svg</Object>
+    <Object Type="File">Unit_Start.svg</Object>
+  </Objects>
+</Package>

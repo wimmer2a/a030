@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VLanguageSelectorContent" guid="c0ca9495-9352-449b-a5b1-5cbcc4c87152" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector1" top="20" left="40" width="100" height="30" zIndex="0" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector2" top="80" left="40" width="100" height="30" zIndex="1" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector3" top="140" left="40" width="100" height="30" zIndex="2" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector4" top="200" left="40" width="100" height="30" zIndex="3" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector5" top="260" left="40" width="100" height="30" zIndex="4" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector7" top="380" left="40" width="100" height="30" zIndex="5" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector8" top="320" left="40" width="100" height="30" zIndex="6" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector6" top="440" left="40" width="100" height="30" zIndex="7" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector9" top="260" left="520" width="100" height="30" zIndex="8" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector11" top="500" left="40" width="100" height="30" zIndex="9" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector12" top="20" left="160" width="100" height="30" zIndex="10" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector13" top="80" left="160" width="100" height="30" zIndex="11" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector14" top="140" left="160" width="100" height="30" zIndex="12" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector15" top="200" left="160" width="100" height="30" zIndex="13" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector16" top="320" left="160" width="100" height="30" zIndex="14" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector17" top="260" left="160" width="100" height="30" zIndex="15" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector18" top="380" left="160" width="100" height="30" zIndex="16" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector19" top="320" left="520" width="100" height="30" zIndex="17" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector21" top="440" left="160" width="100" height="30" zIndex="18" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector22" top="500" left="160" width="100" height="30" zIndex="19" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector23" top="20" left="280" width="100" height="30" zIndex="20" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector24" top="80" left="280" width="100" height="30" zIndex="21" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector25" top="140" left="280" width="100" height="30" zIndex="22" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector26" top="260" left="280" width="100" height="30" zIndex="23" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector27" top="200" left="280" width="100" height="30" zIndex="24" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector28" top="320" left="280" width="100" height="30" zIndex="25" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector29" top="380" left="520" width="100" height="30" zIndex="26" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector31" top="380" left="280" width="100" height="30" zIndex="27" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector32" top="440" left="280" width="100" height="30" zIndex="28" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector33" top="500" left="280" width="100" height="30" zIndex="29" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector34" top="20" left="400" width="100" height="30" zIndex="30" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector35" top="80" left="400" width="100" height="30" zIndex="31" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector36" top="200" left="400" width="100" height="30" zIndex="32" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector37" top="140" left="400" width="100" height="30" zIndex="33" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector38" top="260" left="400" width="100" height="30" zIndex="34" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector39" top="440" left="520" width="100" height="30" zIndex="35" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector41" top="320" left="400" width="100" height="30" zIndex="36" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector42" top="380" left="400" width="100" height="30" zIndex="37" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector43" top="440" left="400" width="100" height="30" zIndex="38" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector44" top="500" left="400" width="100" height="30" zIndex="39" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector45" top="20" left="520" width="100" height="30" zIndex="40" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector46" top="140" left="520" width="100" height="30" zIndex="41" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector47" top="80" left="520" width="100" height="30" zIndex="42" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector48" top="200" left="520" width="100" height="30" zIndex="43" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector49" top="500" left="520" width="100" height="30" zIndex="44" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector50" top="20" left="640" width="100" height="30" zIndex="45" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector10" top="260" left="640" width="100" height="30" zIndex="46" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector20" top="320" left="640" width="100" height="30" zIndex="47" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector51" top="140" left="640" width="100" height="30" zIndex="48" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector52" top="80" left="640" width="100" height="30" zIndex="49" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector53" top="200" left="640" width="100" height="30" zIndex="50" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector55" top="20" left="760" width="100" height="30" zIndex="51" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector56" top="260" left="760" width="100" height="30" zIndex="52" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector57" top="320" left="760" width="100" height="30" zIndex="53" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector58" top="140" left="760" width="100" height="30" zIndex="54" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector59" top="80" left="760" width="100" height="30" zIndex="55" />
+    <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector60" top="200" left="760" width="100" height="30" zIndex="56" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="97" backColor="rgba(0, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>

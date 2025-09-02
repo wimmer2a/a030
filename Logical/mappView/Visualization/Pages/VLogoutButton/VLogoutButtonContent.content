@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VLogoutButtonContent" guid="a9407746-b44a-4d70-a6b3-c143f8f73d52" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton1" top="20" left="60" width="120" height="30" zIndex="0" text="LogoutButton1" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton2" top="60" left="60" width="120" height="30" zIndex="1" text="LogoutButton2" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton3" top="100" left="60" width="120" height="30" zIndex="2" text="LogoutButton3" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton4" top="140" left="60" width="120" height="30" zIndex="3" text="LogoutButton4" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton5" top="180" left="60" width="120" height="30" zIndex="4" text="LogoutButton5" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton6" top="220" left="60" width="120" height="30" zIndex="5" text="LogoutButton6" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton7" top="260" left="60" width="120" height="30" zIndex="6" text="LogoutButton7" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton8" top="300" left="60" width="120" height="30" zIndex="7" text="LogoutButton8" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton9" top="340" left="60" width="120" height="30" zIndex="8" text="LogoutButton9" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton11" top="420" left="60" width="120" height="30" zIndex="9" text="LogoutButton11" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton12" top="460" left="60" width="120" height="30" zIndex="10" text="LogoutButton12" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton13" top="500" left="60" width="120" height="30" zIndex="11" text="LogoutButton13" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton14" top="20" left="200" width="120" height="30" zIndex="12" text="LogoutButton14" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton15" top="60" left="200" width="120" height="30" zIndex="13" text="LogoutButton15" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton16" top="100" left="200" width="120" height="30" zIndex="14" text="LogoutButton16" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton17" top="140" left="200" width="120" height="30" zIndex="15" text="LogoutButton17" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton18" top="180" left="200" width="120" height="30" zIndex="16" text="LogoutButton18" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton19" top="220" left="200" width="120" height="30" zIndex="17" text="LogoutButton19" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton21" top="300" left="200" width="120" height="30" zIndex="18" text="LogoutButton21" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton22" top="340" left="200" width="120" height="30" zIndex="19" text="LogoutButton22" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton23" top="380" left="200" width="120" height="30" zIndex="20" text="LogoutButton23" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton24" top="420" left="200" width="120" height="30" zIndex="21" text="LogoutButton24" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton25" top="460" left="200" width="120" height="30" zIndex="22" text="LogoutButton25" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton26" top="500" left="200" width="120" height="30" zIndex="23" text="LogoutButton26" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton27" top="20" left="340" width="120" height="30" zIndex="24" text="LogoutButton27" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton28" top="60" left="340" width="120" height="30" zIndex="25" text="LogoutButton28" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton29" top="100" left="340" width="120" height="30" zIndex="26" text="LogoutButton29" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton31" top="180" left="340" width="120" height="30" zIndex="27" text="LogoutButton31" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton32" top="220" left="340" width="120" height="30" zIndex="28" text="LogoutButton32" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton33" top="260" left="340" width="120" height="30" zIndex="29" text="LogoutButton33" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton34" top="300" left="340" width="120" height="30" zIndex="30" text="LogoutButton34" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton35" top="340" left="340" width="120" height="30" zIndex="31" text="LogoutButton35" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton36" top="380" left="340" width="120" height="30" zIndex="32" text="LogoutButton36" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton37" top="420" left="340" width="120" height="30" zIndex="33" text="LogoutButton37" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton38" top="460" left="340" width="120" height="30" zIndex="34" text="LogoutButton38" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton39" top="500" left="340" width="120" height="30" zIndex="35" text="LogoutButton39" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton41" top="60" left="480" width="120" height="30" zIndex="36" text="LogoutButton41" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton42" top="100" left="480" width="120" height="30" zIndex="37" text="LogoutButton42" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton43" top="140" left="480" width="120" height="30" zIndex="38" text="LogoutButton43" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton44" top="180" left="480" width="120" height="30" zIndex="39" text="LogoutButton44" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton45" top="220" left="480" width="120" height="30" zIndex="40" text="LogoutButton45" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton46" top="260" left="480" width="120" height="30" zIndex="41" text="LogoutButton46" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton49" top="380" left="480" width="120" height="30" zIndex="42" text="LogoutButton49" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton50" top="420" left="480" width="120" height="30" zIndex="43" text="LogoutButton50" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton51" top="460" left="480" width="120" height="30" zIndex="44" text="LogoutButton51" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton52" top="500" left="480" width="120" height="30" zIndex="45" text="LogoutButton52" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton53" top="20" left="620" width="120" height="30" zIndex="46" text="LogoutButton53" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton54" top="60" left="620" width="120" height="30" zIndex="47" text="LogoutButton54" enable="false" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="96" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton10" top="380" left="60" width="120" height="30" zIndex="97" text="LogoutButton10" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton20" top="260" left="200" width="120" height="30" zIndex="98" text="LogoutButton20" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton30" top="140" left="340" width="120" height="30" zIndex="99" text="LogoutButton30" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton40" top="20" left="480" width="120" height="30" zIndex="100" text="LogoutButton40" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton47" top="300" left="480" width="120" height="30" zIndex="101" text="LogoutButton47" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton48" top="340" left="480" width="120" height="30" zIndex="102" text="LogoutButton48" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton55" top="100" left="620" width="120" height="30" zIndex="103" text="LogoutButton55" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton56" top="140" left="620" width="120" height="30" zIndex="104" text="LogoutButton56" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton57" top="180" left="620" width="120" height="30" zIndex="105" text="LogoutButton57" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton58" top="220" left="620" width="120" height="30" zIndex="106" text="LogoutButton58" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton59" top="260" left="620" width="120" height="30" zIndex="107" text="LogoutButton59" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton60" top="300" left="620" width="120" height="30" zIndex="108" text="LogoutButton60" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton61" top="340" left="620" width="120" height="30" zIndex="109" text="LogoutButton61" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton62" top="20" left="760" width="120" height="30" zIndex="110" text="LogoutButton62" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton63" top="60" left="760" width="120" height="30" zIndex="111" text="LogoutButton63" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton64" top="100" left="760" width="120" height="30" zIndex="112" text="LogoutButton64" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton65" top="140" left="760" width="120" height="30" zIndex="113" text="LogoutButton65" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton66" top="180" left="760" width="120" height="30" zIndex="114" text="LogoutButton66" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton67" top="220" left="760" width="120" height="30" zIndex="115" text="LogoutButton67" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton68" top="260" left="760" width="120" height="30" zIndex="116" text="LogoutButton68" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton69" top="300" left="760" width="120" height="30" zIndex="117" text="LogoutButton69" enable="false" />
+    <Widget xsi:type="widgets.brease.LogoutButton" id="LogoutButton70" top="340" left="760" width="120" height="30" zIndex="118" text="LogoutButton70" enable="false" />
+  </Widgets>
+</Content>

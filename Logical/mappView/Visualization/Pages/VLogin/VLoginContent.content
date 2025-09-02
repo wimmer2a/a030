@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VLoginContent" guid="c52f991f-ae99-497a-a825-70e1747aab14" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Login" id="Login1" top="10" left="10" width="270" height="130" zIndex="0" />
+    <Widget xsi:type="widgets.brease.Login" id="Login2" top="160" left="10" width="270" height="110" zIndex="1" />
+    <Widget xsi:type="widgets.brease.Login" id="Login3" top="290" left="10" width="270" height="110" zIndex="2" />
+    <Widget xsi:type="widgets.brease.Login" id="Login4" top="420" left="10" width="270" height="110" zIndex="3" />
+    <Widget xsi:type="widgets.brease.Login" id="Login5" top="10" left="330" width="270" height="130" zIndex="4" />
+    <Widget xsi:type="widgets.brease.Login" id="Login6" top="160" left="330" width="270" height="110" zIndex="5" />
+    <Widget xsi:type="widgets.brease.Login" id="Login7" top="290" left="330" width="270" height="110" zIndex="6" />
+    <Widget xsi:type="widgets.brease.Login" id="Login8" top="420" left="330" width="270" height="110" zIndex="7" />
+    <Widget xsi:type="widgets.brease.Login" id="Login9" top="10" left="630" width="270" height="130" zIndex="8" />
+    <Widget xsi:type="widgets.brease.Login" id="Login10" top="160" left="630" width="270" height="110" zIndex="9" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>

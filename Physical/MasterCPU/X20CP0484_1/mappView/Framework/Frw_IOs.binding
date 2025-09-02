@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="Frw_IOs" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.Cpu.VariousInfo" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="TableItem_VariousInfo" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.DIO.Names" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="TableItem_IO_Name" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.Cpu.OnlineState" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="TableItemImageList1" attribute="selectedIndex" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.Cpu.SelectedRow" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="Table2" attribute="selectedRow" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.Cpu.SelectedColumn" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="Table2" attribute="selectedColumn" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.Cpu.TableConfig" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="Table2" attribute="tableConfiguration" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.Cpu.Names" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="TableItem_CPU_Name" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.DIO.IOType" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="TableItem_IO_Type" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.DIO.GrpIdx" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="TableItem1" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.DIO.SelectedRow" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="Table1" attribute="selectedRow" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.DIO.SelectedColumn" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="Table1" attribute="selectedColumn" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.DIO.TableConfig" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="Table1" attribute="tableConfiguration" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.DIO.Manual.IOTypeList" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="DropDownBox1" attribute="dataProvider" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::AsGlobalPV:gManualMode.SelectedGroupIdx" attribute="node" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="NumericInput1" attribute="node" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::AsGlobalPV:gManualMode.SelectedGroupName" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="DropDownBox1" attribute="selectedValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.Cpu.Do" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="TableItemImageList_OnOffCPU" attribute="selectedIndex" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.IO_Content.DIO.Do" attribute="value" />
+      <Target xsi:type="brease" contentRefId="IO_Content" widgetRefId="TableItemImageList_OnOff" attribute="selectedIndex" />
+    </Binding>
+  </Bindings>
+</BindingsSet>

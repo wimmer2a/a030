@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="VButtonContent" guid="6e211322-5b6d-4018-a866-811bc8f87022" width="924" height="550" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Button" id="Button1" top="20" left="60" width="110" height="40" zIndex="1" text="Button1" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button2" top="80" left="60" width="110" height="40" zIndex="2" text="Button2" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button3" top="140" left="60" width="110" height="40" zIndex="3" text="Button3" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button4" top="200" left="60" width="110" height="40" zIndex="4" text="Button4" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button5" top="260" left="60" width="110" height="40" zIndex="5" text="Button5" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button6" top="320" left="60" width="110" height="40" zIndex="6" text="Button6" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button7" top="380" left="60" width="110" height="40" zIndex="7" text="Button7" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button8" top="440" left="60" width="110" height="40" zIndex="8" text="Button8" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button9" top="500" left="60" width="110" height="40" zIndex="9" text="Button9" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button10" top="20" left="200" width="110" height="40" zIndex="10" text="Button10" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button11" top="80" left="200" width="110" height="40" zIndex="11" text="Button11" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button12" top="140" left="200" width="110" height="40" zIndex="12" text="Button12" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button13" top="200" left="200" width="110" height="40" zIndex="13" text="Button13" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button14" top="260" left="200" width="110" height="40" zIndex="14" text="Button14" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button15" top="320" left="200" width="110" height="40" zIndex="15" text="Button15" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button16" top="380" left="200" width="110" height="40" zIndex="16" text="Button16" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button17" top="440" left="200" width="110" height="40" zIndex="17" text="Button17" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button18" top="500" left="200" width="110" height="40" zIndex="18" text="Button18" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button19" top="20" left="340" width="110" height="40" zIndex="19" text="Button19" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button20" top="80" left="340" width="110" height="40" zIndex="20" text="Button20" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button21" top="140" left="340" width="110" height="40" zIndex="21" text="Button21" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button22" top="200" left="340" width="110" height="40" zIndex="22" text="Button22" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button23" top="260" left="340" width="110" height="40" zIndex="23" text="Button23" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button24" top="320" left="340" width="110" height="40" zIndex="24" text="Button24" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button25" top="380" left="340" width="110" height="40" zIndex="25" text="Button25" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button26" top="440" left="340" width="110" height="40" zIndex="26" text="Button26" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button27" top="500" left="340" width="110" height="40" zIndex="27" text="Button27" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button28" top="20" left="480" width="110" height="40" zIndex="28" text="Button28" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button29" top="80" left="480" width="110" height="40" zIndex="29" text="Button29" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button30" top="140" left="480" width="110" height="40" zIndex="30" text="Button30" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button31" top="200" left="480" width="110" height="40" zIndex="31" text="Button31" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button32" top="260" left="480" width="110" height="40" zIndex="32" text="Button32" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button33" top="320" left="480" width="110" height="40" zIndex="33" text="Button33" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button34" top="380" left="480" width="110" height="40" zIndex="34" text="Button34" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button35" top="440" left="480" width="110" height="40" zIndex="35" text="Button35" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button36" top="500" left="480" width="110" height="40" zIndex="36" text="Button36" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button37" top="20" left="620" width="110" height="40" zIndex="37" text="Button37" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button38" top="80" left="620" width="110" height="40" zIndex="38" text="Button38" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button39" top="140" left="620" width="110" height="40" zIndex="39" text="Button39" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button40" top="200" left="620" width="110" height="40" zIndex="40" text="Button40" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button41" top="260" left="620" width="110" height="40" zIndex="41" text="Button41" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button42" top="320" left="620" width="110" height="40" zIndex="42" text="Button42" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button46" top="20" left="760" width="110" height="40" zIndex="43" text="Button46" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button47" top="80" left="760" width="110" height="40" zIndex="44" text="Button47" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button48" top="140" left="760" width="110" height="40" zIndex="45" text="Button48" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button49" top="200" left="760" width="110" height="40" zIndex="46" text="Button49" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button50" top="260" left="760" width="110" height="40" zIndex="47" text="Button50" enable="false" />
+    <Widget xsi:type="widgets.brease.Button" id="Button51" top="320" left="760" width="110" height="40" zIndex="48" text="Button51" enable="false" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="380" left="700" width="200" height="160" zIndex="0" backColor="rgba(0, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>

@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="OverviewContent" guid="ebd6e5ee-4367-4f0a-99a9-a7c13903c8f1" height="700" width="1100" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Table" id="Table1" top="60" left="0" width="1100" height="640" zIndex="0" multiLine="true" rowHeight="40" wordWrap="true" activeBackGroundGradient="linear-gradient(to top, #FFFFFF 20%,#FF8800 100%)" activeTextColor="rgba(0, 0, 0, 1)" cellAlign="center center" fontSize="18px" headerFontSize="20px" permissionOperate="['FrwAdmin', 'FrwTester']">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.TableItemImageList" id="TableItemImageList_Enable" zIndex="0" columnWidth="36" imageList="['checkbox.png', 'checkbox_checked.png', 'checkboxDisabled.png']" imagePrefix="Media/SymbolLib/ConVC4/" rowHeight="30" />
+        <Widget xsi:type="widgets.brease.TableItemImageList" id="TableItemImageList_CpuOnOff" zIndex="1" columnWidth="36" imageList="['IO_Off.png', 'IO_On.png', 'IO_Disabled.png']" imagePrefix="Media/SymbolLib/ConVC4/" rowHeight="30" text="DO" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem1" zIndex="2" columnWidth="250" rowHeight="80" text="Device Name" fontSize="18px" cellAlign="left center" />
+        <Widget xsi:type="widgets.brease.TableItemImageList" id="TableItemImageList1" zIndex="3" columnWidth="60" imageList="['AmpelRot.png', 'AmpelGelb.png', 'AmpelGruen.png', 'AmpelVersionError.png', 'AmpelNoConnection.png', 'install2.png', 'AmpelDisabled.png']" imagePrefix="Media/SymbolLib/ConVC4/" rowHeight="30" text="Online" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem_VariousInfo" zIndex="4" columnWidth="111" rowHeight="40" text="Version" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem4" zIndex="5" columnWidth="252" rowHeight="40" text="act.Testcase" fontSize="18px" cellAlign="left center" />
+        <Widget xsi:type="widgets.brease.TableItemImageList" id="TableItemImageList4" zIndex="6" columnWidth="50" imageList="['StateWait.png', 'StateRunOk.png', 'StateRunError.png', 'StateFinishOk.png', 'StateFinishError.png', 'StateDisabled.png']" imagePrefix="Media/SymbolLib/ConVC4/" rowHeight="40" text="State" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem_TestCounter" zIndex="7" columnWidth="60" text="Count" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem_Recount" zIndex="8" columnWidth="80" text="Recount" />
+        <Widget xsi:type="widgets.brease.TableItem" id="TableItem5" zIndex="9" columnWidth="165" rowHeight="40" text="Framework State" fontSize="18px" cellAlign="left center" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Label" id="Label1" top="14" left="16" width="93" zIndex="1" text="TestMode:" />
+    <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput1" top="15" left="100" width="454" zIndex="2" />
+    <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox1" top="0" left="800" width="300" height="60" zIndex="3" multiLine="true" text="$IAT/Overview_HideTestCpu" wordWrap="true" />
+  </Widgets>
+</Content>

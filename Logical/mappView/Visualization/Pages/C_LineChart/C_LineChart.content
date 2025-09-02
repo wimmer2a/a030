@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_LineChartContent" guid="839d8095-0fc7-4485-a434-4edf5c6ff570" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.LineChart" id="LineChart1" top="10" left="30" width="630" height="500" zIndex="101">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.LineChartIndexAxis" id="LineChartIndexAxis1" height="50" zIndex="0">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.LineChartXAxisIndexCursor" id="LineChartXAxisIndexCursor1" zIndex="0" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.LineChartTimeAxis" id="LineChartTimeAxis1" height="50" zIndex="1">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.LineChartXAxisTimeCursor" id="LineChartXAxisTimeCursor1" zIndex="0" />
+            <Widget xsi:type="widgets.brease.LineChartXAxisMsTimeCursor" id="LineChartXAxisMsTimeCursor1" zIndex="1" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.LineChartYAxis" id="LineChartYAxis1" width="60" zIndex="2" axisColor="rgba(0, 0, 0, 1)">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.LineChartGraph" id="LineChartGraph1" zIndex="0" xAxisRefId="LineChartIndexAxis1" lineColor="rgba(255, 128, 0, 1)" />
+          </Widgets>
+        </Widget>
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

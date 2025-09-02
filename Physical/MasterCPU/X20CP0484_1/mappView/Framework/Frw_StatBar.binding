@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="Frw_StatBar" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::AsGlobalPV:gInfoStruct.Description" attribute="value" />
+      <Target xsi:type="brease" contentRefId="StatusBar" widgetRefId="TextOutput1" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.StatusBar.PauseButtonVisble" attribute="value" />
+      <Target xsi:type="brease" contentRefId="StatusBar" widgetRefId="PauseButton" attribute="visible" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.StatusBar.StopButtonVisible" attribute="value" />
+      <Target xsi:type="brease" contentRefId="StatusBar" widgetRefId="CancelButton" attribute="visible" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.StatusBar.StartButtonVisible" attribute="value" />
+      <Target xsi:type="brease" contentRefId="StatusBar" widgetRefId="NavStartButton" attribute="visible" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::AsGlobalPV:gTestControl.Cmd.bPause" attribute="value" />
+      <Target xsi:type="brease" contentRefId="StatusBar" widgetRefId="PauseButton" attribute="value" />
+    </Binding>
+    <Binding mode="oneWayToSource">
+      <Source xsi:type="listElement">
+        <Selector xsi:type="session" refId="::SYSTEM:clientInfo.slotId" attribute="value" />
+        <be:List xsi:type="be:opcUa" attribute="value">
+          <bt:Element index="0" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[0].isValid" />
+          <bt:Element index="1" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[1].isValid" />
+          <bt:Element index="2" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[2].isValid" />
+          <bt:Element index="3" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[3].isValid" />
+          <bt:Element index="4" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[4].isValid" />
+        </be:List>
+      </Source>
+      <Target xsi:type="session" refId="::SYSTEM:clientInfo.isValid" attribute="value" />
+    </Binding>
+    <Binding mode="oneWayToSource">
+      <Source xsi:type="listElement">
+        <Selector xsi:type="session" refId="::SYSTEM:clientInfo.slotId" attribute="value" />
+        <be:List xsi:type="be:opcUa" attribute="value">
+          <bt:Element index="0" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[0].userId" />
+          <bt:Element index="1" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[1].userId" />
+          <bt:Element index="2" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[2].userId" />
+          <bt:Element index="3" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[3].userId" />
+          <bt:Element index="4" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[4].userId" />
+        </be:List>
+      </Source>
+      <Target xsi:type="session" refId="::SYSTEM:clientInfo.userId" attribute="value" />
+    </Binding>
+    <Binding mode="oneWayToSource">
+      <Source xsi:type="listElement">
+        <Selector xsi:type="session" refId="::SYSTEM:clientInfo.slotId" attribute="value" />
+        <be:List xsi:type="be:opcUa" attribute="value">
+          <bt:Element index="0" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[0].ipAddress" />
+          <bt:Element index="1" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[1].ipAddress" />
+          <bt:Element index="2" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[2].ipAddress" />
+          <bt:Element index="3" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[3].ipAddress" />
+          <bt:Element index="4" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[4].ipAddress" />
+        </be:List>
+      </Source>
+      <Target xsi:type="session" refId="::SYSTEM:clientInfo.ipAddress" attribute="value" />
+    </Binding>
+    <Binding mode="oneWayToSource">
+      <Source xsi:type="listElement">
+        <Selector xsi:type="session" refId="::SYSTEM:clientInfo.slotId" attribute="value" />
+        <be:List xsi:type="be:opcUa" attribute="value">
+          <bt:Element index="0" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[0].languageId" />
+          <bt:Element index="1" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[1].languageId" />
+          <bt:Element index="2" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[2].languageId" />
+          <bt:Element index="3" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[3].languageId" />
+          <bt:Element index="4" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[4].languageId" />
+        </be:List>
+      </Source>
+      <Target xsi:type="session" refId="::SYSTEM:clientInfo.languageId" attribute="value" />
+    </Binding>
+    <Binding mode="oneWayToSource">
+      <Source xsi:type="listElement">
+        <Selector xsi:type="session" refId="::SYSTEM:clientInfo.slotId" attribute="value" />
+        <be:List xsi:type="be:opcUa" attribute="value">
+          <bt:Element index="0" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[0].screenResolution" />
+          <bt:Element index="1" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[1].screenResolution" />
+          <bt:Element index="2" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[2].screenResolution" />
+          <bt:Element index="3" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[3].screenResolution" />
+          <bt:Element index="4" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[4].screenResolution" />
+        </be:List>
+      </Source>
+      <Target xsi:type="session" refId="::SYSTEM:clientInfo.screenResolution" attribute="value" />
+    </Binding>
+    <Binding mode="oneWayToSource">
+      <Source xsi:type="listElement">
+        <Selector xsi:type="session" refId="::SYSTEM:clientInfo.slotId" attribute="value" />
+        <be:List xsi:type="be:opcUa" attribute="value">
+          <bt:Element index="0" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[0].slotId" />
+          <bt:Element index="1" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[1].slotId" />
+          <bt:Element index="2" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[2].slotId" />
+          <bt:Element index="3" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[3].slotId" />
+          <bt:Element index="4" refId="::VisuContro:mappViewData.StatusBar.ClientInfo[4].slotId" />
+        </be:List>
+      </Source>
+      <Target xsi:type="session" refId="::SYSTEM:clientInfo.slotId" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::ExternalCo:ExternalControl.bActivateExternControl" attribute="value" />
+      <Target xsi:type="brease" contentRefId="StatusBar" widgetRefId="Label1" attribute="visible" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.StatusBar.bLoginEnabled" attribute="value" />
+      <Target xsi:type="brease" contentRefId="StatusBar" widgetRefId="LoginButton1" attribute="enable" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.NavBar.TestConfigButtonVisible" attribute="value" />
+      <Target xsi:type="brease" contentRefId="NavBar" widgetRefId="NavigationButton4" attribute="visible" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.NavBar.TestConfigButtonVisible" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="TextOutput1" attribute="visible" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.NavBar.TestConfigButtonVisible" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="Label1" attribute="visible" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.NavBar.TestConfigButtonVisible" attribute="value" />
+      <Target xsi:type="brease" contentRefId="OverviewContent" widgetRefId="CheckBox1" attribute="visible" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::TestContro:MappViewBmpStatus" attribute="value" />
+      <Target xsi:type="brease" contentRefId="StatusBar" widgetRefId="Image1" attribute="visible" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.StatusBar.bEnableExpertLogin" attribute="value" />
+      <Target xsi:type="brease" contentRefId="FrameworkDiagnosticContent" widgetRefId="CheckBox1" attribute="value" />
+    </Binding>
+  </Bindings>
+</BindingsSet>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<BR.AS.HardwareTopology Version="0.0.0.1">
+  <Modules>
+    <Module Name="X20BB80a" Type="X20BB80" X="340" Y="80" />
+    <Module Name="X20cBM11" Type="X20cBM11" X="378" Y="80" />
+    <Module Name="X20cAT4222" Type="X20cAT4222" X="378" Y="80" />
+    <Module Name="X20TB12c" Type="X20TB12" X="378" Y="107" />
+    <Module Name="X20BM11" Type="X20BM11" X="391" Y="80" />
+    <Module Name="X20AT4222" Type="X20AT4222" X="391" Y="80" />
+    <Module Name="X20TB12" Type="X20TB12" X="391" Y="107" />
+    <Module Name="X20PS9400a" Type="X20PS9400" X="365" Y="80" />
+    <Module Name="X20TB12e" Type="X20TB12" X="365" Y="107" />
+    <Module Name="X20BC0083a" Type="X20BC0083" X="340" Y="80" />
+    <Module Name="X20BB52" Type="X20BB52" X="166" Y="92.5" />
+    <Module Name="X20PS9600" Type="X20PS9600" X="191" Y="92.5" />
+    <Module Name="X20TB12a" Type="X20TB12" X="191" Y="119.5" />
+    <Module Name="X20CP0484" Type="X20CP0484" X="166" Y="92.5" />
+  </Modules>
+  <Links>
+    <Link From="X20CP0484" To="X20BC0083a" FromPort="IF3" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="180" Y="165.5" />
+      <Point X="180" Y="165.5" />
+      <Point X="165" Y="165.5" />
+      <Point X="155" Y="165.5" />
+      <Point X="155" Y="205" />
+      <Point X="215" Y="205" />
+      <Point X="215" Y="155" />
+      <Point X="339" Y="155" />
+      <Point X="354" Y="155" />
+      <Point X="354" Y="155" />
+    </Link>
+  </Links>
+  <InfoElements />
+</BR.AS.HardwareTopology>

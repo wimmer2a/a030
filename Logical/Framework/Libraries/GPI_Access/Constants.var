@@ -1,0 +1,9 @@
+VAR CONSTANT
+	errGPI_ACCESS_IDENT : UINT := 53300; (*Ident = 0*)
+	errGPI_ACCESS_NO_FILE : UINT := 53301; (*Datenfile nicht vorhanden*)
+	errGPI_ACCESS_DATA_FILE_SIZE : UINT := 53302; (*Datenfile zu groﬂ*)
+	errGPI_ACCESS_NO_REQUESTER : UINT := 53303; (*GPI_Access_GetUserAndPassword: kein Requester angegeben*)
+	errGPI_ACCESS_INVALID_RESPONSE : UINT := 53304;
+	errGPI_ACCESS_HTTP_ERROR : UINT := 53305; (*general HTTP error *)
+	errGPI_ACCESS_DNS_NOT_ACTIVE : UINT := 53306; (*DNS server not active, Hostname in credentinals deposited*)
+END_VAR

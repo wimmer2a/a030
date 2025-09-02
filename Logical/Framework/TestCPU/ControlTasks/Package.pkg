@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.2.5.307?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="Program" Language="ANSIC" Reference="true">\Logical\Framework\SteuerCPU\Kommunikation\CpuState\ANSIC.prg</Object>
+    <Object Type="Program" Language="ANSIC" Reference="true">\Logical\Framework\SteuerCPU\Kommunikation\CmdToMaster\ANSIC.prg</Object>
+    <Object Type="Program" Language="ANSIC" Reference="true">\Logical\Framework\SteuerCPU\Kommunikation\CmdToClient\ANSIC.prg</Object>
+    <Object Type="Program" Language="ANSIC" Reference="true">\Logical\\Framework\SteuerCPU\LogFile\ANSIC.prg</Object>
+    <Object Type="Program" Language="ANSIC">TestControl</Object>
+    <Object Type="Program" Language="ANSIC">FrameWorkInit</Object>
+  </Objects>
+</Package>

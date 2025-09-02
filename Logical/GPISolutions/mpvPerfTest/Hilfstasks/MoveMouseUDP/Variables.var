@@ -1,0 +1,10 @@
+VAR
+	step : step_typ;
+	UdpOpen_0 : UdpOpen;
+	udpIdent : UDINT;
+	UdpSend_0 : UdpSend;
+	UdpRecv_0 : UdpRecv;
+	recvString : STRING[80];
+	UdpClose_0 : UdpClose;
+	waitCounter : UINT;
+END_VAR

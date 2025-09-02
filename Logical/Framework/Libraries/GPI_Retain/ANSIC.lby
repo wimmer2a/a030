@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Library Version="1.04.0" SubType="ANSIC" xmlns="http://br-automation.co.at/AS/Library">
+  <Files>
+    <File Description="Exported functions and function blocks">GPI_Retain.fun</File>
+    <File Description="Exported data types">Types.typ</File>
+    <File Description="Exported constants">Constants.var</File>
+    <File>GPI_ReadRetainVar.c</File>
+    <File>GPI_InitRetainVar.c</File>
+    <File>GPI_SaveRetainVar.c</File>
+    <File>GPI_SaveRetainVarEx.c</File>
+    <File>GPI_RetainAddVar.c</File>
+  </Files>
+  <Dependencies>
+    <Dependency ObjectName="FileIO" />
+    <Dependency ObjectName="sys_lib" />
+    <Dependency ObjectName="AsBrStr" />
+  </Dependencies>
+</Library>

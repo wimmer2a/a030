@@ -1,0 +1,68 @@
+VAR
+	gActRepeatCnt : {REDUND_UNREPLICABLE} UDINT;
+	gTestIndex : {REDUND_UNREPLICABLE} UDINT;
+END_VAR
+VAR CONSTANT
+	CMD_REPEAT_TIME : UDINT := 3000; (*nach wievielen [ms] wird ein Kommando erneut gesendet*)
+	CNT_SUPPORT_CPU : USINT := 5;
+	CNT_TEST_ADD_ANALOG_IO : USINT := 5; (*wieviele analoge IOs können konfiguriert werden? (darf vom User verändert werden)*)
+	CNT_TEST_CPU : USINT := 30; (*wieviele TestCpus können konfiguriert werden? (darf vom User verändert werden)*)
+	CNT_TEST_CPU_SETUP : USINT := 6; (*wieviele Setups proTestCpu können konfiguriert werden? (darf vom User verändert werden)*)
+	CNT_TEST_IO : USINT := 70; (*wieviele IOs können konfiguriert werden? (darf vom User verändert werden)*)
+	ENDLESS_REPEAT : UDINT := 4294967295; (*Kennung Endless-Betrieb (sollte nicht geändert werden)*)
+	FRAMEWORK_DATA_SIZE : USINT := 10; (*Interne Datengröße zur Erkennung der Datenpakete zwischen Steuer- und TestCpu (sollte nicht geändert werden)*)
+END_VAR
+VAR
+	gActiveTestCases : {REDUND_UNREPLICABLE} UINT;
+	gBuildInfo : {REDUND_UNREPLICABLE} GPI_type;
+	gCmdFromMaster : {REDUND_UNREPLICABLE} CmdFromMaster_typ;
+	gCmdToMaster : {REDUND_UNREPLICABLE} CmdToMaster_typ;
+	gCpuDataAdr : {REDUND_UNREPLICABLE} UDINT;
+	gExternalControlAdr : {REDUND_UNREPLICABLE} UDINT;
+END_VAR
+VAR CONSTANT
+	gFrameWorkInternDirName : STRING[80] := 'FrameWorkIntern';
+END_VAR
+VAR
+	gFrameworkLoggerIdent : {REDUND_UNREPLICABLE} UDINT;
+END_VAR
+VAR CONSTANT
+	gFW_Version : STRING[20] := 'V1.08.0.3';
+END_VAR
+VAR
+	gGPI_TestSequenceIdent : {REDUND_UNREPLICABLE} UDINT;
+	gInfoStruct : {REDUND_UNREPLICABLE} INFO_STRUCT_typ := (0);
+	gLogFileName : {REDUND_UNREPLICABLE} ARRAY[0..159] OF USINT;
+	gLogIdent : {REDUND_UNREPLICABLE} UDINT := 0;
+	gManualMode : {REDUND_UNREPLICABLE} MANUAL_MODE_typ;
+	gMasterConfig : {REDUND_UNREPLICABLE} ConfigMaster_typ;
+	gNetworkOverview : {REDUND_UNREPLICABLE} NetworkOverview_typ;
+	gRebootTime : {REDUND_UNREPLICABLE} RebootTime_typ;
+	gRetainVar : {REDUND_UNREPLICABLE} GPI_RetainVar_typ;
+	gSupportCpuDataAdr : {REDUND_UNREPLICABLE} UDINT;
+	gTestConfig : {REDUND_UNREPLICABLE} ConfigSlave_typ;
+	gTestControl : {REDUND_UNREPLICABLE} TestControl_typ;
+	gTestControlStepAdr : {REDUND_UNREPLICABLE} UDINT;
+	gUdpAliveDataAdr : {REDUND_UNREPLICABLE} UDINT;
+	gVisualisation : {REDUND_UNREPLICABLE} Visualisation_typ;
+END_VAR
+VAR CONSTANT
+	MAX_IDX_SUPPORT_CPU : USINT := CNT_SUPPORT_CPU-1;
+	MAX_IDX_TEST_CPU : USINT := CNT_TEST_CPU - 1;
+	MAX_IDX_TEST_CPU_SETUP : USINT := CNT_TEST_CPU_SETUP - 1;
+	MAX_IDX_TEST_IO : USINT := CNT_TEST_IO - 1;
+	PORT_NUMBER_ALIVE : UINT := 31001; (*PortNummer Alivepakete( sollte nicht geändert werden)*)
+	PORT_NUMBER_CMD_FROM_MASTER : UINT := 31000; (*PortNummer Kommandos von SteuerCPU zur TestCPU ( sollte nicht geändert werden)*)
+	PORT_NUMBER_CMD_TO_MASTER : UINT := 31002; (*PortNummer Kommandos von der TestCPU zur SteuerCPU( sollte nicht geändert werden)*)
+	PORT_NUMBER_CPC_INFO : UINT := 31003; (*PortNummer Informationen zur CPC-Steuerung( darf NICHT geändert werden)*)
+	PORT_NUMBER_INIT_INSTALL : UINT := 31004; (*PortNummer Kommandos zum Image Server( darf NICHT geändert werden)*)
+	PORT_NUMBER_TEST_OVERVIEW : UINT := 31005; (*ExternalUse:PortNummer für Informationen zur CPC/TACIS Übersicht-Anzeige (Darf nicht geändert werden)*)
+	WAIT_TIME_POWER_OFF_CPU_CHANGE : UDINT := 10000; (*Wartezeit, falls IOs nach einem TestCpu Wechsel neu gestartet werden (Powerfail der IOs)*)
+END_VAR
+VAR
+	gFrameworkAcessIdent : {REDUND_UNREPLICABLE} UDINT;
+	gFrameworkLoggerExternCtrlIdent : {REDUND_UNREPLICABLE} UDINT;
+END_VAR
+VAR CONSTANT
+	PORT_NUMBER_PC_TO_TACIS : UINT := 31006; (*ExternalUse:PortNummer für Informationen vom AutoTestPC/TACIS Übersicht-Anzeige (Darf nicht geändert werden)*)
+END_VAR

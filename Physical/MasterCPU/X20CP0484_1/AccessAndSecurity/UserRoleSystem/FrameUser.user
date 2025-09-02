@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Configuration>
+  <Element ID="Admin" Type="User">
+    <Property ID="UserID" Value="44" />
+    <Property ID="Password" Value="9tv1g0rUdm4ac0VJidSIpw8RmHGSb9xRIvOGByHivyQKSkVva1U=" />
+    <Group ID="Roles">
+      <Property ID="Role[1]" Value="FrwAdmin" />
+    </Group>
+  </Element>
+  <Element ID="TestUser" Type="User">
+    <Property ID="UserID" Value="45" />
+    <Property ID="Password" Value="vnHviCkut2Vndwk8Q8zWuGzcwzCQrGpXtBtrU55LNVZYfGhGzdQ=" />
+    <Group ID="Roles">
+      <Property ID="Role[1]" Value="FrwTester" />
+    </Group>
+  </Element>
+  <Element ID="admin" Type="User">
+    <Property ID="UserID" Value="46" />
+    <Property ID="Password" Value="yV5YUZULXQ4E8q+A5/uDT9XkbT6M2CMVahPoqh04yeDezxxrUlI=" />
+    <Group ID="Roles">
+      <Property ID="Role[1]" Value="Administrators" />
+      <Property ID="Role[2]" Value="Everyone" />
+    </Group>
+  </Element>
+</Configuration>

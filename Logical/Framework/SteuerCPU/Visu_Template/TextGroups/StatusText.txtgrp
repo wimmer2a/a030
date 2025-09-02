@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?AutomationStudio Version="4.2.8.54 SP"?>
+<TextGroup xmlns="http://br-automation.co.at/AS/VC/Project" Name="StatusText">
+  <Property Name="Description" Value=""/>
+  <Property Name="Index" Value="1"/>
+  <TextSnippets/>
+  <TextLayer LanguageId="en">
+    <Text ID="98907" Value="Wait for command"/>
+    <Text ID="98908" Value="setup test"/>
+    <Text ID="98909" Value="test in progress ..."/>
+    <Text ID="98910" Value="complete test"/>
+    <Text ID="98911" Value="finish"/>
+    <Text ID="98912" Value="cancel test"/>
+    <Text ID="98913" Value="fatal error"/>
+    <Text ID="99572" Value="conn timeout"/>
+  </TextLayer>
+  <TextLayer LanguageId="de">
+    <Text ID="98907" Value="Warte auf Kommando"/>
+    <Text ID="98908" Value="Test vorbereiten"/>
+    <Text ID="98909" Value="Test wird ausgeführt"/>
+    <Text ID="98910" Value="Test abschließen"/>
+    <Text ID="98911" Value="finish"/>
+    <Text ID="98912" Value="Test wird abgebrochen"/>
+    <Text ID="98913" Value="Fataler Fehler"/>
+    <Text ID="99572" Value="Verbindungsfehler"/>
+  </TextLayer>
+  <IndexMap>
+    <Index ID="98907" Value="0"/>
+    <Index ID="98908" Value="1"/>
+    <Index ID="98909" Value="2"/>
+    <Index ID="98910" Value="3"/>
+    <Index ID="98911" Value="4"/>
+    <Index ID="98912" Value="5"/>
+    <Index ID="98913" Value="6"/>
+    <Index ID="99572" Value="7"/>
+  </IndexMap>
+</TextGroup>

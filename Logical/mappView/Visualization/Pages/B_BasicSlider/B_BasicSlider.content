@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_BasicSliderContent" guid="20eb2b21-b014-460b-b37b-9538f91f7f4b" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider1" top="10" left="10" width="190" height="20" zIndex="101" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider2" top="50" left="10" width="190" height="20" zIndex="102" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider3" top="90" left="10" width="190" height="20" zIndex="103" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider4" top="130" left="10" width="190" height="20" zIndex="104" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider5" top="170" left="10" width="190" height="20" zIndex="105" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider6" top="210" left="10" width="190" height="20" zIndex="106" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider7" top="250" left="10" width="190" height="20" zIndex="107" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider8" top="290" left="10" width="190" height="20" zIndex="108" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider9" top="330" left="10" width="190" height="20" zIndex="109" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider10" top="370" left="10" width="190" height="20" zIndex="110" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider11" top="410" left="10" width="190" height="20" zIndex="111" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider12" top="450" left="10" width="190" height="20" zIndex="112" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider13" top="490" left="10" width="190" height="20" zIndex="113" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider14" top="10" left="230" width="200" height="20" zIndex="114" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider15" top="50" left="230" width="200" height="20" zIndex="115" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider16" top="90" left="230" width="200" height="20" zIndex="116" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider17" top="130" left="230" width="200" height="20" zIndex="117" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider18" top="170" left="230" width="200" height="20" zIndex="118" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider19" top="210" left="230" width="200" height="20" zIndex="119" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider20" top="250" left="230" width="200" height="20" zIndex="120" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider21" top="290" left="230" width="200" height="20" zIndex="121" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider22" top="330" left="230" width="200" height="20" zIndex="122" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider23" top="370" left="230" width="200" height="20" zIndex="123" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider24" top="410" left="230" width="200" height="20" zIndex="124" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider25" top="450" left="230" width="200" height="20" zIndex="125" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider26" top="490" left="230" width="200" height="20" zIndex="126" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider27" top="10" left="450" width="220" height="20" zIndex="127" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider28" top="50" left="450" width="220" height="20" zIndex="128" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider29" top="90" left="450" width="220" height="20" zIndex="129" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider30" top="130" left="450" width="220" height="20" zIndex="130" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider31" top="170" left="450" width="220" height="20" zIndex="131" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider32" top="210" left="450" width="220" height="20" zIndex="132" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider33" top="250" left="450" width="220" height="20" zIndex="133" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider34" top="290" left="450" width="220" height="20" zIndex="134" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider35" top="330" left="450" width="220" height="20" zIndex="135" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider36" top="370" left="450" width="220" height="20" zIndex="136" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider37" top="410" left="450" width="220" height="20" zIndex="137" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider38" top="450" left="450" width="220" height="20" zIndex="138" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider39" top="490" left="450" width="220" height="20" zIndex="139" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider40" top="10" left="690" width="200" height="20" zIndex="140" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider41" top="50" left="690" width="200" height="20" zIndex="141" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider42" top="90" left="690" width="200" height="20" zIndex="142" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider43" top="130" left="690" width="200" height="20" zIndex="143" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider44" top="170" left="690" width="200" height="20" zIndex="144" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider45" top="210" left="690" width="200" height="20" zIndex="145" thumbColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider46" top="250" left="690" width="200" height="20" zIndex="146" thumbColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider47" top="290" left="690" width="200" height="20" zIndex="147" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider48" top="330" left="690" width="200" height="20" zIndex="148" thumbColor="rgba(128, 0, 128, 1)" />
+  </Widgets>
+</Content>

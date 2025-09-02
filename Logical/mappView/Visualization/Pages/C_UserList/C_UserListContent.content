@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="C_UserListContent" guid="a846eb36-051e-424e-a73a-ef1c1e717ba5" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.UserList" id="UserList1" top="0" left="0" width="920" height="240" zIndex="101">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem1" zIndex="0" text="UserListItem1" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem2" zIndex="1" text="UserListItem2" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem3" zIndex="2" text="UserListItem3" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem4" zIndex="3" text="UserListItem4" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem5" zIndex="4" text="UserListItem5" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem6" zIndex="5" text="UserListItem6" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem19" zIndex="6" text="UserListItem19" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem20" zIndex="7" text="UserListItem20" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem21" zIndex="8" text="UserListItem21" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem22" zIndex="9" text="UserListItem22" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem23" zIndex="10" text="UserListItem23" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem24" zIndex="11" text="UserListItem24" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem25" zIndex="12" text="UserListItem25" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem26" zIndex="13" text="UserListItem26" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem27" zIndex="14" text="UserListItem27" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem28" zIndex="15" text="UserListItem28" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem29" zIndex="16" text="UserListItem29" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem30" zIndex="17" text="UserListItem30" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem31" zIndex="18" text="UserListItem31" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem32" zIndex="19" text="UserListItem32" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem33" zIndex="20" text="UserListItem33" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem34" zIndex="21" text="UserListItem34" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem35" zIndex="22" text="UserListItem35" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem36" zIndex="23" text="UserListItem36" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem37" zIndex="24" text="UserListItem37" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.UserList" id="UserList2" top="240" left="0" width="680" zIndex="102">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem7" zIndex="0" text="UserListItem7" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem8" zIndex="1" text="UserListItem8" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem9" zIndex="2" text="UserListItem9" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem10" zIndex="3" text="UserListItem10" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem11" zIndex="4" text="UserListItem11" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem12" zIndex="5" text="UserListItem12" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem13" zIndex="6" text="UserListItem13" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem14" zIndex="7" text="UserListItem14" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem15" zIndex="8" text="UserListItem15" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem16" zIndex="9" text="UserListItem16" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem17" zIndex="10" text="UserListItem17" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem18" zIndex="11" text="UserListItem18" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem38" zIndex="12" text="UserListItem38" />
+        <Widget xsi:type="widgets.brease.UserListItem" id="UserListItem39" zIndex="13" text="UserListItem39" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Button" id="Button_deleteUser" top="260" left="700" zIndex="103" text="Delete_User" />
+    <Widget xsi:type="widgets.brease.Button" id="Button_addUser" top="300" left="700" zIndex="104" text="Add_User" />
+    <Widget xsi:type="widgets.brease.Button" id="Button_modifyUser" top="340" left="700" zIndex="105" text="Modify_User" />
+    <Widget xsi:type="widgets.brease.Button" id="Button_deleteUser1" top="260" left="820" zIndex="106" text="Delete_User" />
+    <Widget xsi:type="widgets.brease.Button" id="Button_addUser1" top="300" left="820" zIndex="107" text="Add_User" />
+    <Widget xsi:type="widgets.brease.Button" id="Button_modifyUser1" top="340" left="820" zIndex="108" text="Modify_User" />
+  </Widgets>
+</Content>

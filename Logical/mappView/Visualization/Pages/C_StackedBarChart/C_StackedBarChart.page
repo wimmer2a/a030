@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pdef:Page id="C_StackedBarChart" layoutRefId="globalLayout" xmlns:pdef="http://www.br-automation.com/iat2015/pageDefinition/v2">
+	<Assignments>
+		<Assignment type="Content" baseContentRefId="C_StackedBarChartContent" 	areaRefId="MainArea"	backColor ="#ffffff" zoomMode="contain" />
+		<Assignment type="Content" baseContentRefId="LogoContent" 		areaRefId="LogoArea" 	backColor ="#d9d9d9" zoomMode="contain" />
+		<Assignment type="Content" baseContentRefId="NavContent" 		areaRefId="NavArea"  	backColor ="#d9d9d9" zoomMode="contain" />
+		<Assignment type="Content" baseContentRefId="HeaderContent" 	areaRefId="HeaderArea" 	backColor ="#e6e6e6" zoomMode="contain" />
+	</Assignments>
+</pdef:Page>

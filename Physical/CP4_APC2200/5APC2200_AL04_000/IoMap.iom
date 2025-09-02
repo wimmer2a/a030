@@ -1,0 +1,25 @@
+VAR_CONFIG
+	::PageChange:systemTime AT %ID."5APC2200_AL04_000".SystemTime;
+	::PageChange:stressLevel[2].mpvClient[0].sensor AT %IW."X20cAT4222".Resistor01;
+	::PageChange:stressLevel[2].mpvClient[1].sensor AT %IW."X20cAT4222".Resistor02;
+	::PageChange:stressLevel[2].mpvClient[2].sensor AT %IW."X20cAT4222".Resistor03;
+	::PageChange:stressLevel[2].mpvClient[3].sensor AT %IW."X20AT4222".Resistor01;
+	::PageChange:stressLevel[2].mpvClient[4].sensor AT %IW."X20AT4222".Resistor02;
+	::PageChange:stressLevel[2].mpvClient[5].sensor AT %IW."X20AT4222".Resistor03;
+	::PageChange:stressLevel[2].mpvClient[6].sensor AT %IW."X20AT4222".Resistor04;
+	::PageChange:stressLevel[0].mpvClient[0].sensor AT %IW."X20cAT4222".Resistor01;
+	::PageChange:stressLevel[0].mpvClient[1].sensor AT %IW."X20cAT4222".Resistor02;
+	::PageChange:stressLevel[1].mpvClient[1].sensor AT %IW."X20cAT4222".Resistor02;
+	::PageChange:stressLevel[0].mpvClient[2].sensor AT %IW."X20cAT4222".Resistor03;
+	::PageChange:stressLevel[1].mpvClient[2].sensor AT %IW."X20cAT4222".Resistor03;
+	::PageChange:stressLevel[0].mpvClient[3].sensor AT %IW."X20AT4222".Resistor01;
+	::PageChange:stressLevel[1].mpvClient[3].sensor AT %IW."X20AT4222".Resistor01;
+	::PageChange:stressLevel[0].mpvClient[4].sensor AT %IW."X20AT4222".Resistor02;
+	::PageChange:stressLevel[1].mpvClient[4].sensor AT %IW."X20AT4222".Resistor02;
+	::PageChange:stressLevel[0].mpvClient[5].sensor AT %IW."X20AT4222".Resistor03;
+	::PageChange:stressLevel[1].mpvClient[5].sensor AT %IW."X20AT4222".Resistor03;
+	::PageChange:stressLevel[0].mpvClient[6].sensor AT %IW."X20AT4222".Resistor04;
+	::PageChange:stressLevel[1].mpvClient[6].sensor AT %IW."X20AT4222".Resistor04;
+	::PageChange:plkIosOk AT %IX."X20AT4222".ModuleOk;
+	::PageChange:stressLevel[1].mpvClient[0].sensor AT %IW."X20cAT4222".Resistor01;
+END_VAR

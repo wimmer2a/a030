@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="Frw_NetworkOverview_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::NetworkOve:NetworkOverviewData.IpAddress" attribute="value" />
+      <Target xsi:type="brease" contentRefId="NetworkOverviewContent" widgetRefId="TableItem1" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::NetworkOve:NetworkOverviewData.OnlineState" attribute="value" />
+      <Target xsi:type="brease" contentRefId="NetworkOverviewContent" widgetRefId="TableItemImageList1" attribute="selectedIndex" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::NetworkOve:NetworkOverviewData.Description" attribute="value" />
+      <Target xsi:type="brease" contentRefId="NetworkOverviewContent" widgetRefId="TableItem2" attribute="stringValue" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::NetworkOve:bScanNetwork" attribute="value" />
+      <Target xsi:type="brease" contentRefId="NetworkOverviewContent" widgetRefId="ToggleSwitch1" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.NetworkOverView.TableConfig" attribute="value" />
+      <Target xsi:type="brease" contentRefId="NetworkOverviewContent" widgetRefId="Table1" attribute="tableConfiguration" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::VisuContro:mappViewData.NetworkOverView.HideUnpingable" attribute="value" />
+      <Target xsi:type="brease" contentRefId="NetworkOverviewContent" widgetRefId="CheckBox1" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::NetworkOve:NetworkOverviewData.LastPing_s" attribute="value" />
+      <Target xsi:type="brease" contentRefId="NetworkOverviewContent" widgetRefId="TableItem3" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::NetworkOve:PingIp" attribute="value" />
+      <Target xsi:type="brease" contentRefId="NetworkOverviewContent" widgetRefId="TextOutput1" attribute="value" />
+    </Binding>
+    <Binding mode="twoWay">
+      <Source xsi:type="opcUa" refId="::NetworkOve:NetworkOverviewData.Hostname" attribute="value" />
+      <Target xsi:type="brease" contentRefId="NetworkOverviewContent" widgetRefId="TableItem4" attribute="stringValue" />
+    </Binding>
+  </Bindings>
+</BindingsSet>

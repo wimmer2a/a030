@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.3.1.298?>
+<Package PackageType="PagePackage" xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File" Description="Page description">PdfPageSmall.page</Object>
+    <Object Type="File">PdfPageSmallContent.content</Object>
+  </Objects>
+</Package>

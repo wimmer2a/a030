@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EventBindingSet id="Frw_OverView" xmlns="http://www.br-automation.com/iat2014/eventbinding/v2" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+    <EventBinding id="eventbinding_LoginOpen">
+      <Source xsi:type="widgets.brease.Button.Event" contentRefId="StatusBar" widgetRefId="LoginButton1" event="Click" />
+      <Operand datatype="BOOL" name="EnableExpertLogin">
+        <ReadTarget xsi:type="opcUa.NodeAction.Read" refId="::VisuContro:mappViewData.StatusBar.bEnableExpertLogin">
+          <Method xsi:type="opcUa.NodeAction.GetValue" />
+        </ReadTarget>
+      </Operand>
+      <EventHandler condition="EnableExpertLogin = false">
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="DefaultLoginDialogID" mode="modal" />
+          </Target>
+        </Action>
+      </EventHandler>
+      <EventHandler condition="EnableExpertLogin = true">
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="ExpertLoginDialogID" mode="modal" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="EventBinding_4">
+      <Source xsi:type="widgets.brease.Login.Event" contentRefId="ExpertLoginDialogContent" widgetRefId="Login1" event="LoginSuccess" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.CloseDialog" dialogId="ExpertLoginDialogID" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="EventBinding_LoginClose">
+      <Source xsi:type="widgets.brease.Login.Event" contentRefId="DefaultLoginDialogContent" widgetRefId="Login1" event="LoginSuccess" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.CloseDialog" dialogId="DefaultLoginDialogID" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="EventBinding_ToggleEnable">
+      <Source xsi:type="widgets.brease.TableItemImageList.Event" contentRefId="OverviewContent" widgetRefId="TableItemImageList_Enable" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::VisuContro:mappViewData.OverViewContent.ClickEnable">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="1" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="EventBinding_ShowCpuDetails">
+      <Source xsi:type="widgets.brease.TableItem.Event" contentRefId="OverviewContent" widgetRefId="TableItem1" event="Click" />
+      <EventHandler>
+        <Sequence>
+          <Step order="0">
+            <Action>
+              <Target xsi:type="opcUa.NodeAction" refId="::VisuContro:mappViewData.OverViewContent.ClickDetails">
+                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="1" />
+              </Target>
+            </Action>
+          </Step>
+          <Step order="1">
+            <Action>
+              <Target xsi:type="clientSystem.Action">
+                <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="CpuInfoDialogID" />
+              </Target>
+            </Action>
+          </Step>
+        </Sequence>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="EventBinding_ToggleCpuDo">
+      <Source xsi:type="widgets.brease.TableItemImageList.Event" contentRefId="OverviewContent" widgetRefId="TableItemImageList_CpuOnOff" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::VisuContro:mappViewData.OverViewContent.ClickOnOff">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="1" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="EventBinding_ChangePageLogout">
+      <Source xsi:type="session.Event" refId="::SYSTEM:clientInfo.userId" event="ValueChanged" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.Navigate" pageId="Frw_Page_OverView" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="EventBinding_Cancel">
+      <Source xsi:type="widgets.brease.Button.Event" contentRefId="StatusBar" widgetRefId="CancelButton" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::AsGlobalPV:gTestControl.Cmd.bCancel">
+            <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="EventBinding_5">
+      <Source xsi:type="clientSystem.Event" event="DialogClosed" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::VisuContro:mappViewData.OverViewContent.ClickDetails">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="0" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="CpuInfo_content.Button_OpenSDM.Click">
+      <Source xsi:type="widgets.brease.Button.Event" contentRefId="CpuInfo_content" widgetRefId="Button_OpenSDM" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="clientSystem.Action">
+            <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="SdmDialogID" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Bindings>
+</EventBindingSet>

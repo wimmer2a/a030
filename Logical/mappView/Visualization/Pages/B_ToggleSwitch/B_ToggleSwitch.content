@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_ToggleSwitchContent" guid="b04a5545-f6cb-41e6-a80a-9b0aa767ee0e" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch1" top="30" left="10" width="100" height="40" zIndex="101" text="TS1" backColor="rgba(255, 128, 0, 1)" mouseDownBackColor="rgba(128, 128, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch2" top="80" left="10" width="100" height="40" zIndex="102" text="TS2" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch3" top="130" left="10" width="100" height="40" zIndex="103" text="TS3" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch4" top="180" left="10" width="100" height="40" zIndex="104" text="TS4" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch5" top="230" left="10" width="100" height="40" zIndex="105" text="TS5" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch6" top="280" left="10" width="100" height="40" zIndex="106" text="TS6" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch7" top="30" left="250" width="100" height="40" zIndex="107" text="TS21" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch8" top="80" left="250" width="100" height="40" zIndex="108" text="TS22" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch9" top="130" left="250" width="100" height="40" zIndex="109" text="TS23" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch10" top="180" left="250" width="100" height="40" zIndex="110" text="TS24" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch11" top="230" left="250" width="100" height="40" zIndex="111" text="TS25" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch12" top="130" left="130" width="100" height="40" zIndex="112" text="TS13" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch13" top="230" left="130" width="100" height="40" zIndex="113" text="TS15" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch14" top="280" left="130" width="100" height="40" zIndex="114" text="TS16" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch15" top="330" left="130" width="100" height="40" zIndex="115" text="TS17" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch16" top="380" left="130" width="100" height="40" zIndex="116" text="TS18" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch17" top="180" left="130" width="100" height="40" zIndex="117" text="TS14" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch18" top="430" left="130" width="100" height="40" zIndex="118" text="TS19" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch19" top="480" left="130" width="100" height="40" zIndex="119" text="TS20" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch20" top="280" left="250" width="100" height="40" zIndex="120" text="TS26" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch21" top="330" left="250" width="100" height="40" zIndex="121" text="TS27" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch22" top="330" left="10" width="100" height="40" zIndex="122" text="TS7" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch23" top="380" left="10" width="100" height="40" zIndex="123" text="TS8" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch24" top="430" left="10" width="100" height="40" zIndex="124" text="TS9" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch25" top="30" left="130" width="100" height="40" zIndex="125" text="TS11" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch26" top="480" left="10" width="100" height="40" zIndex="126" text="TS10" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch27" top="80" left="130" width="100" height="40" zIndex="127" text="TS12" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch28" top="380" left="250" width="100" height="40" zIndex="128" text="TS28" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch29" top="430" left="250" width="100" height="40" zIndex="129" text="TS29" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch30" top="480" left="250" width="100" height="40" zIndex="130" text="TS30" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch31" top="30" left="370" width="100" height="40" zIndex="131" text="TS31" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch32" top="80" left="370" width="100" height="40" zIndex="132" text="TS32" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch33" top="130" left="370" width="100" height="40" zIndex="133" text="TS33" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch34" top="180" left="370" width="100" height="40" zIndex="134" text="TS34" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch35" top="230" left="370" width="100" height="40" zIndex="135" text="TS35" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch36" top="280" left="370" width="100" height="40" zIndex="136" text="TS36" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch37" top="330" left="370" width="100" height="40" zIndex="137" text="TS37" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch38" top="380" left="370" width="100" height="40" zIndex="138" text="TS38" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch39" top="430" left="370" width="100" height="40" zIndex="139" text="TS39" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch40" top="480" left="370" width="100" height="40" zIndex="140" text="TS40" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch41" top="30" left="490" width="100" height="40" zIndex="141" text="TS41" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch42" top="80" left="490" width="100" height="40" zIndex="142" text="TS42" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch43" top="130" left="490" width="100" height="40" zIndex="143" text="TS42" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch44" top="180" left="490" width="100" height="40" zIndex="144" text="TS44" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch45" top="230" left="490" width="100" height="40" zIndex="145" text="TS45" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch46" top="280" left="490" width="100" height="40" zIndex="146" text="TS46" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch47" top="330" left="490" width="100" height="40" zIndex="147" text="TS47" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch48" top="380" left="490" width="100" height="40" zIndex="148" text="TS48" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch49" top="430" left="490" width="100" height="40" zIndex="149" text="TS49" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch50" top="480" left="490" width="100" height="40" zIndex="150" text="TS50" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch51" top="30" left="610" width="100" height="40" zIndex="151" text="TS51" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch52" top="80" left="610" width="100" height="40" zIndex="152" text="TS52" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch53" top="130" left="610" width="100" height="40" zIndex="153" text="TS53" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch54" top="180" left="610" width="100" height="40" zIndex="154" text="TS54" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch55" top="230" left="610" width="100" height="40" zIndex="155" text="TS55" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch56" top="280" left="610" width="100" height="40" zIndex="156" text="TS56" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch57" top="330" left="610" width="100" height="40" zIndex="157" text="TS57" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch58" top="380" left="610" width="80" height="40" zIndex="158" text="TS58" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch59" top="430" left="610" width="80" height="40" zIndex="159" text="TS59" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch60" top="480" left="610" width="80" height="40" zIndex="160" text="TS60" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch61" top="30" left="740" width="150" height="40" zIndex="161" text="TS61" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch62" top="80" left="740" width="150" height="40" zIndex="162" text="TS62" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch63" top="130" left="740" width="150" height="40" zIndex="163" text="TS63" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch64" top="180" left="740" width="150" height="40" zIndex="164" text="TS64" backColor="rgba(255, 128, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch65" top="230" left="740" width="150" height="40" zIndex="165" text="TS65" backColor="rgba(128, 0, 128, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch66" top="280" left="740" width="150" height="40" zIndex="166" text="TS66" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch67" top="330" left="740" width="150" height="40" zIndex="167" text="TS67" backColor="rgba(255, 128, 0, 1)" />
+  </Widgets>
+</Content>

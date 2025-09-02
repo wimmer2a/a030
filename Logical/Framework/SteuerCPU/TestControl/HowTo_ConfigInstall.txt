@@ -1,0 +1,9 @@
+
+
+1) Abfrage von ExternalControl.InstallScript.Data.Cmd <> 0 -> Installation von der MasterCPU
+2) Setzen von ExternalControl.InstallScript.Status.bBusy = 1 -> Kommando wird vom Script bearbeitet
+	(TimeOut zur Installation läuft auf der MasterCPU ab diesem Zeitpunkt)
+3) ExternalControl.InstallScript.Data.CmdDataString enthält den zu installieren Konfigurationsnamen (CPU-Name + SetupName)
+4) Ist die Installation fertig, muss ExternalControl.InstallScript.Status.bFinished = 1 gesetzt werden
+	-> falls ein Fehler bei der Installation aufgetreten, muss auch ExternalControl.InstallScript.Status.bError = 1 gesetzt werden
+	-> zusätzlich kann die Fehlernummer/Ursache auf ExternalControl.InstallScript.Status.ErrorText übergeben werden (80 Zeichen)

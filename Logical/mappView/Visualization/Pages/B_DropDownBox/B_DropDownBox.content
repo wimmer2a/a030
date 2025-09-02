@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_DropDownBoxContent" guid="ab718d95-d4d8-4c72-a40d-e485d6b1b017" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox1" top="30" left="10" width="120" height="40" zIndex="101" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox2" top="80" left="10" width="120" height="40" zIndex="102" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox3" top="130" left="10" width="120" height="40" zIndex="103" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox4" top="180" left="10" width="120" height="40" zIndex="104" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox5" top="230" left="10" width="120" height="40" zIndex="105" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox6" top="280" left="10" width="120" height="40" zIndex="106" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox7" top="330" left="10" width="120" height="40" zIndex="107" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox8" top="380" left="10" width="120" height="40" zIndex="108" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox9" top="430" left="10" width="120" height="40" zIndex="109" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox10" top="480" left="10" width="120" height="40" zIndex="110" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox11" top="30" left="150" width="120" height="40" zIndex="111" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox12" top="80" left="150" width="120" height="40" zIndex="112" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox13" top="130" left="150" width="120" height="40" zIndex="113" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox14" top="180" left="150" width="120" height="40" zIndex="114" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox15" top="230" left="150" width="120" height="40" zIndex="115" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox16" top="280" left="150" width="120" height="40" zIndex="116" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox17" top="330" left="150" width="120" height="40" zIndex="117" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox18" top="380" left="150" width="120" height="40" zIndex="118" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox19" top="430" left="150" width="120" height="40" zIndex="119" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox20" top="480" left="150" width="120" height="40" zIndex="120" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox21" top="30" left="290" width="120" height="40" zIndex="121" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox22" top="80" left="290" width="120" height="40" zIndex="122" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox23" top="130" left="290" width="120" height="40" zIndex="123" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox24" top="180" left="290" width="120" height="40" zIndex="124" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox25" top="230" left="290" width="120" height="40" zIndex="125" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox26" top="280" left="290" width="120" height="40" zIndex="126" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox27" top="330" left="290" width="120" height="40" zIndex="127" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox28" top="380" left="290" width="120" height="40" zIndex="128" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox29" top="430" left="290" width="120" height="40" zIndex="129" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox30" top="480" left="290" width="120" height="40" zIndex="130" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox31" top="30" left="430" width="120" height="40" zIndex="131" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox32" top="80" left="430" width="120" height="40" zIndex="132" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox33" top="130" left="430" width="120" height="40" zIndex="133" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox34" top="180" left="430" width="120" height="40" zIndex="134" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox35" top="230" left="430" width="120" height="40" zIndex="135" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox36" top="280" left="430" width="120" height="40" zIndex="136" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox37" top="330" left="430" width="120" height="40" zIndex="137" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox38" top="380" left="430" width="120" height="40" zIndex="138" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox39" top="430" left="430" width="120" height="40" zIndex="139" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox40" top="480" left="430" width="120" height="40" zIndex="140" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox41" top="30" left="10" width="120" height="40" zIndex="141" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox42" top="80" left="10" width="120" height="40" zIndex="142" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox43" top="130" left="10" width="120" height="40" zIndex="143" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox44" top="180" left="10" width="120" height="40" zIndex="144" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox45" top="230" left="10" width="120" height="40" zIndex="145" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox46" top="280" left="10" width="120" height="40" zIndex="146" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox47" top="330" left="10" width="120" height="40" zIndex="147" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox48" top="380" left="10" width="120" height="40" zIndex="148" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox49" top="430" left="10" width="120" height="40" zIndex="149" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox50" top="480" left="10" width="120" height="40" zIndex="150" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox51" top="30" left="570" width="120" height="40" zIndex="151" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox52" top="80" left="570" width="120" height="40" zIndex="152" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox53" top="130" left="570" width="120" height="40" zIndex="153" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox54" top="180" left="570" width="120" height="40" zIndex="154" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox55" top="230" left="570" width="120" height="40" zIndex="155" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox56" top="280" left="570" width="120" height="40" zIndex="156" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox57" top="330" left="570" width="120" height="40" zIndex="157" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox58" top="380" left="570" width="120" height="40" zIndex="158" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox59" top="430" left="570" width="120" height="40" zIndex="159" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox60" top="480" left="570" width="120" height="40" zIndex="160" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox61" top="30" left="710" width="120" height="40" zIndex="161" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox62" top="80" left="710" width="120" height="40" zIndex="162" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox63" top="130" left="710" width="120" height="40" zIndex="163" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox64" top="180" left="710" width="120" height="40" zIndex="164" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox65" top="230" left="710" width="120" height="40" zIndex="165" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox66" top="280" left="710" width="120" height="40" zIndex="166" dataProvider="[]" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox67" top="330" left="710" width="120" height="40" zIndex="167" dataProvider="[]" />
+  </Widgets>
+</Content>

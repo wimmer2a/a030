@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="B_FlexBoxContent" guid="94f0a79d-a0f2-4d21-a0d4-430229729cac" height="550" width="924" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle0" top="380" left="700" width="200" height="160" zIndex="100" backColor="rgba(0, 0, 0, 1)" visible="false" />
+    <Widget xsi:type="widgets.brease.FlexBox" id="FlexBox1" top="10" left="10" width="240" height="520" zIndex="101">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FlexBoxItem" id="FlexBoxItem1" zIndex="0" text="NumericOutput">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput1" top="46" left="97" width="100" height="30" zIndex="0" />
+            <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput2" top="4" left="6" width="100" height="30" zIndex="1" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.FlexBoxItem" id="FlexBoxItem2" zIndex="1" text="Password">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.Password" id="Password1" top="5" left="6" width="100" height="30" zIndex="0" />
+            <Widget xsi:type="widgets.brease.Password" id="Password2" top="41" left="104" width="100" height="30" zIndex="1" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.FlexBoxItem" id="FlexBoxItem3" zIndex="2" text="TextOutput">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput1" top="7" left="6" width="100" height="30" zIndex="0" />
+            <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput2" top="42" left="104" width="100" height="30" zIndex="1" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.FlexBoxItem" id="FlexBoxItem4" zIndex="3" text="Button">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.Button" id="Button1" top="9" left="6" width="100" height="30" zIndex="0" text="Button1" visible="false" />
+            <Widget xsi:type="widgets.brease.Button" id="Button2" top="44" left="104" width="100" height="30" zIndex="1" text="Button2" visible="false" />
+          </Widgets>
+        </Widget>
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlexBox" id="FlexBox2" top="10" left="260" width="200" height="520" zIndex="102">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FlexBoxItem" id="FlexBoxItem5" zIndex="0" text="LanguageSelector">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector1" top="11" left="8" width="100" height="30" zIndex="0" />
+            <Widget xsi:type="widgets.brease.LanguageSelector" id="LanguageSelector2" top="74" left="64" width="100" height="30" zIndex="1" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.FlexBoxItem" id="FlexBoxItem6" zIndex="1" text="CheckBox">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox1" top="13" left="15" width="150" height="30" zIndex="0" text="CheckBox1" />
+            <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox2" top="48" left="15" width="150" height="30" zIndex="1" text="CheckBox2" />
+            <Widget xsi:type="widgets.brease.CheckBox" id="CheckBox3" top="83" left="15" width="150" height="30" zIndex="2" text="CheckBox3" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.FlexBoxItem" id="FlexBoxItem7" zIndex="2" text="ProgressBar">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar1" top="8" left="8" width="160" height="25" zIndex="0" />
+            <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar2" top="43" left="8" width="160" height="25" zIndex="1" />
+            <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar3" top="78" left="8" width="160" height="25" zIndex="2" />
+          </Widgets>
+        </Widget>
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlexBox" id="FlexBox3" top="10" left="470" width="220" height="520" zIndex="103">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FlexBoxItem" id="FlexBoxItem8" zIndex="0" text="Image">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.Image" id="Image1" top="4" left="22" width="153" height="87" zIndex="0" image="Media/dyr_1024.png" />
+            <Widget xsi:type="widgets.brease.Image" id="Image2" top="95" left="50" width="97" height="100" zIndex="1" image="Media/gruene_mamba.png" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.FlexBoxItem" id="FlexBoxItem9" zIndex="1" text="RadialGauge">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.RadialGauge" id="RadialGauge1" top="14" left="1" width="200" height="200" zIndex="0" text="RadialGauge1" backColorScaleArea1="rgba(255, 192, 255, 1)" backColorScaleArea2="rgba(255, 224, 192, 1)" backColorScaleArea3="rgba(192, 255, 255, 1)" backColorScaleArea4="rgba(192, 255, 192, 1)" backColorScaleArea5="rgba(255, 255, 192, 1)" pointerBackColor="rgba(0, 0, 0, 1)" pointerPathColor="rgba(255, 0, 0, 1)" textColor="rgba(0, 192, 0, 1)" />
+          </Widgets>
+        </Widget>
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.FlexBox" id="FlexBox4" top="10" left="700" width="210" height="360" zIndex="104">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.FlexBoxItem" id="FlexBoxItem10" zIndex="0" text="Label">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.Label" id="Label1" top="11" left="2" width="80" height="30" zIndex="0" text="Label1" textColor="rgba(0, 192, 192, 1)" fontName="Times New Roman" fontSize="17px" bold="true" italic="true" />
+            <Widget xsi:type="widgets.brease.Label" id="Label2" top="32" left="100" width="80" height="30" zIndex="1" text="Label2" textColor="rgba(192, 0, 192, 1)" fontName="Courier New" fontSize="16px" underline="true" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.FlexBoxItem" id="FlexBoxItem11" zIndex="1" text="BasicSlider">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider1" top="3" left="9" width="152" height="4" zIndex="0" />
+            <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider2" top="38" left="9" width="152" height="4" zIndex="1" />
+          </Widgets>
+        </Widget>
+        <Widget xsi:type="widgets.brease.FlexBoxItem" id="FlexBoxItem12" zIndex="2" text="Rectangle">
+          <Widgets>
+            <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="9" left="9" width="33" height="19" zIndex="0" />
+            <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle2" top="9" left="51" width="33" height="19" zIndex="1" />
+            <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle3" top="9" left="100" width="33" height="19" zIndex="2" />
+            <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle4" top="9" left="142" width="33" height="19" zIndex="3" />
+            <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle5" top="37" left="9" width="33" height="19" zIndex="4" />
+            <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle6" top="37" left="51" width="33" height="19" zIndex="5" />
+            <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle7" top="37" left="100" width="33" height="19" zIndex="6" />
+            <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle8" top="37" left="142" width="33" height="19" zIndex="7" />
+          </Widgets>
+        </Widget>
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

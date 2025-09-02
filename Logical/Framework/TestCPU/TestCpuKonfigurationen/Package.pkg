@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="Program" Language="ANSIC">Config_Template</Object>
+    <Object Type="Program" Language="ANSIC">Config_CP1_CP3687X</Object>
+    <Object Type="Program" Language="ANSIC">Config_CP3_APC910</Object>
+    <Object Type="Program" Language="ANSIC">Config_CP4_APC2200</Object>
+    <Object Type="Program" Language="ANSIC">Config_CP5_CP0484</Object>
+    <Object Type="Program" Language="ANSIC">Config_CP6_PPC50</Object>
+    <Object Type="Program" Language="ANSIC">Config_CP7_PPC80</Object>
+    <Object Type="Program" Language="ANSIC">Cfg_CPxx_Template</Object>
+  </Objects>
+</Package>

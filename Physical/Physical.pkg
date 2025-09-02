@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Physical xmlns="http://br-automation.co.at/AS/Physical">
+  <Objects>
+    <Object Type="Configuration">MasterCPU</Object>
+    <Object Type="Configuration" Description="Test Configuration">CP1_CP1585</Object>
+    <Object Type="Configuration" Description="Test Configuration">CP3_APC910</Object>
+    <Object Type="Configuration" Description="Test Configuration">CP4_APC2200</Object>
+    <Object Type="Configuration" Description="Test Configuration">CP5_CP0484</Object>
+    <Object Type="Configuration">CP6_PPC50</Object>
+    <Object Type="Configuration">CP7_PPC80</Object>
+    <Object Type="Configuration">mappView_Template</Object>
+  </Objects>
+</Physical>

@@ -1,0 +1,58 @@
+VAR
+	blackTime : DINT;
+	clicksFailed : USINT;
+	csvDir : STRING[160];
+	CSV_Entry : GPI_ValueLogEntry;
+	CSV_File : GPI_ValueLogFile;
+	CSV_Init : GPI_ValueLogInit;
+	CSV_Vallog_Data : ARRAY[0..19] OF ValueLogData_typ;
+	cycleString : STRING[160];
+	Description : {REDUND_UNREPLICABLE} STRING[160];
+	DTGetTime_0 : DTGetTime;
+	GPI_SeqRegTestCase_0 : {REDUND_UNREPLICABLE} GPI_SeqRegTestCase;
+	hangCounter : USINT;
+	HELP_TEST : USINT;
+	itoaString : STRING[80];
+	led : BOOL;
+END_VAR
+VAR CONSTANT
+	MAX_PAGE_CYCLES : USINT := 19; (*49*)
+	MAX_TEST_CYCLES : USINT := 9; (*14*)
+END_VAR
+VAR
+	measureString : STRING[9999];
+	measureTime : DINT;
+	myArray : ARRAY[0..499] OF UINT;
+	myIndex : UINT;
+	nextStep : Step_typ;
+	pageCycle : USINT;
+	page_am : UDINT;
+END_VAR
+VAR CONSTANT
+	PAGE_AMOUNT : USINT := 67; (*- Main Page & - No Page = 67*)
+	PAGE_ARRAY : ARRAY[0..68] OF STRING[80] := ['NoPage','StressPage','PdfPageSmallNative','PdfPageSmall','PdfPageBig','VButton','VCheckBox','VDateTimeInput','VDateTimeOutput','VEllipse','VImage','VImageList','VLabel','VLanguageSelector','VLine','VLogin','VLoginButton','VLoginInfo','VLogoutButton','VMeasurementSystem','VMomentaryPushButton','VNavigation','VNavigationBar','VNumericInput','VNumericOutput','VProgressBar','VPushButton','VRectangle','VTextInput','VTextOutput','VToggleButton','B_BarChart','B_BarChartItem','B_BasicSlider','B_ButtonBar','B_DropDownBox','B_GroupBox','B_LinearGauge','B_ListBox','B_Password','B_RadialGauge','B_RadioButton','B_RadioButtonGroup','B_TabControl','B_TabItem','B_Table','B_TableItem','B_ToggleSwitch','C_FavoriteWatch','C_FavoriteWatchItemOut','C_FavoriteWatchItemInOut','C_FlyOut','C_LineChart','C_OnlineChart','C_Timeline','C_VideoPlayer','C_WebViewer','PerfNumOut','B_AlarmList','B_FlexBox','C_LadderEditor','C_Paper','B_PieChart','C_ProfileGenerator','B_RadialSlider','C_Sequencer','B_TableItemImageList','C_VNCViewer','MainPage'];
+END_VAR
+VAR
+	PAGE_CYCLES : {REDUND_UNREPLICABLE} USINT;
+	result : ARRAY[0..MAX_TEST_CYCLES,0..PAGE_AMOUNT] OF result_typ;
+	sensor : ARRAY[0..19] OF UINT;
+	startTime : DINT;
+	Status : UINT;
+	Step : {REDUND_UNREPLICABLE} Step_typ;
+	StepText : STRING[80];
+	TestControl : {REDUND_UNREPLICABLE} TestSeqTestCase_typ;
+	testCycle : USINT;
+	testCycle_old : USINT;
+	testedPage : mpvPerfTest_moveTo_typ;
+	TEST_CYCLES : {REDUND_UNREPLICABLE} USINT;
+	timeLimit : DINT;
+	tst_cycl : UDINT;
+	valString : STRING[10];
+	visibleRec : BOOL;
+	waitCounter : DINT;
+	waiter : DINT;
+	waitTime : DINT;
+	_tempSensVals : ARRAY[0..499] OF UINT;
+	_tempSensValsIdx : UINT;
+	_tempSensValOld : UINT;
+END_VAR

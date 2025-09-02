@@ -1,0 +1,309 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="6.0"?>
+<OpcUaSource FileVersion="10" ArVersion="C4.93">
+  <Aliases>
+    <ACLAliases>
+      <ACL Id="1">
+        <ACE RoleName="Everyone" Access="0x10A5" />
+        <ACE RoleName="FrwTester" Access="0x10A5" />
+        <ACE RoleName="FrwAdmin" Access="0x10E5" />
+      </ACL>
+      <ACL Id="3">
+        <ACE RoleName="Everyone" Access="0x10A5" />
+        <ACE RoleName="FrwAdmin" Access="0x10E5" />
+        <ACE RoleName="FrwTester" Access="0x10E5" />
+      </ACL>
+      <ACL Id="4">
+        <ACE RoleName="Everyone" Access="0x10E5" />
+        <ACE RoleName="FrwAdmin" Access="0x10E5" />
+        <ACE RoleName="FrwTester" Access="0x10E5" />
+      </ACL>
+    </ACLAliases>
+    <EURangeViolationAliases />
+    <EURangesAliases />
+    <EngineeringUnitAliases />
+  </Aliases>
+  <Module AclId="3" AclInherit="2" Name="&lt;Default&gt;">
+    <GlobalVariables AclId="3" AclInherit="2" Name="Global Variables">
+      <Variable AclId="3" AclInherit="2" Name="gMasterConfig">
+        <Variable Name="TestSystemName" />
+        <Variable Name="TestNetworkIf" />
+        <Variable Name="FileDeviceName" />
+        <Variable Name="FileDeviceParameter" />
+        <Variable Name="LogDir" />
+        <Variable Name="ParallelRun">
+          <Variable Name="bEnable" />
+          <Variable Name="SwitchOnDelay_ms" />
+        </Variable>
+        <Variable Name="Connection">
+          <Variable Name="bAutoRebootAfterTimeOut" />
+          <Variable Name="AutoRebootCnt" />
+          <Variable Name="MaxCntAutoReboot" />
+          <Variable Name="TimeOut_ms" />
+        </Variable>
+        <Variable Name="Mail">
+          <Variable Name="bEnable" />
+          <Variable Name="ServerIP" />
+          <Variable Name="ServerHostName" />
+          <Variable Name="Receiver" />
+          <Variable Name="Sender" />
+        </Variable>
+        <Variable Name="MemCheck">
+          <Variable Name="MinMemSizePerCpu" />
+        </Variable>
+        <Variable Name="Visu">
+          <Variable Name="UsedPlatform" />
+          <Variable Name="VisuName" />
+          <Variable Name="Lock">
+            <Variable Name="bEnable" />
+            <Variable Name="LockTime_ms" />
+            <Variable Name="Password" />
+          </Variable>
+          <Variable Name="MainPage">
+            <Variable Name="bHideDoState" />
+            <Variable Name="bHideVariousInfo" />
+            <Variable Name="bHideTestcaseName" />
+            <Variable Name="bHideTestcaseCnt" />
+            <Variable Name="bHideTestSystemCnt" />
+            <Variable Name="bHideTestState" />
+            <Variable Name="bHideFrameworkState" />
+            <Variable Name="bShowTestCpuControlStep" />
+          </Variable>
+          <Variable Name="IoPage">
+            <Variable Name="bHideIoType" />
+            <Variable Name="bHideIoIndex" />
+          </Variable>
+        </Variable>
+        <Variable Name="Cpu" />
+        <Variable Name="IO" />
+        <Variable Name="AdditionalIO">
+          <Variable Name="Analog" />
+        </Variable>
+        <Variable Name="Cpc">
+          <Variable Name="IpAddress" />
+          <Variable Name="HostName" />
+          <Variable Name="If" />
+          <Variable Name="SendInterval_s" />
+        </Variable>
+        <Variable Name="ResultFile">
+          <Variable Name="DevLinkParameter" />
+          <Variable Name="MailPath" />
+        </Variable>
+        <Variable Name="DefaultTestSettings">
+          <Variable Name="TestSystem">
+            <Variable Name="Mode" />
+            <Variable Name="Repeats" />
+            <Variable Name="Duration_h" />
+          </Variable>
+          <Variable Name="TestCpu">
+            <Variable Name="Mode" />
+            <Variable Name="Repeats" />
+            <Variable Name="Duration_h" />
+          </Variable>
+        </Variable>
+        <Variable Name="Simulation">
+          <Variable Name="bEnable" />
+        </Variable>
+      </Variable>
+      <Variable AclId="3" AclInherit="2" Name="gInfoStruct">
+        <Variable Name="AS_Version" />
+        <Variable Name="WindowsLanguage" />
+        <Variable Name="WindowsVersion" />
+        <Variable Name="XSL_FileName" />
+        <Variable Name="Tester" />
+        <Variable Name="Description" />
+        <Variable Name="CPU_Type" />
+        <Variable Name="Version" />
+      </Variable>
+      <Variable AclId="3" AclInherit="2" Name="gManualMode">
+        <Variable Name="bSwitchAllOn" />
+        <Variable Name="bSwitchAllOff" />
+        <Variable Name="bTransferMode" />
+        <Variable Name="bSwitchAllIOsOff" />
+        <Variable Name="bSwitchAllIOsOn" />
+        <Variable Name="bSwitchAllCPUsOff" />
+        <Variable Name="bSwitchAllCPUsOn" />
+        <Variable Name="bSwitchIOGroupOff" />
+        <Variable Name="bSwitchIOGroupOn" />
+        <Variable Name="SelectedGroupName" />
+        <Variable Name="SelectedGroupIdx" />
+      </Variable>
+      <Variable AclId="3" AclInherit="2" Name="gTestControl">
+        <Variable Name="Cmd">
+          <Variable Name="bStart" />
+          <Variable Name="bPause" />
+          <Variable Name="bStop" />
+          <Variable Name="bCancel" />
+        </Variable>
+        <Variable Name="Setting">
+          <Variable Name="bEndless" />
+          <Variable Name="Duration_h" />
+          <Variable Name="RepeatCnt" />
+        </Variable>
+      </Variable>
+      <Variable AclId="3" AclInherit="2" Name="gVisualisation">
+        <Variable Name="ChangePage" />
+        <Variable Name="ActPage" />
+        <Variable Name="TestSettings">
+          <Variable Name="TestSystem">
+            <Variable Name="Mode" />
+            <Variable Name="Repeats" />
+            <Variable Name="Duration_h" />
+          </Variable>
+          <Variable Name="TestCpu">
+            <Variable Name="Mode" />
+            <Variable Name="Repeats" />
+            <Variable Name="Duration_h" />
+          </Variable>
+        </Variable>
+        <Variable Name="bExternalControlActivated" />
+      </Variable>
+    </GlobalVariables>
+    <Task AclId="3" AclInherit="2" Name="VisuContro">
+      <Variable Name="mappViewData">
+        <Variable Name="OverViewContent">
+          <Variable Name="Enable" />
+          <Variable Name="Do" />
+          <Variable Name="CpuNames" />
+          <Variable Name="OnlineState" />
+          <Variable Name="AsVersion" />
+          <Variable Name="ArVersion" />
+          <Variable Name="VariousInfo" />
+          <Variable Name="TestCounter" />
+          <Variable Name="Recount" />
+          <Variable Name="ControlStep" />
+          <Variable Name="ActState" />
+          <Variable Name="ActTestCase" />
+          <Variable Name="TableConfig" />
+          <Variable Name="SelectedRow" />
+          <Variable Name="SelectedColumn" />
+          <Variable Name="RowCounter" />
+          <Variable Name="RowType" />
+          <Variable Name="CpuIdx" />
+          <Variable Name="SetupIdx" />
+          <Variable Name="ClickEnable" />
+          <Variable Name="ClickOnOff" />
+          <Variable Name="TestModeText" />
+          <Variable Name="HideUnselected" />
+          <Variable Name="VariousInfoHeader" />
+          <Variable Name="ClickDetails" />
+          <Variable Name="DetailDialog" RecursiveEnable="2" />
+        </Variable>
+        <Variable Name="IO_Content">
+          <Variable Name="DIO">
+            <Variable Name="Names" />
+            <Variable Name="GrpIdx" />
+            <Variable Name="IOType" />
+            <Variable Name="Do" />
+            <Variable Name="TableConfig" />
+            <Variable Name="SelectedRow" />
+            <Variable Name="SelectedColumn" />
+            <Variable Name="RowCounter" />
+            <Variable Name="ClickOnOff" />
+            <Variable Name="Manual">
+              <Variable Name="IOTypeList" />
+              <Variable Name="RowCounter" />
+            </Variable>
+          </Variable>
+          <Variable Name="Cpu">
+            <Variable Name="Names" />
+            <Variable Name="OnlineState" />
+            <Variable Name="VariousInfo" />
+            <Variable Name="Do" />
+            <Variable Name="TableConfig" />
+            <Variable Name="SelectedRow" />
+            <Variable Name="SelectedColumn" />
+            <Variable Name="RowCounter" />
+            <Variable Name="ClickOnOff" />
+          </Variable>
+        </Variable>
+        <Variable Name="TestConfig_Content">
+          <Variable Name="ReapatsVisible" />
+          <Variable Name="Repeats" />
+          <Variable Name="RepeatsUnitText" />
+          <Variable Name="Mode" />
+          <Variable Name="ModeText" />
+          <Variable Name="ImageIdx" />
+          <Variable Name="bTestStart" />
+          <Variable Name="TableConfig" />
+        </Variable>
+        <Variable Name="NetworkOverView">
+          <Variable Name="TableConfig" />
+          <Variable Name="HideUnpingable" />
+        </Variable>
+        <Variable Name="Users">
+          <Variable Name="Active" />
+          <Variable Name="Detail" RecursiveEnable="2" ChangedCommonProperties="1" />
+        </Variable>
+        <Variable Name="StatusBar">
+          <Variable Name="StartButtonVisible" />
+          <Variable Name="StopButtonVisible" />
+          <Variable Name="PauseButtonVisble" />
+          <Variable AclId="4" AclInherit="2" Name="ClientInfo" RecursiveEnable="2" ChangedCommonProperties="1" />
+          <Variable Name="bLoginEnabled" />
+          <Variable Name="bAutoLogoutEnabled" />
+          <Variable Name="bEnableExpertLogin" />
+        </Variable>
+        <Variable Name="Diagnose">
+          <Variable Name="Step" />
+          <Variable Name="FinishStep" />
+        </Variable>
+        <Variable Name="NavBar" RecursiveEnable="2" />
+      </Variable>
+      <Variable Name="pCpuDetailDialog" RecursiveEnable="2" />
+      <Variable Name="pMasterConfigDetail" RecursiveEnable="2" />
+    </Task>
+    <Task AclId="3" AclInherit="2" Name="TestContro">
+      <Variable Name="FinishStep">
+        <Variable Name="Text" />
+        <Variable Name="No" />
+      </Variable>
+      <Variable Name="Step">
+        <Variable Name="Text" />
+        <Variable Name="No" />
+      </Variable>
+      <Variable Name="bDeleteRetainFile" />
+      <Variable Name="bEnableDeleteRetainFile" />
+      <Variable Name="bEnableRebootMasterCpu" />
+      <Variable Name="bRebootMasterCpu" />
+      <Variable Name="MappViewBmpStatus" />
+    </Task>
+    <Task AclId="3" AclInherit="2" Name="CpuState">
+      <Variable Name="Step">
+        <Variable Name="Text" />
+        <Variable Name="No" />
+      </Variable>
+      <Variable Name="ReceiveIp" />
+    </Task>
+    <Task AclId="3" AclInherit="2" Name="CmdToMaste">
+      <Variable Name="Step">
+        <Variable Name="Text" />
+        <Variable Name="No" />
+      </Variable>
+      <Variable Name="ReceiveIP" />
+    </Task>
+    <Task AclId="3" AclInherit="2" Name="CmdToClien">
+      <Variable Name="Step">
+        <Variable Name="Text" />
+        <Variable Name="No" />
+      </Variable>
+      <Variable Name="ReceiveIP" />
+    </Task>
+    <Task AclId="3" AclInherit="2" Name="NetworkOve">
+      <Variable Name="NetworkOverviewData">
+        <Variable Name="IpAddress" />
+        <Variable Name="OnlineState" />
+        <Variable Name="Description" />
+        <Variable Name="LastPing_s" />
+        <Variable Name="Hostname" RecursiveEnable="2" />
+      </Variable>
+      <Variable Name="PingIp" />
+      <Variable Name="bScanNetwork" />
+    </Task>
+    <Task Name="ExternalCo">
+      <Variable Name="ExternalControl">
+        <Variable Name="bActivateExternControl" />
+      </Variable>
+    </Task>
+  </Module>
+</OpcUaSource>
